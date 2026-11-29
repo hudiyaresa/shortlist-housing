@@ -76,7 +76,7 @@ This is a family discussion aid. It is not a property appraisal or financial adv
 ## Data sources
 
 OpenStreetMap (toll roads, rivers), OSRM public server (routing), BPBD DKI Jakarta (flood history per RT),
-BNPB InaRISK (flood hazard index), Open-Meteo (elevation), public listings on rumah123, Pinhome (one snapshot, 22 November 2026) and Threads, and news
+BNPB InaRISK (flood hazard index), Open-Meteo (elevation), public listings on rumah123, Pinhome (snapshots of 22 and 29 November 2026) and Threads, and news
 reports quoting BPBD Kota Bekasi (listed in `data/banjir_sumber.csv`).
 
 Photos belong to the sellers and agents who posted the listings. They are shown here only so each house can be
