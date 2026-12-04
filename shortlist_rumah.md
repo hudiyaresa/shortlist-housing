@@ -1,12 +1,12 @@
 # Shortlist rumah untuk disurvei
 
-Diperbarui 29 November 2026 dari 5.779 rumah yang sudah terkumpul (rumah123, Pinhome, post Threads, dan catatan survei kami). Pembaruan ini menambah iklan rumah123 tiga hari terakhir, 21 pesan DM baru, dan iklan Pinhome tujuh hari terakhir. Satu rumah baru lolos semua di Jatiasih (nomor 5, 400 jt). Ini bahan diskusi keluarga, bukan nasihat keuangan dan bukan penilaian properti resmi.
+Diperbarui 4 Desember 2026 dari 6.151 rumah yang sudah terkumpul (rumah123, Pinhome, post Threads, dan catatan survei kami). Pembaruan ini menambah iklan rumah123 sejak 29 November dan 77 pesan DM baru. Tidak ada rumah baru yang lolos semua di wilayah kalian; yang paling layak dicek adalah cluster 500 jt di Jatimakmur, Pondok Gede. Ini bahan diskusi keluarga, bukan nasihat keuangan dan bukan penilaian properti resmi.
 
 ## Intinya
 
 Kalian mencoret dua rumah teratas (Kansa Residence dan Kemangsari) pada 18 November, lalu AS Cluster Jatisari (dulu nomor 15) pada 20 November karena bangunannya lama dan kamar tidurnya tinggal satu. Pada 22 November kalian mencoret Komplek Alastua di Semanan (dulu nomor 2) karena setelah disurvei lokasinya terlalu jauh, dan rumah Pondok Kelapa (dulu nomor 18) karena sudah terjual. Semua nomor di bawahnya naik. Nomor 1 tetap Cluster Prima Pedurenan 5 di Jatiluhur, Jatiasih (500 jt).
 
-Dari 5.779 rumah, 19 lolos semua kriteria wajib tanpa ada yang masih belum jelas. 5 di antaranya ada di wilayah yang kalian sebut, semuanya di Kota Bekasi. Di Jakarta belum ada lagi. Sisanya di Kabupaten Bekasi, Depok, Bogor, dan Tangerang.
+Dari 6.151 rumah, 22 lolos semua kriteria wajib tanpa ada yang masih belum jelas. 5 di antaranya ada di wilayah yang kalian sebut, semuanya di Kota Bekasi. Di Jakarta belum ada lagi. Sisanya di Kabupaten Bekasi, Depok, Bogor, dan Tangerang.
 
 Rumah termurah yang lolos semua di wilayah kalian sekarang Acadia Residence di Jatiasih (400 jt, nomor 5), pas di batas 400 jt. Di bawah itu belum ada yang lolos semua. Yang paling murah dan belum gugur adalah Lavender Crown IV (320 jt, nomor 14), Aldira 2 (350 jt, nomor 11), dan rumah di Jl. Sonton, Lenteng Agung (370 jt, nomor 18). Semuanya masih perlu dicek, terutama akses mobil dan carport.
 
@@ -16,9 +16,9 @@ Peta punya layer sekolah SD, SMP, dan SMA dengan tanda sekolah favorit. Klik rum
 
 Tiga hal yang paling membatasi:
 
-1. Harga. 3.910 dari 5.779 rumah gugur di sini (3.492 di atas 500 jt tanpa cicilan tanpa bunga, 269 tanpa harga, 131 over kredit, 18 bukan harga rumah).
-2. Harus di dalam cluster atau komplek. Dari 1.869 rumah yang lolos harga, 890 gugur di sini. Di Jakarta kriteria ini yang paling keras: dari 203 rumah Jakarta yang lolos harga, 155 bukan di komplek.
-3. Lokasi iklan tidak tepat. Ini bukan kriteria, tetapi inilah yang membuat daftar pasti jadi pendek. Dari 515 rumah yang belum gugur, 445 titiknya hanya titik perkiraan, jadi banjir dan waktu tempuhnya belum bisa dipastikan.
+1. Harga. 4.184 dari 6.151 rumah gugur di sini (3.739 di atas 500 jt tanpa cicilan tanpa bunga, 282 tanpa harga, 142 over kredit, 21 bukan harga rumah).
+2. Harus di dalam cluster atau komplek. Dari 1.967 rumah yang lolos harga, 924 gugur di sini. Di Jakarta kriteria ini yang paling keras: dari 211 rumah Jakarta yang lolos harga, 161 bukan di komplek.
+3. Lokasi iklan tidak tepat. Ini bukan kriteria, tetapi inilah yang membuat daftar pasti jadi pendek. Dari 549 rumah yang belum gugur, 473 titiknya hanya titik perkiraan, jadi banjir dan waktu tempuhnya belum bisa dipastikan.
 
 Kriteria 25 menit ke gerbang tol ternyata tidak terlalu membatasi di Jakarta Timur dan Kota Bekasi, karena gerbang tol di sana rapat. Yang perlu kalian tahu: 25 menit ke gerbang bukan berarti dekat ke kantor. Dari rumah teratas yang sudah dicek di Google Maps (nomor 1, 2, dan 4), perjalanan sampai Manggala Wanabakti pada Senin pukul 06.30 butuh 65 sampai 80 menit. Nomor 3 dan 5 belum dicek di Google Maps.
 
@@ -165,6 +165,27 @@ Catatan:
 - **16. Kavling Azzahra 1, Cilangkap.** Kavling isi 8 rumah, bukan komplek, tetapi kalian minta dimasukkan. LT 70 / LB 60. Tidak ada carport, tetapi iklan menulis mobil bisa sampai depan rumah. Titiknya titik Kavling Azzahra 1 di Google Maps (Jl. Basuki, Cilangkap). Google Maps: 16 menit ke gerbang Setu, sekitar 65 menit sampai kantor. Iklan: https://www.threads.com/@novianno_widy/post/DeMJep8HT3e
 - **17. Rumah indent di Cipayung.** Rumah baru indent, bukan komplek, kalian minta dimasukkan. Tipe 1 lantai LT 50 / LB 40 seharga 500 jt (tipe 2 lantai 675 jt). Akses 2 mobil, SHM dan PBG. Lokasi tepat belum diketahui (iklan: 5 menit ke tol Setu Cipayung). Reputasi pembangunnya belum terbukti. Iklan: https://www.threads.com/@allsyaf030/post/Dd5yHf-kSGe
 - **18. Jl. Sonton, Lenteng Agung.** Rumah baru di Jl. Sonton, Lenteng Agung (Jagakarsa), bukan komplek, kalian minta dimasukkan. LT 40 / LB 40, SHM, akses mobil, 370 jt nego tipis. Kalau bangunannya memenuhi tanah, tidak ada tempat untuk carport. Google Maps: 12 menit ke gerbang Lenteng Agung, sekitar 55 menit sampai kantor. Lenteng Agung masuk daerah yang kalian sebut pilihan terakhir. Iklan: https://www.threads.com/@rizky_syarif_darmawan/post/DfuZJWQnU4t
+
+## Rumah baru dari pembaruan 4 Desember
+
+Pembaruan ini menambah iklan rumah123 sejak 29 November (3.741 iklan baru atau tampil ulang, 73 turun harga) dan 77 pesan DM baru (29 November malam sampai 4 Desember pagi, 20 di antaranya iklan rumah). Pinhome tidak diambil ulang. Tidak ada rumah yang dicoret, dan nomor 1 sampai 18 tidak berubah.
+
+Tidak ada rumah baru yang lolos semua di wilayah kalian. Tiga rumah baru lolos semua di luar wilayah kalian: Cikarang Selatan (450 jt) dan dua di Cileungsi (305 jt dan 335 jt).
+
+Yang paling layak dicek dari pembaruan ini:
+
+| Rumah | Harga | LT / LB | Gerbang tol (model) | Yang belum terbukti | Iklan |
+|---|---|---|---|---|---|
+| Cluster di Jatimakmur, Pondok Gede | 500 jt | 76 / 76 | Jati Warna 1, 12 menit | Nama cluster, lokasi tepat, banjir | [rumah123](https://www.rumah123.com/properti/bekasi-jatimakmur/dijual-rumah-2kt-harga-terjangkau-akses-2-mobil-cluster-ternama-hos42984057/) |
+| Frevat Cluster (Acasha Home's), Mustikajaya | 400 jt di judul, teks menyebut mulai 500 jt-an | 70 / 42 | Tambun, 10 menit | Harga sebenarnya, lokasi tepat, developer | [rumah123](https://www.rumah123.com/properti/bekasi-mustikajaya/rumahi-industrial-warmdi-bekasi-kota-hos41776125/) |
+
+Catatan:
+
+- Jatimakmur: iklan menulis akses 2 mobil, carport 1 mobil, SHM, 2 kamar tidur dan 1 kamar mandi, di dalam cluster perumahan, dan bebas banjir (klaim penjual). Judulnya menyebut dua lantai, tapi spesifikasinya satu lantai. Titiknya masih titik tengah Jatimakmur; SDN Jatiwaringin X sekitar 400 m dari titik itu. Label rumah123 "cash bertahap" tidak dihitung sebagai cicilan tanpa bunga.
+- Rumah di Jatiwaringin dekat Mal Pondok Gede: 265 jt (turun dari 350 jt), LT 45 / LB 30, 1 kamar, SHM, akses mobil. Gugur hanya karena iklan tidak menyebut komplek. Harga ini kurang lebih harga tanahnya saja. [Threads](https://www.threads.com/@ariefyustana/post/DggfbG7k8LM)
+- Mini cluster di Cijantung, Jakarta Timur: 550 jt di satu iklan dan 510 jt nett (diskon dari 850 jt) di iklan lain, dengan ukuran yang sama (LT 59 / LB 59, 2 kamar tidur, 2 kamar mandi, carport, satu gerbang). Kemungkinan rumah yang sama dari dua agen. Gugur karena sedikit di atas 500 jt. [Threads](https://www.threads.com/@rumah.murahbanget/post/Dgc4x6QGIdv)
+- Ada thread orang lain yang mencari rumah 500 sampai 700 jt di Cibubur, Ciracas, Kalisari, dan Cipayung. 38 penawaran di balasannya sudah masuk galeri, dan hampir semua gugur karena di atas 500 jt atau tidak di komplek. Satu yang tersisa, cluster satu gerbang 500 jt di Banjaran Pucung, ternyata di Cilangkap, Tapos, Depok, bukan Cilangkap Jakarta Timur. Wilayahnya sudah saya koreksi.
+- Iklan DM lain di Jakarta Timur (cluster Cipayung 650 jt, kavling DKI Cipayung 675 jt, Kramat Jati 575 jt, belakang Taman Mini 700 jt) gugur karena harga.
 
 ## Rumah baru dari pembaruan 29 November
 
@@ -318,14 +339,14 @@ Hampir semua rumah di daftar punya SD negeri dalam 1 km (nomor 3: 1,2 km), jadi 
 
 Aturan harga sekarang: sampai 500 jt seperti sebelumnya, atau sampai 700 jt kalau iklan menulis jelas bisa dicicil langsung ke pemilik atau developer tanpa bunga, tanpa bank, atau tanpa BI checking. Kata yang dicari antara lain "cicil pribadi", "cicilan developer", "tanpa bunga", "tanpa riba", "tanpa bank", dan "syariah tanpa bank". Batas 700 jt adalah anggapan saya, bukan angka kalian. Over kredit tetap gugur, karena itu melanjutkan cicilan bank.
 
-Hasilnya, 42 rumah menyebut cicilan tanpa bunga dengan jelas, dan 12 di antaranya belum gugur. Yang ada di wilayah kalian:
+Hasilnya, 46 rumah menyebut cicilan tanpa bunga dengan jelas, dan 12 di antaranya belum gugur. Yang ada di wilayah kalian:
 
 | Rumah | Harga | Skema | Status | Iklan |
 |---|---|---|---|---|
 | Cluster di Jatiluhur, Jatiasih | 455 jt | DP 100 jt, sisa 355 jt dicicil 60 kali ke developer tanpa bunga dan tanpa BI checking (sekitar 5,9 jt per bulan) | perlu dicek (lokasi, banjir) | [Threads](https://www.threads.com/@iikamx/post/DfwxVGClLCo) |
 | Edensor County, Jaka Mulya, Bekasi Selatan | mulai 577 jt | skema syariah tanpa riba dari developer | perlu dicek (lokasi, banjir) | [rumah123](https://www.rumah123.com/properti/bekasi-jaka-mulya/hunian-syariah-edensor-county-di-jaka-mulya-bekasi-selatan-hos42715339/) |
 
-Ada juga 116 rumah belum gugur yang hanya berlabel "cash bertahap". Label itu kotak centang di rumah123 dan Pinhome yang sering diisi agen untuk semua iklan, jadi tidak saya pakai untuk melonggarkan harga. Kolomnya tetap ada di tabel (`cicil_pribadi`).
+Ada juga 124 rumah belum gugur yang hanya berlabel "cash bertahap". Label itu kotak centang di rumah123 dan Pinhome yang sering diisi agen untuk semua iklan, jadi tidak saya pakai untuk melonggarkan harga. Kolomnya tetap ada di tabel (`cicil_pribadi`).
 
 Yang perlu ditanyakan ke penjual sebelum survei: besar DP, lama cicilan, apa yang terjadi kalau telat bayar, kapan sertifikat dibalik nama (sebelum atau sesudah lunas), dan apakah perjanjiannya dibuat di notaris. Cicilan pribadi berarti sertifikat biasanya masih atas nama penjual sampai lunas.
 
@@ -383,33 +404,33 @@ Kolom "sisa" dihitung berurutan dari atas. Kolom "gugur" adalah jumlah rumah yan
 
 | Kriteria | Sisa | Gugur di kriteria ini |
 |---|---|---|
-| Semua rumah yang terkumpul (iklan ganda sudah digabung) | 5.779 |  |
-| Harga sampai 500 jt, atau sampai 700 jt kalau bisa dicicil tanpa bunga, harga ditulis, bukan over kredit | 1.869 | 3.910 |
-| Luas tanah minimal 36 m² | 1.748 | 121 |
-| Di dalam cluster, one gate, atau komplek | 926 | 890 |
-| Mobil sampai depan rumah | 921 | 56 |
-| Carport ada atau mungkin dibuat | 917 | 5 |
-| Paling lama 25 menit ke gerbang tol arah Senayan pada pagi hari | 537 | 369 |
-| Tidak ada catatan banjir | 505 | 49 |
-| Lolos semua, tidak ada yang belum jelas, lokasi sudah tepat | 19 |  |
+| Semua rumah yang terkumpul (iklan ganda sudah digabung) | 6.151 |  |
+| Harga sampai 500 jt, atau sampai 700 jt kalau bisa dicicil tanpa bunga, harga ditulis, bukan over kredit | 1.967 | 4.184 |
+| Luas tanah minimal 36 m² | 1.830 | 137 |
+| Di dalam cluster, one gate, atau komplek | 981 | 924 |
+| Mobil sampai depan rumah | 976 | 58 |
+| Carport ada atau mungkin dibuat | 972 | 5 |
+| Paling lama 25 menit ke gerbang tol arah Senayan pada pagi hari | 571 | 390 |
+| Tidak ada catatan banjir | 539 | 53 |
+| Lolos semua, tidak ada yang belum jelas, lokasi sudah tepat | 22 |  |
 
-Dari 515 rumah yang belum gugur, 496 masih perlu dicek. Penyebab terbanyak: lokasi masih perkiraan (445 rumah), banjir belum jelas (219), dan rumah baru yang reputasi developernya belum terbukti (137). Sebelas rumah lain tidak punya titik lokasi sama sekali.
+Dari 549 rumah yang belum gugur, 527 masih perlu dicek. Penyebab terbanyak: lokasi masih perkiraan (473 rumah), banjir belum jelas (229), dan rumah baru yang reputasi developernya belum terbukti (146). Sebelas rumah lain tidak punya titik lokasi sama sekali.
 
-Sebaran 19 rumah yang lolos semua dan 496 yang perlu dicek:
+Sebaran 22 rumah yang lolos semua dan 527 yang perlu dicek:
 
 | Wilayah | Lolos semua | Perlu dicek |
 |---|---|---|
 | Jakarta | 0 | 15 |
-| Pondok Gede, Jatiasih, Kota Bekasi | 5 | 61 |
-| Bekasi lain (kabupaten, atau kota dan kabupaten belum jelas) | 1 | 87 |
-| Depok | 5 | 160 |
-| Bogor, Tangerang, dan lainnya | 8 | 173 |
+| Pondok Gede, Jatiasih, Kota Bekasi | 5 | 63 |
+| Bekasi lain (kabupaten, atau kota dan kabupaten belum jelas) | 2 | 91 |
+| Depok | 5 | 172 |
+| Bogor, Tangerang, dan lainnya | 10 | 186 |
 
-14 rumah yang lolos semua di luar wilayah yang kalian sebut ada di tabel kandidat (status "lolos semua"), di Cibubur, Cilebut, Cisauk, Legok, Pancoran Mas, Sawangan, Setu, Sukmajaya, Tajur Halang, Tanah Sareal.
+17 rumah yang lolos semua di luar wilayah yang kalian sebut ada di tabel kandidat (status "lolos semua"), di Cibubur, Cikarang Selatan, Cilebut, Cileungsi, Cisauk, Legok, Pancoran Mas, Sawangan, Setu, Sukmajaya, Tajur Halang, Tanah Sareal.
 
 ## Kriteria yang layak dilonggarkan
 
-1. **Komplek, khusus untuk Jakarta.** Dari 203 rumah Jakarta yang lolos harga, 155 gugur karena bukan di cluster atau komplek, dan 100 di antaranya gugur hanya karena itu. Tujuh rumah yang gugur karena bukan komplek punya luas tanah cukup dan iklannya menyebut akses mobil. Empat di antaranya (Cilangkap, Cipayung, Jl. Sonton, dan Pondok Kelapa) sudah kalian masukkan pada 18 November, jadi sekarang dihitung lengkap di bagian rumah kiriman kalian. Pondok Kelapa sudah terjual (22 November).
+1. **Komplek, khusus untuk Jakarta.** Dari 211 rumah Jakarta yang lolos harga, 161 gugur karena bukan di cluster atau komplek, dan 102 di antaranya gugur hanya karena itu. Tujuh rumah yang gugur karena bukan komplek punya luas tanah cukup dan iklannya menyebut akses mobil. Empat di antaranya (Cilangkap, Cipayung, Jl. Sonton, dan Pondok Kelapa) sudah kalian masukkan pada 18 November, jadi sekarang dihitung lengkap di bagian rumah kiriman kalian. Pondok Kelapa sudah terjual (22 November).
 
    | Lokasi menurut iklan | Harga | LT | Iklan |
    |---|---|---|---|
@@ -422,8 +443,8 @@ Sebaran 19 rumah yang lolos semua dan 496 yang perlu dicek:
    | Kalisari, dekat Cijantung | 500 jt | 50 | [Threads](https://www.threads.com/@mr.yoginugraha/post/Dfr3gR3j6Nb) |
 
    Dua rumah di Lenteng Agung masuk daerah yang kalian sebut pilihan terakhir.
-2. **Harga sampai 600 jt.** Menambah 20 rumah komplek di Jakarta dan 119 di Kota Bekasi sebelum dicek banjir dan tol. Ini bertentangan dengan batas 400 jt, jadi hanya berguna kalau harga bisa ditawar jauh.
-3. **Waktu ke gerbang sampai 35 menit.** Hanya menambah 31 rumah di Kota Bekasi. Tidak sepadan.
+2. **Harga sampai 600 jt.** Menambah 24 rumah komplek di Jakarta dan 124 di Kota Bekasi sebelum dicek banjir dan tol. Ini bertentangan dengan batas 400 jt, jadi hanya berguna kalau harga bisa ditawar jauh.
+3. **Waktu ke gerbang sampai 35 menit.** Hanya menambah 33 rumah di Kota Bekasi. Tidak sepadan.
 
 Yang tidak saya sarankan dilonggarkan: banjir dan akses mobil.
 
@@ -457,14 +478,14 @@ Developer: saya tidak menemukan developer dengan keluhan tertulis di antara kand
 
 ## Keterbatasan data
 
-- **Lokasi.** Hanya 59 dari 515 rumah yang belum gugur punya titik tepat atau titik komplek. Untuk rumah bernomor, titik komplek saya cari dari nama komplek, alamat, atau patokan di iklan lewat Google Maps dan OpenStreetMap. Itu tetap titik komplek, bukan titik rumah.
+- **Lokasi.** Hanya 65 dari 549 rumah yang belum gugur punya titik tepat atau titik komplek. Untuk rumah bernomor, titik komplek saya cari dari nama komplek, alamat, atau patokan di iklan lewat Google Maps dan OpenStreetMap. Itu tetap titik komplek, bukan titik rumah.
 - **Banjir di DKI.** Data BPBD per RT hanya 2021 sampai 2024. Banjir 2025 dan 2026 belum masuk, padahal Maret 2026 ada banjir di Cilangkap, Cibubur, Ciracas, dan Cipinang Melayu.
 - **Banjir di luar DKI.** Tidak ada data per RT. Saya memakai tiga hal: indeks bahaya banjir InaRISK BNPB (peta model dengan kotak 100 m, bukan catatan kejadian), jarak dan beda tinggi ke sungai terdekat (data ketinggian kasar, bisa meleset beberapa meter), dan daftar perumahan yang pernah diberitakan banjir. Daftar itu lengkap untuk Kota Bekasi (2021, 2025, 2026) tetapi tipis untuk Kabupaten Bekasi, Depok, Bogor, dan Tangerang. Rumah yang tidak ada di daftar belum tentu bebas banjir.
 - **Waktu tempuh.** Server rute publik OSRM tidak tahu kemacetan. Saya mengalikan hasilnya dengan 2,4. Angka itu dari 12 rute yang saya bandingkan dengan Google Maps untuk Senin pukul 06.30 (`data/kalibrasi_macet.csv`). Selisih per rute bisa 5 menit. Untuk sepuluh rumah di atas saya tulis juga angka Google.
 - **Gerbang tol.** Dari 401 gardu di OpenStreetMap, 173 gerbang terbukti pintu masuk dengan rute tol menerus ke arah Senayan. Aturannya ada di `sql/03_gerbang.sql`. Gerbang yang rutenya ke Senayan memutar jauh tetap dihitung selama tidak perlu keluar tol.
-- **Akses mobil dan carport.** Dibaca dari kata-kata di iklan. 104 rumah yang belum gugur tidak menyebut akses mobil sama sekali. Untuk sepuluh rumah pertama saya melihat fotonya.
+- **Akses mobil dan carport.** Dibaca dari kata-kata di iklan. 107 rumah yang belum gugur tidak menyebut akses mobil sama sekali. Untuk sepuluh rumah pertama saya melihat fotonya.
 - **Komplek.** Mengikuti penanda dari `komplek.py` di folder galeri (folder 23). Iklan yang tidak menulis kata cluster, komplek, atau perumahan dianggap bukan komplek, walaupun bisa saja sebenarnya di dalam komplek.
-- **Iklan aktif.** Iklan rumah123 dicek ulang 29 November 2026 (66 sudah hilang dan tidak ditampilkan). Iklan Pinhome diambil 22 dan 29 November. Iklan 22 November yang tidak muncul lagi tetap disimpan dan tidak dicek ulang. Post Threads tidak bisa dicek tanpa login, jadi hanya tanggal postnya yang saya tulis.
+- **Iklan aktif.** Iklan rumah123 dicek ulang 4 Desember 2026 (67 sudah hilang dan tidak ditampilkan). Iklan Pinhome diambil 22 dan 29 November. Iklan 22 November yang tidak muncul lagi tetap disimpan dan tidak dicek ulang. Post Threads tidak bisa dicek tanpa login, jadi hanya tanggal postnya yang saya tulis.
 - **Developer.** Reputasi tidak bisa dibuktikan dari data yang ada. Semua rumah baru saya tandai "belum jelas", tidak ada yang saya loloskan.
 - **Sekolah.** Peringkat hanya ada untuk SMA (UTBK 2022, SNPMB tidak lagi merilis peringkat) dan sebagian SMP (TKA 2026 DKI, daftar media). SD tidak punya peringkat resmi. Peringkat sekolah di Jakarta Selatan, Jakarta Barat, Depok, Bogor, dan Tangerang belum dikumpulkan. Jarak jalan ke sekolah dihitung OSRM tanpa macet, dan bisa jauh lebih panjang dari jarak garis lurus kalau ada tol atau sungai di antaranya (contoh: Kansa Residence 1,2 km garis lurus ke SMPN 49, tetapi 5,3 km lewat jalan).
 - **Cicil tanpa bunga.** Hanya dibaca dari kata-kata iklan. Batas 700 jt untuk rumah seperti ini adalah anggapan saya.
