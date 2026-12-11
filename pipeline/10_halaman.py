@@ -200,11 +200,12 @@ def main() -> None:
     (OUT / "index.html").write_text(halaman("Shortlist rumah untuk disurvei", md_ke_html(md), "index.html", n_galeri),
                                     encoding="utf-8")
 
-    pakai = ["no", "status", "kelompok_wilayah", "harga_jt", "luas_tanah_m2", "komplek", "lokasi", "ketepatan_lokasi",
+    pakai = ["no", "status", "kelompok_wilayah", "area_fokus", "harga_jt", "luas_tanah_m2", "komplek", "lokasi",
+             "ketepatan_lokasi", "km_ke_tamini_square", "menit_ke_tamini_square_pagi",
              "gerbang_tol", "menit_ke_gerbang_pagi", "km_ke_manggala", "k_banjir", "banjir_dasar", "jarak_badan_tol_m",
              "km_ke_sekolah_paling_favorit", "sekolah_paling_favorit_terdekat", "m_ke_sd_negeri", "sd_negeri_terdekat",
              "sekolah_favorit_2km", "cicil_pribadi", "k_mobil", "k_carport", "k_developer", "yang_perlu_dicek",
-             "gugur_karena", "pilihan_kalian", "sumber", "link", "foto"]
+             "gugur_karena", "pilihan_kalian", "wilayah_fokus", "dikecualikan", "area_kecuali", "sumber", "link", "foto"]
     baris = []
     for r in semua:
         if r["sumber"] == "Catatan survei" or r.get("duplikat_dari"):
@@ -216,40 +217,49 @@ def main() -> None:
            "yang kalian kirim sendiri (tanda <span class=\"pl\">pilihan kalian</span>, ikut tampil walau gugur). "
            "Daftar lengkap termasuk yang gugur ada di <a href=\"kandidat.csv\">kandidat.csv</a>. "
            "Pilih urutan di kotak Urutkan atau klik judul kolom. Klik foto untuk melihatnya lebih besar.</p>"
+           "<p>Sejak 11 Desember 2026 nomor hanya untuk wilayah fokus sekitar Tamini Square (Kramat Jati, Makasar, "
+           "Lubang Buaya, Bambu Apus, Ceger, Cipayung, Setu), urut waktu ke Tamini Square. Harga sampai 760 jt.</p>"
            '<label>Urutkan <select id="urut">'
+           '<option value="no">Nomor di shortlist</option>'
+           '<option value="menit_ke_tamini_square_pagi">Waktu ke Tamini Square (menit, pagi)</option>'
            '<option value="harga_jt">Harga termurah</option>'
            '<option value="km_ke_manggala">Jarak ke Manggala Wanabakti (km jalan lewat tol)</option>'
            '<option value="km_ke_sekolah_paling_favorit">Jarak ke sekolah paling favorit (km jalan)</option>'
            '<option value="menit_ke_gerbang_pagi">Waktu ke gerbang tol terdekat (menit, pagi)</option>'
            '<option value="m_ke_sd_negeri">Jarak ke SD negeri terdekat</option>'
-           '<option value="no">Nomor di shortlist</option></select></label> '
+           '</select></label> '
            '<input id="cari" placeholder="cari komplek atau lokasi" size="24">'
            '<select id="st"><option value="">semua status</option><option>lolos semua</option><option>perlu dicek</option>'
            '<option>gugur</option></select>'
            '<select id="wil"><option value="">semua wilayah</option></select>'
-           '<label><input type="checkbox" id="pil"> hanya pilihan kalian</label> <span id="jml"></span>'
+           '<label><input type="checkbox" id="pil"> hanya pilihan kalian</label> '
+           '<label><input type="checkbox" id="kecuali" checked> sembunyikan Jatiasih, Jatiwarna, Jatimakmur</label> '
+           '<label><input type="checkbox" id="fokus"> hanya wilayah fokus</label> <span id="jml"></span>'
            '<div class="tw"><table id="t"><thead></thead><tbody></tbody></table></div>')
     skrip = "<script>const K=" + json.dumps(pakai) + ";const B=" + json.dumps(baris, ensure_ascii=False) + """;
 const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const I=Object.fromEntries(K.map((k,i)=>[k,i]));
-const nama={no:'No',status:'Status',kelompok_wilayah:'Wilayah',harga_jt:'Harga (jt)',luas_tanah_m2:'LT',komplek:'Komplek',lokasi:'Lokasi di iklan',
+const nama={no:'No',status:'Status',kelompok_wilayah:'Wilayah',area_fokus:'Wilayah fokus',
+km_ke_tamini_square:'Km ke Tamini Square',menit_ke_tamini_square_pagi:'Menit ke Tamini (pagi)',area_kecuali:'Dikecualikan',harga_jt:'Harga (jt)',luas_tanah_m2:'LT',komplek:'Komplek',lokasi:'Lokasi di iklan',
 ketepatan_lokasi:'Titik',gerbang_tol:'Gerbang tol',menit_ke_gerbang_pagi:'Menit ke gerbang (pagi)',km_ke_manggala:'Km ke Manggala',
 k_banjir:'Banjir',banjir_dasar:'Dasar banjir',jarak_badan_tol_m:'Badan tol (m)',km_ke_sekolah_paling_favorit:'Km ke sekolah paling favorit',
 sekolah_paling_favorit_terdekat:'Sekolah paling favorit terdekat',m_ke_sd_negeri:'M ke SD negeri',sd_negeri_terdekat:'SD negeri terdekat',
 sekolah_favorit_2km:'Sekolah favorit dalam 2 km',cicil_pribadi:'Cicil tanpa bank',k_mobil:'Mobil',k_carport:'Carport',k_developer:'Developer',
 yang_perlu_dicek:'Perlu dicek',gugur_karena:'Gugur karena',sumber:'Sumber',link:'Iklan'};
-const ANGKA=['no','harga_jt','luas_tanah_m2','menit_ke_gerbang_pagi','km_ke_manggala','jarak_badan_tol_m','km_ke_sekolah_paling_favorit','m_ke_sd_negeri'];
-const SEMBUNYI=['foto','pilihan_kalian'];
+const ANGKA=['no','harga_jt','km_ke_tamini_square','menit_ke_tamini_square_pagi','luas_tanah_m2','menit_ke_gerbang_pagi','km_ke_manggala','jarak_badan_tol_m','km_ke_sekolah_paling_favorit','m_ke_sd_negeri'];
+const SEMBUNYI=['foto','pilihan_kalian','wilayah_fokus','dikecualikan'];
 const U=[I.foto,...K.keys()].filter((i,n)=>n===0||!SEMBUNYI.includes(K[i]));
 const P=['lokasi','banjir_dasar','yang_perlu_dicek','gugur_karena','sekolah_favorit_2km'];
-let urut=I.harga_jt,naik=true;
+let urut=I.no,naik=true;
 [...new Set(B.map(r=>r[I.kelompok_wilayah]))].sort().forEach(w=>document.getElementById('wil').insertAdjacentHTML('beforeend','<option>'+esc(w)+'</option>'));
 document.querySelector('#t thead').innerHTML='<tr>'+U.map(i=>K[i]==='foto'?'<th>Foto</th>':'<th class="s" data-i="'+i+'">'+nama[K[i]]+'</th>').join('')+'</tr>';
 function gambar(){
   const c=document.getElementById('cari').value.toLowerCase(),s=document.getElementById('st').value,w=document.getElementById('wil').value,
-        pil=document.getElementById('pil').checked;
+        pil=document.getElementById('pil').checked,kec=document.getElementById('kecuali').checked,
+        fok=document.getElementById('fokus').checked;
   const angka=ANGKA.includes(K[urut]);
   const r=B.filter(x=>(!s||x[I.status]===s)&&(!w||x[I.kelompok_wilayah]===w)&&(!pil||x[I.pilihan_kalian]==='True')
+      &&(!kec||x[I.dikecualikan]!=='True')&&(!fok||x[I.wilayah_fokus]==='True')
       &&(!c||(x[I.komplek]+' '+x[I.lokasi]).toLowerCase().includes(c)))
     .sort((a,b)=>{let p=a[urut],q=b[urut];if(angka){p=p===''?1e9:+p;q=q===''?1e9:+q;return (naik?p-q:q-p)||(+a[I.harga_jt]-+b[I.harga_jt])}
       return naik?String(p).localeCompare(q):String(q).localeCompare(p)});
@@ -264,7 +274,7 @@ function gambar(){
 }
 document.querySelectorAll('th.s').forEach(t=>t.onclick=()=>{const i=+t.dataset.i;naik=urut===i?!naik:true;urut=i;gambar()});
 document.getElementById('urut').onchange=e=>{urut=I[e.target.value];naik=true;gambar()};
-['cari','st','wil','pil'].forEach(i=>document.getElementById(i).oninput=gambar);gambar();</script>"""
+['cari','st','wil','pil','kecuali','fokus'].forEach(i=>document.getElementById(i).oninput=gambar);gambar();</script>"""
     (OUT / "kandidat.html").write_text(halaman("Tabel kandidat rumah", isi, "kandidat.html", n_galeri, skrip),
                                        encoding="utf-8")
     print("index.html dan kandidat.html ditulis,", len(baris), "rumah di tabel")

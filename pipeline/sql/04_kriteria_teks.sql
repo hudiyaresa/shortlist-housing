@@ -57,13 +57,12 @@ SELECT
          WHEN rp < 100e6 THEN 'bukan harga rumah'
          WHEN rp <= 400e6 THEN 'sampai 400 jt'
          WHEN rp <= 500e6 THEN '400 sampai 500 jt'
-         WHEN cicil_tanpa_bunga AND rp <= 700e6 THEN '500 sampai 700 jt, bisa cicil tanpa bunga'
-         ELSE 'di atas 500 jt' END AS harga_kelas,
-    -- harga: sampai 500 jt. Rumah yang bisa dicicil langsung ke pemilik atau developer tanpa bunga (disebut jelas di
-    -- iklan) boleh sampai 700 jt, karena tidak butuh bank. Batas 700 jt adalah anggapan, ubah di sini kalau perlu.
+         WHEN rp <= 760e6 THEN '500 sampai 760 jt'
+         ELSE 'di atas 760 jt' END AS harga_kelas,
+    -- harga: sampai 760 jt sejak 11 Des 2026 (fokus Jakarta Timur sekitar Tamini Square, permintaan pengguna).
+    -- Sebelumnya 500 jt, atau 700 jt kalau bisa dicicil tanpa bunga; kolom cicil_pribadi tetap dicatat.
     CASE WHEN rp IS NULL OR over_kredit OR rp < 100e6 THEN 'tidak'
-         WHEN rp <= 500e6 THEN 'ya'
-         WHEN cicil_tanpa_bunga AND rp <= 700e6 THEN 'ya'
+         WHEN rp <= 760e6 THEN 'ya'
          ELSE 'tidak' END AS k_harga,
     -- luas tanah
     CASE WHEN lt IS NULL THEN 'belum jelas' WHEN lt >= 36 THEN 'ya' ELSE 'tidak' END AS k_lt,

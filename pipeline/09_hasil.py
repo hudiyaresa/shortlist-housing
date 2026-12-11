@@ -20,13 +20,15 @@ from PIL import Image
 
 from umum import GALERI_OUT, HERE, OCR_FOTO, OUT, con
 
-# Nomor rumah di shortlist_rumah.md, peta, dan tabel dihitung ulang tiap run (hitung_nomor):
-#   1. rumah yang lolos semua kriteria di wilayah kalian (Jakarta, Pondok Gede, Jatiasih, Kota Bekasi), urut waktu ke
-#      gerbang tol (angka Google Maps kalau sudah dicek, selain itu model)
-#   2. cadangan yang dipilih tangan (CADANGAN), urut seperti di daftar
-#   3. rumah kiriman kalian (data/pilihan.csv) yang belum bernomor, urut seperti di file itu
+# Nomor rumah di shortlist_rumah.md, peta, dan tabel dihitung ulang tiap run (hitung_nomor). Sejak 11 Des 2026 nomor
+# hanya untuk wilayah fokus sekitar Tamini Square (kolom fokus dari 08b_fokus.py), tanpa wilayah yang dikecualikan:
+#   1. rumah fokus yang lolos semua kriteria, urut waktu ke Tamini Square pada pagi hari
+#   2. rumah fokus yang belum gugur dan masih perlu dicek, urut waktu ke Tamini Square
+#   3. cadangan yang dipilih tangan (CADANGAN), lalu rumah kiriman kalian (data/pilihan.csv) yang ada di wilayah fokus
 # Rumah di data/dicoret.csv dan iklan ganda tidak diberi nomor, jadi rumah di bawahnya otomatis naik.
-CADANGAN = ["T-911ec913", "T-6db17fd0", "T-38b721b8", "T-975592fb", "T-8692d453"]
+# Cadangan lama (fokus Bekasi, sampai 6 Des 2026): T-911ec913, T-6db17fd0, T-38b721b8, T-975592fb, T-8692d453.
+CADANGAN: list[str] = []
+TAMINI = (-6.2911849, 106.8821037)  # sama dengan 08b_fokus.py
 NOMOR: dict[str, int] = {}
 
 NAMA = {"T-553d3b77": "Kansa Residence, Kramat Jati", "R-hos16335281": "Mini cluster Kemangsari, Jaticempaka",
@@ -39,7 +41,11 @@ NAMA = {"T-553d3b77": "Kansa Residence, Kramat Jati", "R-hos16335281": "Mini clu
         "T-ae7e9090": "Komplek Alastua, Semanan", "T-ccab0a9b": "Cluster di Pekayon",
         "T-15a345ee": "AS Cluster Jatisari", "T-6489b9a9": "Kavling Azzahra 1, Cilangkap",
         "T-12f53c23": "Rumah indent di Cipayung", "T-3fa7085b": "Jl. Sonton, Lenteng Agung",
-        "T-97341809": "Rumah di Pondok Kelapa, Duren Sawit"}
+        "T-97341809": "Rumah di Pondok Kelapa, Duren Sawit",
+        # fokus Tamini Square sejak 11 Des 2026
+        "T-ed203d23": "Rumah studio dalam cluster, Kramat Jati", "T-4a4853d2": "Cluster baru berkolam renang, Condet",
+        "T-d5017e94": "Cluster 27 unit, Bambu Apus", "R-hos42234493": "Cluster 2 lantai, Makasar",
+        "R-hos40664148": "Pondok Gede House, Halim", "T-4d27d29d": "Cluster Cipayung dekat McD Cipayung"}
 
 KOLOM = """id_rumah, status, kelompok_wilayah,
     CASE sumber WHEN 'Threads' THEN 'Threads' ELSE sumber END AS sumber,
@@ -57,10 +63,12 @@ KOLOM = """id_rumah, status, kelompok_wilayah,
     sdn_nama AS sd_negeri_terdekat, cast(sdn_m AS INTEGER) AS m_ke_sd_negeri, n_sd_2km, n_sdn_2km,
     n_fav_2km AS n_sekolah_favorit_2km, fav_2km AS sekolah_favorit_2km,
     km_top_jalan AS km_ke_sekolah_paling_favorit, top_nama AS sekolah_paling_favorit_terdekat,
-    km_fav_jalan AS km_ke_sekolah_favorit, fav_nama AS sekolah_favorit_terdekat, link"""
+    km_fav_jalan AS km_ke_sekolah_favorit, fav_nama AS sekolah_favorit_terdekat,
+    coalesce(fokus, false) AS wilayah_fokus, area_fokus, coalesce(dikecualikan, false) AS dikecualikan, area_kecuali,
+    km_tamini AS km_ke_tamini_square, mnt_tamini_pagi AS menit_ke_tamini_square_pagi, link"""
 
 
-DIBUAT = "6 Desember 2026"
+DIBUAT = "11 Desember 2026"
 GALERI_PUBLIK = "https://hudiyaresa.github.io/house-listing-gallery/#map"
 HP = re.compile(r"(?<![0-9A-Za-z])(?:\+?62|0)8\d[\d\s.\-]{7,13}\d(?![0-9A-Za-z])")
 # di foto, nomor sering ditulis renggang ("+62 812 ..."), jadi polanya dibuat lebih longgar
@@ -147,10 +155,13 @@ def hitung_nomor(c) -> dict[str, int]:
     NOMOR.clear()
     aktif = {r[0] for r in c.execute(
         "SELECT id_rumah FROM kandidat WHERE duplikat_dari IS NULL AND status <> 'dicoret'").fetchall()}
+    fokus = {r[0] for r in c.execute(
+        "SELECT id_rumah FROM kandidat WHERE fokus AND NOT coalesce(dikecualikan, false)").fetchall()}
     urut = [r[0] for r in c.execute("""
         SELECT id_rumah FROM kandidat
-        WHERE status = 'lolos semua' AND wilayah_urut <= 2 AND duplikat_dari IS NULL
-        ORDER BY coalesce(mnt_gerbang_google, mnt_gerbang_pagi), mnt_gerbang_pagi, rp""").fetchall()]
+        WHERE status IN ('lolos semua', 'perlu dicek') AND fokus AND NOT coalesce(dikecualikan, false)
+          AND duplikat_dari IS NULL
+        ORDER BY CASE status WHEN 'lolos semua' THEN 1 ELSE 2 END, mnt_tamini_pagi NULLS LAST, km_tamini, rp""").fetchall()]
     urut += [i for i in CADANGAN if i in aktif]
     kode = [b.split(";")[0] for b in (HERE / "data" / "pilihan.csv").read_text(encoding="utf-8").splitlines()[1:] if b]
     rows = c.execute("SELECT id_rumah, link FROM kandidat WHERE pilihan AND duplikat_dari IS NULL").fetchall()
@@ -158,7 +169,7 @@ def hitung_nomor(c) -> dict[str, int]:
         cocok = [i for i, ln in rows if k in (ln or "")]
         if not cocok:
             print(f"pilihan {k}: belum ada di data")
-        elif cocok[0] in aktif:
+        elif cocok[0] in aktif and cocok[0] in fokus:
             urut.append(cocok[0])
     for i in urut:
         if i in aktif and i not in NOMOR:
@@ -187,6 +198,9 @@ def main() -> None:
     rumah = []
     for r in c.execute(f"""SELECT {KOLOM} FROM kandidat
                            WHERE (k_harga = 'ya' OR pilihan) AND lat IS NOT NULL AND duplikat_dari IS NULL
+                             -- yang gugur hanya yang di sekitar wilayah fokus (km_tamini diisi untuk radius 12 km),
+                             -- supaya peta tidak terlalu berat sejak batas harga 760 jt
+                             AND (status <> 'gugur' OR fokus OR km_tamini IS NOT NULL OR pilihan)
                              AND NOT (sumber = 'Catatan survei' AND coalesce(link, '') = '')""").fetchall():
         d = dict(zip(kol, r))
         rumah.append({
@@ -204,6 +218,8 @@ def main() -> None:
             "sdn": d["sd_negeri_terdekat"], "msdn": d["m_ke_sd_negeri"], "kmt": d["km_ke_sekolah_paling_favorit"],
             "tn": d["sekolah_paling_favorit_terdekat"], "kmf": d["km_ke_sekolah_favorit"],
             "fn": d["sekolah_favorit_terdekat"],
+            "fk": bool(d["wilayah_fokus"]), "af": d["area_fokus"] or "", "ex": bool(d["dikecualikan"]),
+            "ak": d["area_kecuali"] or "", "ktm": d["km_ke_tamini_square"], "mtm": d["menit_ke_tamini_square_pagi"],
         })
     gerbang = [{"nm": r[0], "la": round(r[1], 5), "lo": round(r[2], 5), "ruas": r[3]}
                for r in c.execute("SELECT nama, lat, lon, ruas_pertama FROM gerbang").fetchall()]
@@ -222,7 +238,7 @@ def main() -> None:
         if r[5] in ("top", "fav") or any(abs(r[7] - a) < 0.02 and abs(r[8] - b) < 0.02 for a, b in tampil):
             sekolah.append({"nm": r[0], "g": r[1], "j": r[2], "n": r[3] == "negeri", "a": r[4] or "", "t": r[5] or "",
                             "pk": r[6] or "", "la": round(r[7], 5), "lo": round(r[8], 5)})
-    data = {"rumah": rumah, "gerbang": gerbang, "tol": tol, "banjir": banjir, "sekolah": sekolah,
+    data = {"rumah": rumah, "gerbang": gerbang, "tol": tol, "banjir": banjir, "sekolah": sekolah, "tamini": list(TAMINI),
             "galeri": GALERI_PUBLIK, "n_galeri": c.execute("SELECT count(*) FROM rumah").fetchone()[0],
             "dibuat": DIBUAT}
     templat = (HERE / "peta_templat.html").read_text(encoding="utf-8")

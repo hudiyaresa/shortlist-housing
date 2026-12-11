@@ -78,7 +78,7 @@ FROM h;
 CREATE OR REPLACE TABLE corong AS
 WITH a AS (SELECT * FROM kandidat WHERE duplikat_dari IS NULL)
 SELECT 1 AS urut, 'Semua rumah yang terkumpul' AS tahap, count(*) AS sisa, NULL::BIGINT AS gugur_sendiri FROM a
-UNION ALL SELECT 2, 'Harga sampai 500 jt, atau sampai 700 jt kalau bisa dicicil tanpa bunga (bukan over kredit, harga ditulis)', count(*) FILTER (k_harga = 'ya'),
+UNION ALL SELECT 2, 'Harga sampai 760 jt (bukan over kredit, harga ditulis)', count(*) FILTER (k_harga = 'ya'),
                  count(*) FILTER (k_harga = 'tidak') FROM a
 UNION ALL SELECT 3, 'Luas tanah minimal 36 m2', count(*) FILTER (k_harga = 'ya' AND k_lt <> 'tidak'),
                  count(*) FILTER (k_harga = 'ya' AND k_lt = 'tidak') FROM a
