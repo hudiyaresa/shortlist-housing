@@ -55,3 +55,9 @@ R-hos42449181;duplikat;T-0b921701;rumah123 untuk rumah yang sama dengan nomor 2 
 T-1a6f3db4;k_komplek;tidak;iklan menulis rumah kavling non cluster
 R-hos42907407;wilayah_urut;3;iklan menulis komplek Kota Serang Baru, Cibarusah, Kab. Bekasi, bukan Bekasi Timur
 P-ph2310284;wilayah_urut;5;deskripsi iklan menulis Jl. Raya Duren Baru, Pasir Angin, Bojonggede, Kab. Bogor, bukan Matraman
+T-f9000278;duplikat;T-4d27d29d;Cluster Cipayung 650 jt yang sama: LT 60 LB 45, 2 KT 2 KM, SHM IMB PBB, dekat McD Cipayung, agensi GMP yang sama
+T-3fb7137f;duplikat;T-4d27d29d;Cluster Cipayung 650 jt yang sama, teks iklan sama (harga terjun bebas, dekat McD Cipayung)
+P-ph3159206;duplikat;T-4d27d29d;Cluster Cipayung 650 jt yang sama di Pinhome (LT 60 LB 45, Ceger dekat McD Cipayung)
+P-ph3158427;duplikat;P-ph3158464;rumah 2 lantai Jl. Arjuna dekat Halim yang sama (LT 70 LB 66, 4 KT, 750 jt)
+P-ph3158425;duplikat;P-ph3158464;rumah 2 lantai Jl. Arjuna dekat Halim yang sama (LT 70 LB 66, 4 KT, 750 jt)
+T-d5017e94;lt;30;tipe Alamanda 35/30 (LB 35, LT 30) yang 475 jt, tipe Bougenville 55/60 harganya 795 jt
