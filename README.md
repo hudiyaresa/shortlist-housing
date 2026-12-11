@@ -7,6 +7,10 @@ car access, flood history, and how long it takes to drive to a toll gate that ac
 Result of the 15 November 2026 run (2,189 listings after merging duplicate ads): 14 houses pass every hard rule,
 and 5 of them are in the areas we want.
 
+Since 11 December 2026 the search focuses on East Jakarta around Tamini Square (Kramat Jati, Makasar, and the
+northern part of Cipayung), where the office shuttle and the Taman Mini toll gates are, with a price cap of
+Rp 760M. Jatiasih, Jatiwarna and Jatimakmur in Bekasi are hidden by default on the map and in the table.
+
 Pages (in Indonesian, because the listings, addresses and flood reports are Indonesian):
 
 - Shortlist and reasoning: https://hudiyaresa.github.io/shortlist-housing/
@@ -46,6 +50,9 @@ Pages (in Indonesian, because the listings, addresses and flood reports are Indo
 7. `07_spasial` and `08_kandidat` join everything in SQL: point in flood polygon, distance to the nearest toll road
    body, distance and height above the nearest river, fastest gate, and a named list of housing estates that made the
    news for flooding (`data/banjir_bernama.csv`).
+8b. `08b_fokus` marks the focus area with district boundaries from OpenStreetMap and gets road distance and time to
+   Tamini Square. OpenStreetMap has no district boundaries for south Bekasi, so the excluded areas there use the
+   nearest village centre from Nominatim instead. Only houses in the focus area get a number.
 8. `09_hasil` and `10_halaman` write the CSV files, the map and the pages. They also pick up to three photos per
    house. Photos whose OCR text contains a phone number are skipped, and brochure-style images go last.
 
