@@ -10,6 +10,8 @@ and 5 of them are in the areas we want.
 Since 11 December 2026 the search focuses on East Jakarta around Tamini Square (Kramat Jati, Makasar, and the
 northern part of Cipayung), where the office shuttle and the Taman Mini toll gates are, with a price cap of
 Rp 760M. Jatiasih, Jatiwarna and Jatimakmur in Bekasi are hidden by default on the map and in the table.
+Since 17 December, houses in the focus area that are not inside a cluster or housing complex get numbers too,
+after the ones that are. A "clusters and complexes only" box, ticked by default, hides them until you untick it.
 
 Pages (in Indonesian, because the listings, addresses and flood reports are Indonesian):
 
