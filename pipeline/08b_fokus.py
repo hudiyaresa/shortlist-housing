@@ -57,6 +57,11 @@ TEKS_KECUALI = re.compile(r"(?i)\bjati\s*(asih|warna|makmur|sari|luhur|mekar|ras
 # titik perkiraan di tengah kelurahan Cipayung sering berasal dari teks "Pondok Ranggon, Cipayung" atau "Cilangkap":
 # yang menyebut daerah selatan ini tidak dihitung fokus kalau titiknya hanya perkiraan
 TEKS_SELATAN = re.compile(r"(?i)\b(pondok\s*rang+on|rang+on\s*jaya|cilangkap|munjul|cibubur)\b")
+# lokasi yang DIAWALI kelurahan/kecamatan di luar fokus (Ciracas, Pasar Rebo): pin perkiraan di tepi Cipayung tidak
+# membuatnya fokus. Hanya awal teks, karena "Cipayung, ..., Ciracas" berarti rumahnya di Cipayung.
+# lokasi yang menyebut Depok atau Cimanggis ("Cipayung, Depok"): Cipayung yang dimaksud Cipayung Depok, bukan Jakarta Timur
+TEKS_DEPOK = re.compile(r"(?i)\b(depok|cimanggis)\b")
+AWAL_LUAR = re.compile(r"(?i)^\s*(kelapa\s*dua\s*wetan|ciracas|kalisari|cijantung|pasar\s*rebo|gedong|cibubur)\b")
 TEKS_FOKUS = re.compile(r"(?i)\b(kramat\s*jati|makasar|pinang\s*ranti|halim|cililitan|cawang|batu\s*ampar|"
                         r"balekambang|bale\s*kambang|condet|kampung\s*tengah|lubang\s*buaya|bambu\s*apus|ceger)\b")
 
@@ -169,7 +174,9 @@ def main() -> None:
             kel = "Jati" + m[1].lower()
             area_k = f"{KEL_KECUALI.get(kel, kel)} ({kel}, dari teks lokasi)" if KEL_KECUALI.get(kel, kel) != kel \
                 else f"{kel} (dari teks lokasi)"
-        if area_k or (area_f and (kira or lat is None) and TEKS_SELATAN.search(teks + " " + judul)):
+        if area_k or (area_f and (kira or lat is None)
+                      and (TEKS_SELATAN.search(teks + " " + judul) or AWAL_LUAR.match(teks)
+                           or TEKS_DEPOK.search(teks + " " + judul))):
             area_f = ""
         tanda[i] = (area_f, area_k)
 
