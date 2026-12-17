@@ -1,24 +1,20 @@
 # Shortlist rumah untuk disurvei
 
-Diperbarui 11 Desember 2026 dari 7.265 rumah yang sudah terkumpul (rumah123, Pinhome, post Threads, dan catatan survei kami). Mulai pembaruan ini fokusnya pindah ke Jakarta Timur di sekitar Tamini Square, dengan harga sampai 760 jt. Ini bahan diskusi keluarga, bukan nasihat keuangan dan bukan penilaian properti resmi.
+Diperbarui 17 Desember 2026 dari 8.412 rumah yang sudah terkumpul (rumah123, Pinhome, post Threads, dan catatan survei kami). Fokusnya Jakarta Timur di sekitar Tamini Square, dengan harga sampai 760 jt. Ini bahan diskusi keluarga, bukan nasihat keuangan dan bukan penilaian properti resmi.
 
 ## Intinya
 
-Kalian minta fokus di sekitar Lubang Buaya, Cipayung (tidak sampai Cilangkap ke selatan), Bambu Apus yang dekat ke Tamini Square dan gerbang tol di sana, atau area seperti Kramat Jati, dengan harga sampai 760 jt. Jatiasih, Jatiwarna, dan Jatimakmur dikeluarkan karena tidak ada bis jemputan ke gerbang tol di sana dan agak jauh.
+Fokus sejak 11 Desember: sekitar Lubang Buaya, Cipayung (tidak sampai Cilangkap ke selatan), Bambu Apus yang dekat ke Tamini Square dan gerbang tol di sana, atau area seperti Kramat Jati, dengan harga sampai 760 jt. Jatiasih, Jatiwarna, dan Jatimakmur disembunyikan secara default (426 rumah) karena tidak ada bis jemputan ke gerbang tol di sana.
 
-Yang saya ubah:
+Mulai 17 Desember, rumah di wilayah fokus yang gugur hanya karena iklannya tidak menyebut cluster atau komplek ikut bernomor, setelah rumah yang di dalam komplek. Di peta dan tabel rumah itu tersembunyi selama kotak "Hanya cluster/komplek" dicentang (default). Matikan centangnya untuk melihat semuanya.
 
-- Wilayah fokus: Kecamatan Kramat Jati dan Makasar (termasuk Pinang Ranti, Halim, Condet), plus kelurahan Lubang Buaya, Bambu Apus, Ceger, Cipayung, dan Setu di Kecamatan Cipayung. Batasnya dari OpenStreetMap. Rumah yang titiknya perkiraan tetapi iklannya menyebut Pondok Ranggon, Cilangkap, Munjul, atau Cibubur tidak ikut.
-- Nomor di peta dan tabel sekarang hanya untuk rumah di wilayah fokus, diurutkan menurut waktu tempuh pagi ke Tamini Square (bintang di peta).
-- Harga sampai 760 jt untuk semua rumah. Cicilan tanpa bunga tidak lagi dibutuhkan untuk lolos harga.
-- Peta dan tabel punya filter "Sembunyikan Jatiasih, Jatiwarna, Jatimakmur" yang aktif secara default (392 rumah), dan filter "hanya wilayah fokus".
-- Daftar lama (nomor 1 sampai 18, kebanyakan di Jatiasih) pindah ke bagian arsip di bawah.
+Di wilayah fokus ada 165 rumah, 108 di antaranya sampai 760 jt. Belum ada yang lolos semua kriteria. Nomor 1 sampai 6 di dalam cluster atau komplek dan masih perlu dicek; nomor 7 sampai 63 di luar komplek. Hampir semua titiknya masih perkiraan, jadi banjir dan waktu tempuhnya belum pasti.
 
-Hasilnya, di wilayah fokus belum ada rumah yang lolos semua. Ada 6 rumah yang belum gugur dan masih perlu dicek, semuanya dengan titik perkiraan, jadi banjir dan waktu tempuhnya belum pasti. Syarat komplek paling membatasi di sini: 58 rumah di wilayah fokus gugur hanya karena iklannya tidak menyebut cluster atau komplek.
+Paling dekat ke Tamini Square di antara rumah yang menyebut akses mobil dan carport: Lubang Buaya 500 jt dengan LT 81 / LB 60 (nomor 7, sekitar 9 menit), Jl. Arjuna dekat Halim 750 jt (nomor 8), dan beberapa rumah di Lubang Buaya 700 sampai 750 jt. Yang baru dari pembaruan ini dan layak dicek: Bambu Apus 580 jt dengan LT 53 / LB 41 dan garasi (nomor 41), Cililitan 700 jt dengan LT 60 / LB 90 (nomor 15), dan Makasar 670 jt (nomor 60). Di dalam komplek, nomor 1 sampai 6 belum berubah.
 
-## Rumah bernomor di wilayah fokus
+## Rumah bernomor di dalam cluster atau komplek
 
-Urut dari waktu tempuh pagi ke Tamini Square (rute mobil OSRM dikali faktor macet 2,4). Semua titiknya masih perkiraan, jadi angka jarak dan menit bisa meleset beberapa kilometer.
+Urut dari waktu tempuh pagi ke Tamini Square (rute mobil OSRM dikali faktor macet 2,4). Angka jarak dan menit bisa meleset beberapa kilometer karena titiknya perkiraan.
 
 | No | Rumah | Harga | LT / LB | Ke Tamini Square | Gerbang tol (model) | Iklan |
 |---|---|---|---|---|---|---|
@@ -31,32 +27,94 @@ Urut dari waktu tempuh pagi ke Tamini Square (rute mobil OSRM dikali faktor mace
 
 Catatan:
 
-- Nomor 1: luas tanah 36 m² (3 x 12 m), bangunan hanya 20 m² dengan 1 kamar. Lolos kriteria luas tanah, tetapi ini rumah studio. One gate, security 24 jam, carport, SHM IMB. Sekitar 1,5 km ke Pasar Induk Kramat Jati. Banyak RT di sekitar titik perkiraannya tercatat banjir 2021 sampai 2024, jadi tanyakan lokasi persisnya.
-- Nomor 2: cluster baru di Condet dengan kolam renang, playground, mushalla, dan one gate, mulai 320 jt, cash only. Luas tanah tidak ditulis. Harga semurah ini di Condet perlu dicek: ukuran rumah, surat, dan riwayat banjir. Berita 7 Desember: tujuh rumah cluster di Batu Ampar, Kramat Jati, nyaris dibongkar karena berdiri di lahan yang diklaim milik Pemprov DKI, jadi minta bukti surat tanah induk developernya.
-- Nomor 3: rumah indent kiriman kalian dulu, akses 2 mobil, SHM dan PBG, 5 menit ke tol Setu Cipayung. Tipe 1 lantai LT 50 / LB 40 500 jt, tipe 2 lantai 675 jt.
+- Nomor 1: luas tanah 36 m² (3 x 12 m), bangunan hanya 20 m² dengan 1 kamar. Ini rumah studio. One gate, security 24 jam, carport, SHM IMB, sekitar 1,5 km ke Pasar Induk Kramat Jati.
+- Nomor 2: cluster baru di Condet dengan kolam renang, playground, mushalla, dan one gate, mulai 320 jt, cash only. Luas tanah tidak ditulis. Minta bukti surat tanah induk developernya; 7 Desember ada cluster di Batu Ampar, Kramat Jati, yang nyaris dibongkar karena berdiri di lahan sengketa.
+- Nomor 3: rumah indent kiriman kalian, akses 2 mobil, SHM dan PBG, 5 menit ke tol Setu Cipayung. Tipe 1 lantai LT 50 / LB 40 500 jt, tipe 2 lantai 675 jt.
 - Nomor 4 dan 5: dua cluster di Makasar dekat Halim, 750 jt, luas tanah 42 m². Nomor 5 bisa cash bertahap dan one gate.
-- Nomor 6: Cluster Cipayung 650 jt (LT 60 / LB 45, 2 kamar, carport, SHM IMB PBB) dekat McD Cipayung dan RSUD Cipayung. Diiklankan setidaknya empat agen (tiga di Threads, satu di Pinhome); semuanya sudah saya gabung jadi satu.
+- Nomor 6: Cluster Cipayung 650 jt (LT 60 / LB 45, 2 kamar, carport, SHM IMB PBB) dekat McD Cipayung. Diiklankan setidaknya empat agen; sudah digabung jadi satu.
 
-## Kalau syarat komplek dilonggarkan
+## Rumah bernomor di luar cluster atau komplek
 
-Rumah di wilayah fokus yang gugur hanya karena iklannya tidak menyebut cluster atau komplek, tetapi menyebut akses mobil dan carport, dengan luas tanah minimal 36 m². Banyak rumah Jakarta yang sebenarnya di jalan lingkungan biasa, jadi daftar ini layak dilihat kalau kalian mau melonggarkan syarat komplek untuk area fokus.
+Tersembunyi secara default di peta dan tabel. Semua lolos harga, luas tanah, dan wilayah; yang belum jelas biasanya luas tanah, akses mobil, atau carport. Urut dari waktu ke Tamini Square.
 
-| Rumah | Harga | LT / LB | Ke Tamini Square | Iklan |
-|---|---|---|---|---|
-| Lubang Buaya, SHM, 2 kamar, akses mobil dan carport | 500 jt | 81 / 60 | 2,4 km, 9 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-lubang-buaya-jakarta-timur-11) |
-| Lubang Buaya seberang Halim Dirgantara, 2 lantai, SHM dan PBG, tidak banjir (klaim penjual) | 700 jt | 36 / 70 | 4,2 km, 12 menit | [Threads](https://www.threads.com/@minikannel/post/DbqUe2cF_Ll) |
-| Lubang Buaya dekat SMA 113, nego | 750 jt | 40 / 60 | 4,0 km, 12 menit | [Threads](https://www.threads.com/@rumah.murahbanget/post/DgFFzskk9We) |
-| Jl. Arjuna, Makasar, dekat Halim, 2 lantai, 4 kamar, full furnish (diiklankan 3 kali) | 750 jt | 70 / 66 | 3,2 km, 12 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-2-lantai-jakarta-timur-dekat-bandara-halim-di-jl-arjuna-83282) |
-| Jl. Madrasah, Bambu Apus, 1 lantai, SHM | 578 jt | 60 / 40 | 6,4 km, 18 menit | [Threads](https://www.threads.com/@ervinamrini/post/DTKdufFDzeR) |
-| Balekambang (Condet), rumah baru 2026, SHM IMB | 750 jt | 40 / 80 | 5,5 km, 19 menit | [Threads](https://www.threads.com/@fathurbageur/post/Df1sS13k_3F) |
-| Cipayung dekat Mabes TNI (cukup ke selatan), mulai 550 jt, bisa cash bertahap | 550 jt | 50 / 80 | 8,0 km, 24 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipayung/rumah-baru-di-jakarta-500-jutaan-strategis-hos42831959/) |
-| iklan kedua proyek yang sama dekat Mabes TNI | 550 jt | 60 / 90 | 8,0 km, 24 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipayung/rumah-baru-di-jakarta-timur-dekat-mabes-tni-hos42832028/) |
-| Kav DKI Cipayung, 2 lantai, 3 kamar, garasi | 600 jt | 40 / 70 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@kangmah.property/post/DgpOYHwkcHW) |
-| Kampung Artis Bina Marga dekat McD Cipayung | 650 jt | 60 / 54 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@mulaimenatahidupp/post/DfuVa32E3xk) |
-| Cipayung, rumah baru, LT 96, bisa cash bertahap | 725 jt | 96 / 70 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@muhamad_hansamu/post/DgtS6ORoGmB) |
-| Cipayung, 3 kamar | 610 jt | 50 / 45 | 8,2 km, 25 menit | [Threads](https://www.threads.com/@jamiekakaegi/post/DftItRioKxN) |
+| No | Rumah | Harga | LT / LB | Ke Tamini Square | Iklan |
+|---|---|---|---|---|---|
+| 7 | Lubang Buaya, 2 kamar, carport | 500 jt | 81 / 60 | 2,4 km, 9 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-lubang-buaya-jakarta-timur-11) |
+| 8 | Jl. Arjuna dekat Halim, 2 lantai, 4 kamar | 750 jt | 70 / 66 | 3,2 km, 12 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-2-lantai-jakarta-timur-dekat-bandara-halim-di-jl-arjuna-83282) |
+| 9 | Lubang Buaya dekat SMA 113 | 750 jt | 40 / 60 | 4,0 km, 12 menit | [Threads](https://www.threads.com/@rumah.murahbanget/post/DgFFzskk9We) |
+| 10 | Lubang buaya | 750 jt | ? / ? | 4,1 km, 12 menit | [Threads](https://www.threads.com/@evi210913/post/DgFrdnDk1zK) |
+| 11 | Lubang buaya | 270 jt | ? / ? | 4,2 km, 12 menit | [Threads](https://www.threads.com/@yayanart17/post/DgKHRLsE7P-) |
+| 12 | Lubang Buaya seberang Halim Dirgantara, 2 lantai | 700 jt | 36 / 70 | 4,2 km, 12 menit | [Threads](https://www.threads.com/@minikannel/post/DbqUe2cF_Ll) |
+| 13 | Dekat SDIT Buah Hati, Lubang Buaya | 650 jt | 75 / 130 | 4,1 km, 13 menit | [Threads](https://www.threads.com/@zafiraazb/post/DgKSWmpHxXG) |
+| 14 | Jl. Rawabinong, Lubang Buaya | 700 jt | ? / ? | 4,1 km, 13 menit | [Threads](https://www.threads.com/@devproperty123/post/DfrRfLak-ED) |
+| 15 | Cililitan, 2 lantai, SHM | 700 jt | 60 / 90 | 4,7 km, 13 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-cililitan-13) |
+| 16 | Lubang Buaya | 600 jt | 38 / ? | 4,3 km, 14 menit | [Threads](https://www.threads.com/@properti__oke/post/DgKFUeyIIsG) |
+| 17 | Proyek 35 unit dekat PGC, Cililitan | 700 jt | ? / 60 | 3,3 km, 15 menit | [Threads](https://www.threads.com/@jual_beli_properti_sejabotabek/post/DgwaVpyk9Y8) |
+| 18 | Dekat RSUD Kramat Jati | 625 jt | ? / ? | 3,4 km, 15 menit | [Threads](https://www.threads.com/@hunianmillenials/post/DgSN-jZk3OP) |
+| 19 | Batu Ampar, Kramat Jati | 225 jt | 38 / 30 | 3,8 km, 15 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-batu-ampar-55935) |
+| 20 | Ceger, Cipayung | 650 jt | 40 / 60 | 5,3 km, 15 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-lokasi-strategis-di-cipayung-154) |
+| 21 | Condet, Balekambang, Kramat Jati, Jakarta Timur | 550 jt | ? / 50 | 3,4 km, 16 menit | [Threads](https://www.threads.com/@dapur_mak_odut/post/De_xE5uE1h0) |
+| 22 | Kramat jati | 595 jt | ? / ? | 3,4 km, 16 menit | [Threads](https://www.threads.com/@fathurbageur/post/Dgm1G-EE_V2) |
+| 23 | Cluster Kampung Dukuh, Kramat Jati (LT 28 sampai 30) | 425 sampai 595 jt | ? / ? | 3,5 km, 16 menit | [Threads](https://www.threads.com/@echa_share/post/DgxbSw4Ex0w) |
+| 24 | Kramat jati, Kalisari, jaktim | 360 jt | ? / ? | 3,6 km, 16 menit | [Threads](https://www.threads.com/@properti.sri/post/DgeXLOWkgDy) |
+| 25 | Condet, jaktim | 475 jt | ? / ? | 6,2 km, 16 menit | [Threads](https://www.threads.com/@putraproperti.co/post/DgF_lNHEzNV) |
+| 26 | Condet, jagakarsa | 300 jt | ? / ? | 6,3 km, 16 menit | [Threads](https://www.threads.com/@pitrisusanti89/post/Df7Lgzfo82Y) |
+| 27 | Condet, Balekambang, jakarta timur | 325 jt | 40 / 40 | 6,3 km, 16 menit | [Threads](https://www.threads.com/@dapur_mak_odut/post/Df6h73HE8wl) |
+| 28 | Condet | 700 jt | ? / ? | 6,3 km, 16 menit | [Threads](https://www.threads.com/@baydennis_raditya/post/DgFt-stE7Sn) |
+| 29 | Condet, Jaktim | 375 jt | ? / 30 | 6,4 km, 16 menit | [Threads](https://www.threads.com/@goldgrandisproperty/post/Df7K0Dbn5o1) |
+| 30 | Condet, Jakarta Timur 🛵 Akses menuju rumah menggunakan motor | 475 jt | ? / ? | 6,4 km, 16 menit | [Threads](https://www.threads.com/@dianiwidiyawati/post/Df5pwwtknpd) |
+| 31 | Condet | 670 jt | ? / ? | 6,4 km, 16 menit | [Threads](https://www.threads.com/@dindaunyu50/post/Df7DoiVlBQy) |
+| 32 | Condet Jakarta Timur | 400 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@putraproperti.co/post/Df7P073E8PD) |
+| 33 | DSB 44 Bambu Apus, cicilan flat | mulai 475 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@uul1898_/post/DgAQbvcmGp_) |
+| 34 | Condet, Jakarta Timur | 600 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@oaseconnect.property/post/Df_8aEYEqro) |
+| 35 | Condet | 700 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@nabila_denis163/post/DfKYVruo_8K) |
+| 36 | Condet, Jakarta Timur | 395 jt | ? / ? | 6,5 km, 17 menit | [Threads](https://www.threads.com/@goldgrandisproperty/post/DgnOIO6H6Wm) |
+| 37 | Jl. Madrasah, Bambu Apus | 578 jt | 60 / 40 | 6,4 km, 18 menit | [Threads](https://www.threads.com/@ervinamrini/post/DTKdufFDzeR) |
+| 38 | Proyek 12 unit dekat RSUD Kramat Jati | 450 jt | ? / ? | 5,2 km, 19 menit | [Threads](https://www.threads.com/@widya.nur123/post/Dgmz6IzmNNf) |
+| 39 | Balekambang (Condet), rumah baru 2026 | 750 jt | 40 / 80 | 5,5 km, 19 menit | [Threads](https://www.threads.com/@fathurbageur/post/Df1sS13k_3F) |
+| 40 | Kos 13 kamar di Cawang (surat girik) | 700 jt | 254 / 200 | 5,9 km, 19 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-jalan-dewi-sartika-di-jln-dewi-sartika-gang-langgar) |
+| 41 | Bambu Apus, 5 menit ke LRT Taman Mini | 580 jt | 53 / 41 | 6,7 km, 21 menit | [Threads](https://www.threads.com/@wahyu_property88/post/DhAOR1BmEeV) |
+| 42 | Balekambang, rumah baru 1 lantai | 525 jt | 50 / 50 | 8,0 km, 22 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-rumah-baru-murah-1-lantai-akses-motor-di-condet-di-jln-dermaga-balekambang) |
+| 43 | Lubang Buaya, Cipayung, Jakarta Timur | 255 jt | 38 / 38 | 7,0 km, 24 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-dijual-rumah-nyaman-strategis-dan-siap-huni-di-jalan-manunggal-17-gang-sepakat) |
+| 44 | Tectona Garden (proyek baru) | mulai 239,5 jt | 81 / 129 | 7,1 km, 24 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-baru/tectona-garden-1) |
+| 45 | Cipayung, jakarta timur | 675 jt | ? / 50 | 7,9 km, 24 menit | [Threads](https://www.threads.com/@rizoramuhamad/post/Df6OLEfj02K) |
+| 46 | Cipayung | 550 jt | ? / ? | 8,0 km, 24 menit | [Threads](https://www.threads.com/@ruby_dapoerate/post/DTWKufpE0kQ) |
+| 47 | Proyek rumah baru dekat Mabes TNI, Cipayung | mulai 550 jt | 50 / 80 | 8,0 km, 24 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipayung/rumah-baru-di-jakarta-500-jutaan-strategis-hos42831959/) |
+| 48 | Proyek yang sama dekat Mabes TNI (tipe lebih besar) | 550 jt | 60 / 90 | 8,0 km, 24 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipayung/rumah-baru-di-jakarta-timur-dekat-mabes-tni-hos42832028/) |
+| 49 | Kavling DKI Cipayung | 675 jt | ? / ? | 8,0 km, 24 menit | [Threads](https://www.threads.com/@devproperty123/post/DgXjjoOk_lf) |
+| 50 | Cipayung, Jakarta Timur | 675 jt | ? / ? | 8,0 km, 24 menit | [Threads](https://www.threads.com/@propertiniaga/post/Dg8ifcFk8Vw) |
+| 51 | Cipayung, Jakarta Timur, Ciracas | 475 jt | ? / ? | 8,1 km, 24 menit | [Threads](https://www.threads.com/@pejoeang_nafkah/post/Df5sVkqks6e) |
+| 52 | Kav DKI Cipayung, 2 lantai, 3 kamar, garasi | 600 sampai 675 jt | 40 / 70 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@kangmah.property/post/DgpOYHwkcHW) |
+| 53 | Cipayung | 650 jt | ? / ? | 8,1 km, 24 menit | [Threads](https://www.threads.com/@rumah.murahbanget/post/DgejBnyk2wM) |
+| 54 | Kampung Artis Bina Marga dekat McD Cipayung | 650 jt | 60 / 54 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@mulaimenatahidupp/post/DfuVa32E3xk) |
+| 55 | Cipayung, rumah baru, LT 96 | 725 jt | 96 / 70 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@muhamad_hansamu/post/DgtS6ORoGmB) |
+| 56 | Cipayung non cluster, 3 unit, 2 lantai | 700 jt | ? / ? | 7,3 km, 25 menit | [Threads](https://www.threads.com/@monosdanz/post/Dgt_cDWmkYC) |
+| 57 | Cipayung | 750 jt | ? / ? | 7,3 km, 25 menit | [Threads](https://www.threads.com/@handayanyeyen/post/Dbqk1QkkoiN) |
+| 58 | Cipayung, Jakarta Timur | 360 jt | ? / ? | 8,0 km, 25 menit | [Threads](https://www.threads.com/@giran_17/post/Df_1yk4Ei4A) |
+| 59 | Jakarta Timur, Cipayung | 400 jt | ? / ? | 8,0 km, 25 menit | [Threads](https://www.threads.com/@frameliyanaa/post/DZ7RDAPEnir) |
+| 60 | Makasar, 2 lantai | 670 jt | 40 / 60 | 8,0 km, 25 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-makasar/dijual-rumah-siap-huni-shm-dijakarta-timur-hos42996614/) |
+| 61 | Cipayung, jakarta timur | 570 jt | ? / ? | 8,2 km, 25 menit | [Threads](https://www.threads.com/@echa_share/post/DfV6xz1E8cV) |
+| 62 | Cipayung, 3 kamar | 610 jt | 50 / 45 | 8,2 km, 25 menit | [Threads](https://www.threads.com/@jamiekakaegi/post/DftItRioKxN) |
+| 63 | Cipinang Melayu dekat Pinang Ranti | 650 jt | 66 / 60 | 9,1 km, 26 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipinang-melayu/rumah-setrategis-dekat-pintu-tol-pangkalan-jati-jakarta-timur-hos43050371/) |
 
-Kos 13 kamar di Cawang (700 jt, girik) dan rumah di Cipayung dekat Danau Munjul yang parkir mobilnya sewa 100 m dari rumah tidak saya masukkan.
+- Nomor 7: Lubang Buaya 500 jt, LT 81 / LB 60, 2 kamar, SHM, akses mobil dan carport (Pinhome, titik dari pin agen).
+- Nomor 12: Lubang Buaya seberang Halim Dirgantara, 2 lantai, SHM dan PBG, tidak banjir menurut penjual. Rumah yang sama juga ada di catatan survei kami; sudah digabung.
+- Nomor 17: proyek 35 unit dekat PGC Cililitan, sisa 2 unit, 2 lantai, 700 jt-an. Diiklankan dua akun dengan teks yang sama; sudah digabung.
+- Nomor 33: DSB 44 Bambu Apus (belakang Polsek Cipayung), mulai 475 jt, akses 2 mobil, cicilan flat sampai lunas tanpa denda. Luas tanah dan bangunan belum ditulis.
+- Nomor 40: kos 13 kamar di Cawang dengan surat girik, dijual sebagai tanah (LT 254). Bukan rumah tinggal biasa; tetap ditampilkan karena lolos kriteria lain.
+- Nomor 41: Bambu Apus 580 jt, 1 lantai, LT 53 / LB 41, garasi mobil dan kanopi, SHM dan PBG, 5 menit ke LRT Taman Mini. Dikirim 16 Desember.
+- Nomor 47 dan 48: proyek rumah baru di Cipayung dekat Mabes TNI, cukup ke selatan, mulai 550 jt, bisa cash bertahap.
+- Rumah di Cipayung, Depok (bukan Cipayung Jakarta Timur), rumah dekat Danau Munjul yang parkirnya sewa 100 m dari rumah, dan iklan ganda sudah dikeluarkan dari daftar.
+
+## Rumah baru dari pembaruan 17 Desember
+
+Pembaruan ini menambah iklan rumah123 sejak 11 Desember (3.878 iklan baru atau tampil ulang, 73 turun harga), 65 pesan DM baru (11 sampai 17 Desember), dan iklan Pinhome sebelas hari terakhir (1.016 iklan, 384 di antaranya benar-benar baru tayang). Tidak ada rumah yang dicoret.
+
+- Rumah di luar cluster atau komplek di wilayah fokus sekarang ikut bernomor (permintaan kalian). Di peta dan tabel ada kotak "Hanya cluster/komplek" yang aktif secara default, jadi rumah ini baru tampil kalau centangnya dimatikan.
+- Rumah baru di wilayah fokus: Bambu Apus 580 jt (nomor 41), Cililitan 700 jt (nomor 15), Makasar 670 jt (nomor 60), dan Cipayung 675 jt (nomor 50).
+- Iklan DM Teras Alamanda Cipayung (promo 620 jt, cicilan ke developer sampai 10 tahun tanpa bank) gugur karena tipenya 45/30, luas tanah 30 m².
+- Rumah di Perumahan PKP, Kelapa Dua Wetan, Ciracas, dan iklan yang menyebut Cipayung Depok tidak lagi dihitung wilayah fokus walaupun pin agennya jatuh di Cipayung.
+- Lokasi iklan palsu dicek lagi untuk rumah123 dan Pinhome. Yang baru dikoreksi antara lain dua iklan Pinhome "Pondok Ranggon" yang ternyata di Jatirangga, Bekasi, iklan "Matraman" yang ternyata di Cileungsi, dan iklan "Tanah Abang" dengan templat cluster Duren Mekar, Depok.
 
 ## Rumah baru dari pembaruan 11 Desember
 
@@ -100,29 +158,29 @@ Kolom "sisa" dihitung berurutan dari atas. Kolom "gugur" adalah jumlah rumah yan
 
 | Kriteria | Sisa | Gugur di kriteria ini |
 |---|---|---|
-| Semua rumah yang terkumpul (iklan ganda sudah digabung) | 7.265 |  |
-| Harga sampai 760 jt, harga ditulis, bukan over kredit | 5.362 | 1.903 |
-| Luas tanah minimal 36 m² | 5.119 | 243 |
-| Di dalam cluster, one gate, atau komplek | 2.929 | 2.328 |
-| Mobil sampai depan rumah | 2.923 | 92 |
-| Carport ada atau mungkin dibuat | 2.913 | 17 |
-| Paling lama 25 menit ke gerbang tol arah Senayan pada pagi hari | 2.052 | 832 |
-| Tidak ada catatan banjir | 1.946 | 156 |
-| Lolos semua, tidak ada yang belum jelas, lokasi sudah tepat | 68 |  |
+| Semua rumah yang terkumpul (iklan ganda sudah digabung) | 8.412 |  |
+| Harga sampai 760 jt, harga ditulis, bukan over kredit | 6.249 | 2.163 |
+| Luas tanah minimal 36 m² | 5.949 | 300 |
+| Di dalam cluster, one gate, atau komplek | 3.331 | 2.795 |
+| Mobil sampai depan rumah | 3.324 | 103 |
+| Carport ada atau mungkin dibuat | 3.314 | 18 |
+| Paling lama 25 menit ke gerbang tol arah Senayan pada pagi hari | 2.337 | 951 |
+| Tidak ada catatan banjir | 2.223 | 169 |
+| Lolos semua, tidak ada yang belum jelas, lokasi sudah tepat | 79 |  |
 
-Dari 1974 rumah yang belum gugur, 1906 masih perlu dicek. Penyebab terbanyak: lokasi masih perkiraan (1755 rumah), banjir belum jelas (801), dan rumah baru yang reputasi developernya belum terbukti (459).
+Dari 2248 rumah yang belum gugur, 2169 masih perlu dicek. Penyebab terbanyak: lokasi masih perkiraan (2015 rumah), banjir belum jelas (865), dan rumah baru yang reputasi developernya belum terbukti (507).
 
-Di wilayah fokus ada 157 rumah, 99 di antaranya sampai 760 jt. Belum ada yang lolos semua, 6 masih perlu dicek (semuanya bernomor), dan 58 gugur hanya karena iklannya tidak menyebut cluster atau komplek. 392 rumah di Jatiasih, Jatiwarna, dan Jatimakmur disembunyikan secara default.
+Di wilayah fokus ada 165 rumah, 108 di antaranya sampai 760 jt. Belum ada yang lolos semua, 6 masih perlu dicek, dan 57 gugur hanya karena iklannya tidak menyebut cluster atau komplek (keduanya bernomor). 426 rumah di Jatiasih, Jatiwarna, dan Jatimakmur disembunyikan secara default.
 
 Sebaran semua rumah yang lolos semua dan yang perlu dicek, per wilayah lama:
 
 | Wilayah | Lolos semua | Perlu dicek |
 |---|---|---|
-| Jakarta | 2 | 84 |
-| Pondok Gede, Jatiasih, Kota Bekasi | 6 | 372 |
-| Bekasi lain (kabupaten, atau kota dan kabupaten belum jelas) | 12 | 247 |
-| Depok | 17 | 518 |
-| Bogor, Tangerang, dan lainnya | 31 | 685 |
+| Jakarta | 2 | 94 |
+| Pondok Gede, Jatiasih, Kota Bekasi | 7 | 412 |
+| Bekasi lain (kabupaten, atau kota dan kabupaten belum jelas) | 15 | 275 |
+| Depok | 17 | 604 |
+| Bogor, Tangerang, dan lainnya | 38 | 784 |
 
 ## Perumahan dan penjual yang sebaiknya dihindari
 
@@ -154,14 +212,14 @@ Developer: saya tidak menemukan developer dengan keluhan tertulis di antara kand
 
 ## Keterbatasan data
 
-- **Lokasi.** Hanya 190 dari 1974 rumah yang belum gugur punya titik tepat atau titik komplek. Untuk rumah bernomor, titik komplek saya cari dari nama komplek, alamat, atau patokan di iklan lewat Google Maps dan OpenStreetMap. Itu tetap titik komplek, bukan titik rumah. Lokasi di bawah judul iklan rumah123 dan Pinhome juga bisa palsu (rumah Depok diiklankan di Jakarta Selatan). Deskripsi yang menulis lokasi lain dipakai, dan koreksinya ada di `koreksi_manual.py` folder galeri.
+- **Lokasi.** Hanya 207 dari 2248 rumah yang belum gugur punya titik tepat atau titik komplek. Untuk rumah bernomor, titik komplek saya cari dari nama komplek, alamat, atau patokan di iklan lewat Google Maps dan OpenStreetMap. Itu tetap titik komplek, bukan titik rumah. Lokasi di bawah judul iklan rumah123 dan Pinhome juga bisa palsu (rumah Depok diiklankan di Jakarta Selatan). Deskripsi yang menulis lokasi lain dipakai, dan koreksinya ada di `koreksi_manual.py` folder galeri.
 - **Banjir di DKI.** Data BPBD per RT hanya 2021 sampai 2024. Banjir 2025 dan 2026 belum masuk, padahal Maret 2026 ada banjir di Cilangkap, Cibubur, Ciracas, dan Cipinang Melayu.
 - **Banjir di luar DKI.** Tidak ada data per RT. Saya memakai tiga hal: indeks bahaya banjir InaRISK BNPB (peta model dengan kotak 100 m, bukan catatan kejadian), jarak dan beda tinggi ke sungai terdekat (data ketinggian kasar, bisa meleset beberapa meter), dan daftar perumahan yang pernah diberitakan banjir. Daftar itu lengkap untuk Kota Bekasi (2021, 2025, 2026) tetapi tipis untuk Kabupaten Bekasi, Depok, Bogor, dan Tangerang. Rumah yang tidak ada di daftar belum tentu bebas banjir.
 - **Waktu tempuh.** Server rute publik OSRM tidak tahu kemacetan. Saya mengalikan hasilnya dengan 2,4. Angka itu dari 12 rute yang saya bandingkan dengan Google Maps untuk Senin pukul 06.30 (`data/kalibrasi_macet.csv`). Selisih per rute bisa 5 menit. Untuk sepuluh rumah di atas saya tulis juga angka Google.
 - **Gerbang tol.** Dari 401 gardu di OpenStreetMap, 173 gerbang terbukti pintu masuk dengan rute tol menerus ke arah Senayan. Aturannya ada di `sql/03_gerbang.sql`. Gerbang yang rutenya ke Senayan memutar jauh tetap dihitung selama tidak perlu keluar tol.
-- **Akses mobil dan carport.** Dibaca dari kata-kata di iklan. 342 rumah yang belum gugur tidak menyebut akses mobil sama sekali. Untuk rumah bernomor saya membaca teks iklannya.
+- **Akses mobil dan carport.** Dibaca dari kata-kata di iklan. 438 rumah yang belum gugur tidak menyebut akses mobil sama sekali. Untuk rumah bernomor saya membaca teks iklannya.
 - **Komplek.** Mengikuti penanda dari `komplek.py` di folder galeri (folder 23). Iklan yang tidak menulis kata cluster, komplek, atau perumahan dianggap bukan komplek, walaupun bisa saja sebenarnya di dalam komplek.
-- **Iklan aktif.** Iklan rumah123 dicek ulang 11 Desember 2026 (68 sudah hilang dan tidak ditampilkan). Iklan Pinhome diambil 22 November, 29 November, dan 6 Desember. Iklan lama yang tidak muncul lagi tetap disimpan dan tidak dicek ulang. Post Threads tidak bisa dicek tanpa login, jadi hanya tanggal postnya yang saya tulis.
+- **Iklan aktif.** Iklan rumah123 dicek ulang 17 Desember 2026 (69 sudah hilang dan tidak ditampilkan). Iklan Pinhome diambil 22 November, 29 November, 6 Desember, dan 17 Desember. Iklan lama yang tidak muncul lagi tetap disimpan dan tidak dicek ulang. Post Threads tidak bisa dicek tanpa login, jadi hanya tanggal postnya yang saya tulis.
 - **Developer.** Reputasi tidak bisa dibuktikan dari data yang ada. Semua rumah baru saya tandai "belum jelas", tidak ada yang saya loloskan.
 - **Sekolah.** Peringkat hanya ada untuk SMA (UTBK 2022, SNPMB tidak lagi merilis peringkat) dan sebagian SMP (TKA 2026 DKI, daftar media). SD tidak punya peringkat resmi. Peringkat sekolah di Jakarta Selatan, Jakarta Barat, Depok, Bogor, dan Tangerang belum dikumpulkan. Jarak jalan ke sekolah dihitung OSRM tanpa macet, dan bisa jauh lebih panjang dari jarak garis lurus kalau ada tol atau sungai di antaranya (contoh: Kansa Residence 1,2 km garis lurus ke SMPN 49, tetapi 5,3 km lewat jalan).
 - **Cicil tanpa bunga.** Hanya dibaca dari kata-kata iklan. Sejak 11 Desember batas harga 760 jt untuk semua rumah, jadi cicilan tanpa bunga hanya dicatat dan tidak lagi menentukan lolos atau gugur.
@@ -201,10 +259,9 @@ Saya memakai DuckDB dengan ekstensi spatial seperti yang kalian minta. Untuk rut
 ## Pertanyaan yang hanya bisa dijawab kalian berdua
 
 1. Di mana persisnya bis jemputan berhenti: Tamini Square, gerbang tol Taman Mini, atau tempat lain? Kalau titiknya beda, urutan nomor bisa berubah.
-2. Untuk area fokus, apakah rumah yang tidak di dalam cluster atau komplek boleh masuk? Ini menentukan apakah daftar "Kalau syarat komplek dilonggarkan" ikut dinomori.
-3. Berapa kamar tidur minimal? Nomor 1 hanya punya 1 kamar.
-4. Apakah 760 jt sudah termasuk biaya BPHTB, notaris, dan renovasi, atau harga rumahnya saja?
-5. Seberapa jauh ke selatan yang masih diterima? Sekarang Cilangkap, Munjul, dan Pondok Ranggon tidak ikut fokus.
+2. Berapa kamar tidur minimal? Nomor 1 hanya punya 1 kamar.
+3. Apakah 760 jt sudah termasuk biaya BPHTB, notaris, dan renovasi, atau harga rumahnya saja?
+4. Seberapa jauh ke selatan yang masih diterima? Sekarang Cilangkap, Munjul, dan Pondok Ranggon tidak ikut fokus.
 
 ## Arsip: shortlist lama sampai 6 Desember (fokus Bekasi dan Jatiasih)
 
