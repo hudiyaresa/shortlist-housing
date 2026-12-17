@@ -205,12 +205,13 @@ def main() -> None:
              "gerbang_tol", "menit_ke_gerbang_pagi", "km_ke_manggala", "k_banjir", "banjir_dasar", "jarak_badan_tol_m",
              "km_ke_sekolah_paling_favorit", "sekolah_paling_favorit_terdekat", "m_ke_sd_negeri", "sd_negeri_terdekat",
              "sekolah_favorit_2km", "cicil_pribadi", "k_mobil", "k_carport", "k_developer", "yang_perlu_dicek",
-             "gugur_karena", "pilihan_kalian", "wilayah_fokus", "dikecualikan", "area_kecuali", "sumber", "link", "foto"]
+             "gugur_karena", "pilihan_kalian", "wilayah_fokus", "dikecualikan", "area_kecuali", "k_komplek", "sumber",
+             "link", "foto"]
     baris = []
     for r in semua:
         if r["sumber"] == "Catatan survei" or r.get("duplikat_dari"):
             continue
-        if r["status"] in ("lolos semua", "perlu dicek") or r["pilihan_kalian"] == "True":
+        if r["status"] in ("lolos semua", "perlu dicek") or r["pilihan_kalian"] == "True" or nomor.get(r["id_rumah"]):
             r = {**r, "no": nomor.get(r["id_rumah"], "")}
             baris.append([r.get(k, "") for k in pakai])
     isi = ("<h1>Tabel kandidat</h1><p>Rumah yang lolos semua kriteria wajib, yang masih perlu dicek, dan semua rumah "
@@ -218,7 +219,9 @@ def main() -> None:
            "Daftar lengkap termasuk yang gugur ada di <a href=\"kandidat.csv\">kandidat.csv</a>. "
            "Pilih urutan di kotak Urutkan atau klik judul kolom. Klik foto untuk melihatnya lebih besar.</p>"
            "<p>Sejak 11 Desember 2026 nomor hanya untuk wilayah fokus sekitar Tamini Square (Kramat Jati, Makasar, "
-           "Lubang Buaya, Bambu Apus, Ceger, Cipayung, Setu), urut waktu ke Tamini Square. Harga sampai 760 jt.</p>"
+           "Lubang Buaya, Bambu Apus, Ceger, Cipayung, Setu), urut waktu ke Tamini Square. Harga sampai 760 jt. "
+           "Rumah bernomor yang tidak di cluster atau komplek tersembunyi sampai kotak \"hanya cluster/komplek\" "
+           "dimatikan.</p>"
            '<label>Urutkan <select id="urut">'
            '<option value="no">Nomor di shortlist</option>'
            '<option value="menit_ke_tamini_square_pagi">Waktu ke Tamini Square (menit, pagi)</option>'
@@ -233,6 +236,7 @@ def main() -> None:
            '<option>gugur</option></select>'
            '<select id="wil"><option value="">semua wilayah</option></select>'
            '<label><input type="checkbox" id="pil"> hanya pilihan kalian</label> '
+           '<label><input type="checkbox" id="komplek" checked> hanya cluster/komplek</label> '
            '<label><input type="checkbox" id="kecuali" checked> sembunyikan Jatiasih, Jatiwarna, Jatimakmur</label> '
            '<label><input type="checkbox" id="fokus"> hanya wilayah fokus</label> <span id="jml"></span>'
            '<div class="tw"><table id="t"><thead></thead><tbody></tbody></table></div>')
@@ -247,7 +251,7 @@ sekolah_paling_favorit_terdekat:'Sekolah paling favorit terdekat',m_ke_sd_negeri
 sekolah_favorit_2km:'Sekolah favorit dalam 2 km',cicil_pribadi:'Cicil tanpa bank',k_mobil:'Mobil',k_carport:'Carport',k_developer:'Developer',
 yang_perlu_dicek:'Perlu dicek',gugur_karena:'Gugur karena',sumber:'Sumber',link:'Iklan'};
 const ANGKA=['no','harga_jt','km_ke_tamini_square','menit_ke_tamini_square_pagi','luas_tanah_m2','menit_ke_gerbang_pagi','km_ke_manggala','jarak_badan_tol_m','km_ke_sekolah_paling_favorit','m_ke_sd_negeri'];
-const SEMBUNYI=['foto','pilihan_kalian','wilayah_fokus','dikecualikan'];
+const SEMBUNYI=['foto','pilihan_kalian','wilayah_fokus','dikecualikan','k_komplek'];
 const U=[I.foto,...K.keys()].filter((i,n)=>n===0||!SEMBUNYI.includes(K[i]));
 const P=['lokasi','banjir_dasar','yang_perlu_dicek','gugur_karena','sekolah_favorit_2km'];
 let urut=I.no,naik=true;
@@ -256,10 +260,10 @@ document.querySelector('#t thead').innerHTML='<tr>'+U.map(i=>K[i]==='foto'?'<th>
 function gambar(){
   const c=document.getElementById('cari').value.toLowerCase(),s=document.getElementById('st').value,w=document.getElementById('wil').value,
         pil=document.getElementById('pil').checked,kec=document.getElementById('kecuali').checked,
-        fok=document.getElementById('fokus').checked;
+        fok=document.getElementById('fokus').checked,kom=document.getElementById('komplek').checked;
   const angka=ANGKA.includes(K[urut]);
   const r=B.filter(x=>(!s||x[I.status]===s)&&(!w||x[I.kelompok_wilayah]===w)&&(!pil||x[I.pilihan_kalian]==='True')
-      &&(!kec||x[I.dikecualikan]!=='True')&&(!fok||x[I.wilayah_fokus]==='True')
+      &&(!kec||x[I.dikecualikan]!=='True')&&(!fok||x[I.wilayah_fokus]==='True')&&(!kom||x[I.k_komplek]!=='tidak')
       &&(!c||(x[I.komplek]+' '+x[I.lokasi]).toLowerCase().includes(c)))
     .sort((a,b)=>{let p=a[urut],q=b[urut];if(angka){p=p===''?1e9:+p;q=q===''?1e9:+q;return (naik?p-q:q-p)||(+a[I.harga_jt]-+b[I.harga_jt])}
       return naik?String(p).localeCompare(q):String(q).localeCompare(p)});
@@ -274,7 +278,7 @@ function gambar(){
 }
 document.querySelectorAll('th.s').forEach(t=>t.onclick=()=>{const i=+t.dataset.i;naik=urut===i?!naik:true;urut=i;gambar()});
 document.getElementById('urut').onchange=e=>{urut=I[e.target.value];naik=true;gambar()};
-['cari','st','wil','pil','kecuali','fokus'].forEach(i=>document.getElementById(i).oninput=gambar);gambar();</script>"""
+['cari','st','wil','pil','kecuali','fokus','komplek'].forEach(i=>document.getElementById(i).oninput=gambar);gambar();</script>"""
     (OUT / "kandidat.html").write_text(halaman("Tabel kandidat rumah", isi, "kandidat.html", n_galeri, skrip),
                                        encoding="utf-8")
     print("index.html dan kandidat.html ditulis,", len(baris), "rumah di tabel")

@@ -55,6 +55,7 @@ p{margin:4px 0;color:var(--mut)}label{display:block;margin:2px 0;cursor:pointer}
   <label><input type="checkbox" class="f" value="lolos semua" checked> <span class="dot" style="background:var(--ok)"></span>Lolos semua kriteria wajib (<span id="n1"></span>)</label>
   <label><input type="checkbox" class="f" value="perlu dicek" checked> <span class="dot" style="background:var(--cek)"></span>Belum gugur, masih perlu dicek (<span id="n2"></span>)</label>
   <label><input type="checkbox" class="f" value="gugur"> <span class="dot" style="background:var(--ggr)"></span>Gugur, harga sampai 760 jt (<span id="n3"></span>)</label>
+  <label><input type="checkbox" id="hanyaKomplek" checked> Hanya cluster/komplek (rumah bernomor di luar komplek ikut tersembunyi; <span id="nnk"></span> rumah)</label>
   <label><input type="checkbox" id="kecuali" checked> Sembunyikan Jatiasih, Jatiwarna, Jatimakmur (<span id="nex"></span> rumah)</label>
   <label><input type="checkbox" id="hanyaFokus"> Hanya wilayah fokus: Kramat Jati, Makasar, Lubang Buaya, Bambu Apus, Ceger, Cipayung, Setu (<span id="nfk"></span>)</label>
   <label><input type="checkbox" id="tepat"> Hanya lokasi yang sudah tepat</label>
@@ -194,13 +195,15 @@ const tanda = {};
 const lRumah = L.layerGroup().addTo(map);
 function gambar() {
   lRumah.clearLayers();
-  const pilih = new Set([...document.querySelectorAll('.f:checked')].map(e => e.value));
+  for (const k in tanda) delete tanda[k];  // daftar di panel hanya memuat rumah yang sedang tampil
+  const pilih =new Set([...document.querySelectorAll('.f:checked')].map(e => e.value));
   const tepat = document.getElementById('tepat').checked;
   const kecuali = document.getElementById('kecuali').checked, fokus = document.getElementById('hanyaFokus').checked;
+  const komplek = document.getElementById('hanyaKomplek').checked;
   const urut = {'gugur': 0, 'perlu dicek': 1, 'lolos semua': 2};
   [...D.rumah].sort((a, b) => urut[a.st] - urut[b.st]).forEach(h => {
     if ((!pilih.has(h.st) && !h.no) || (tepat && h.tp === 'perkiraan')) return;
-    if ((kecuali && h.ex) || (fokus && !h.fk)) return;
+    if ((kecuali && h.ex) || (fokus && !h.fk) || (komplek && h.kk === 'tidak')) return;
     const kira = h.tp === 'perkiraan';
     let m;
     if (h.no) {
@@ -216,6 +219,7 @@ function gambar() {
     tanda[h.id] = m; lRumah.addLayer(m);
   });
   daftarSemua();
+  daftarNomor();
 }
 const URUT = {tamini: h => h.mtm, harga: h => h.jt, manggala: h => h.kmk, sekolah: h => h.kmt, tol: h => h.mg, sdn: h => h.msdn};
 const ISI = {tamini: h => h.ktm != null ? kom(h.ktm) + ' km, ' + h.mtm + ' menit ke Tamini Square' : 'jarak ke Tamini belum dihitung',
@@ -244,7 +248,8 @@ document.getElementById('hanyaFav').addEventListener('change', gambarSek);
 document.getElementById('nsek').textContent = D.sekolah.length;
 document.getElementById('keGaleri').href = D.galeri;
 document.getElementById('keGaleri').textContent = 'Galeri semua iklan (' + D.n_galeri.toLocaleString('id-ID') + ' rumah, belum disaring) \u2197';
-document.querySelectorAll('.f, #tepat, #kecuali, #hanyaFokus').forEach(e => e.addEventListener('change', gambar));
+document.querySelectorAll('.f, #tepat, #kecuali, #hanyaFokus, #hanyaKomplek').forEach(e => e.addEventListener('change', gambar));
+document.getElementById('nnk').textContent = D.rumah.filter(h => h.kk === 'tidak').length;
 document.getElementById('nex').textContent = D.rumah.filter(h => h.ex).length;
 document.getElementById('nfk').textContent = D.rumah.filter(h => h.fk).length;
 document.getElementById('lbanjir').addEventListener('change', e => e.target.checked ? lBanjir.addTo(map) : map.removeLayer(lBanjir));
@@ -254,9 +259,12 @@ document.getElementById('n1').textContent = hit('lolos semua');
 document.getElementById('n2').textContent = hit('perlu dicek');
 document.getElementById('n3').textContent = hit('gugur');
 document.getElementById('tgl').textContent = D.dibuat;
-document.getElementById('daftar').innerHTML = D.rumah.filter(h => h.no).sort((a, b) => a.no - b.no).map(h =>
+// daftar rumah bernomor: hanya yang sedang tampil di peta (ikut filter komplek dan pengecualian)
+function daftarNomor() {
+document.getElementById('daftar').innerHTML = D.rumah.filter(h => h.no && tanda[h.id]).sort((a, b) => a.no - b.no).map(h =>
   '<div class="item" data-id="' + h.id + '">' + (h.ft && h.ft.length ? gbr(h.ft[0]) : '') + '<div><b>' + h.no + '. ' + (h.tp === 'perkiraan' ? '~ ' : '') + esc(h.nm || h.lok) + (h.pl ? '<span class="pl">pilihan kalian</span>' : '') + '</b><small>' + rp(h.jt) + ' · LT ' + (h.lt ?? '?')
-  + ' · ' + (h.ktm != null ? kom(h.ktm) + ' km / ' + h.mtm + ' menit ke Tamini' : 'jarak ke Tamini belum dihitung') + ' · ' + (h.st === 'lolos semua' ? 'lolos semua' : h.st === 'gugur' ? 'gugur: ' + esc(h.gg) : 'perlu dicek: ' + esc(h.pc)) + '</small></div></div>').join('');
+  + ' · ' + (h.ktm != null ? kom(h.ktm) + ' km / ' + h.mtm + ' menit ke Tamini' : 'jarak ke Tamini belum dihitung') + ' · ' + (h.st === 'lolos semua' ? 'lolos semua' : h.kk === 'tidak' ? 'di luar cluster/komplek' : h.st === 'gugur' ? 'gugur: ' + esc(h.gg) : 'perlu dicek: ' + esc(h.pc)) + '</small></div></div>').join('');
+}
 document.getElementById('panel').addEventListener('click', e => {
   const it = e.target.closest('.item'); if (!it) return;
   const h = D.rumah.find(x => x.id === it.dataset.id); map.setView([h.la, h.lo], 15, {animate: false}); if (tanda[h.id]) tanda[h.id].openPopup();

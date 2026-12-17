@@ -24,7 +24,9 @@ from umum import GALERI_OUT, HERE, OCR_FOTO, OUT, con
 # hanya untuk wilayah fokus sekitar Tamini Square (kolom fokus dari 08b_fokus.py), tanpa wilayah yang dikecualikan:
 #   1. rumah fokus yang lolos semua kriteria, urut waktu ke Tamini Square pada pagi hari
 #   2. rumah fokus yang belum gugur dan masih perlu dicek, urut waktu ke Tamini Square
-#   3. cadangan yang dipilih tangan (CADANGAN), lalu rumah kiriman kalian (data/pilihan.csv) yang ada di wilayah fokus
+#   3. rumah fokus yang gugur HANYA karena tidak menyebut cluster/komplek (17 Des 2026, permintaan pengguna), urut waktu
+#      ke Tamini Square. Di peta dan tabel tersembunyi oleh filter "Hanya cluster/komplek" yang aktif secara default.
+#   4. cadangan yang dipilih tangan (CADANGAN), lalu rumah kiriman kalian (data/pilihan.csv) yang ada di wilayah fokus
 # Rumah di data/dicoret.csv dan iklan ganda tidak diberi nomor, jadi rumah di bawahnya otomatis naik.
 # Cadangan lama (fokus Bekasi, sampai 6 Des 2026): T-911ec913, T-6db17fd0, T-38b721b8, T-975592fb, T-8692d453.
 CADANGAN: list[str] = []
@@ -68,7 +70,7 @@ KOLOM = """id_rumah, status, kelompok_wilayah,
     km_tamini AS km_ke_tamini_square, mnt_tamini_pagi AS menit_ke_tamini_square_pagi, link"""
 
 
-DIBUAT = "11 Desember 2026"
+DIBUAT = "17 Desember 2026"
 GALERI_PUBLIK = "https://hudiyaresa.github.io/house-listing-gallery/#map"
 HP = re.compile(r"(?<![0-9A-Za-z])(?:\+?62|0)8\d[\d\s.\-]{7,13}\d(?![0-9A-Za-z])")
 # di foto, nomor sering ditulis renggang ("+62 812 ..."), jadi polanya dibuat lebih longgar
@@ -162,6 +164,11 @@ def hitung_nomor(c) -> dict[str, int]:
         WHERE status IN ('lolos semua', 'perlu dicek') AND fokus AND NOT coalesce(dikecualikan, false)
           AND duplikat_dari IS NULL
         ORDER BY CASE status WHEN 'lolos semua' THEN 1 ELSE 2 END, mnt_tamini_pagi NULLS LAST, km_tamini, rp""").fetchall()]
+    urut += [r[0] for r in c.execute("""
+        SELECT id_rumah FROM kandidat
+        WHERE status = 'gugur' AND gugur_karena = 'bukan di cluster atau komplek' AND fokus
+          AND NOT coalesce(dikecualikan, false) AND duplikat_dari IS NULL
+        ORDER BY mnt_tamini_pagi NULLS LAST, km_tamini, rp""").fetchall()]
     urut += [i for i in CADANGAN if i in aktif]
     kode = [b.split(";")[0] for b in (HERE / "data" / "pilihan.csv").read_text(encoding="utf-8").splitlines()[1:] if b]
     rows = c.execute("SELECT id_rumah, link FROM kandidat WHERE pilihan AND duplikat_dari IS NULL").fetchall()
@@ -219,6 +226,7 @@ def main() -> None:
             "tn": d["sekolah_paling_favorit_terdekat"], "kmf": d["km_ke_sekolah_favorit"],
             "fn": d["sekolah_favorit_terdekat"],
             "fk": bool(d["wilayah_fokus"]), "af": d["area_fokus"] or "", "ex": bool(d["dikecualikan"]),
+            "kk": d["k_komplek"],
             "ak": d["area_kecuali"] or "", "ktm": d["km_ke_tamini_square"], "mtm": d["menit_ke_tamini_square_pagi"],
         })
     gerbang = [{"nm": r[0], "la": round(r[1], 5), "lo": round(r[2], 5), "ruas": r[3]}
