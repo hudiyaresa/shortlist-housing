@@ -8,6 +8,8 @@ Fokus sejak 11 Desember: sekitar Lubang Buaya, Cipayung (tidak sampai Cilangkap 
 
 Mulai 17 Desember, rumah di wilayah fokus yang gugur hanya karena iklannya tidak menyebut cluster atau komplek ikut bernomor, setelah rumah yang di dalam komplek. Di peta dan tabel rumah itu tersembunyi selama kotak "Hanya cluster/komplek" dicentang (default). Matikan centangnya untuk melihat semuanya.
 
+Untuk sekolah (SD berkurikulum Cambridge), stasiun dan halte, serta mal terdekat dari tiap rumah bernomor, lihat bagian "Sekolah Cambridge, transportasi umum, dan mal" di bawah daftar bernomor.
+
 Di wilayah fokus ada 165 rumah, 108 di antaranya sampai 760 jt. Belum ada yang lolos semua kriteria. Nomor 1 sampai 6 di dalam cluster atau komplek dan masih perlu dicek; nomor 7 sampai 63 di luar komplek. Hampir semua titiknya masih perkiraan, jadi banjir dan waktu tempuhnya belum pasti.
 
 Paling dekat ke Tamini Square di antara rumah yang menyebut akses mobil dan carport: Lubang Buaya 500 jt dengan LT 81 / LB 60 (nomor 7, sekitar 9 menit), Jl. Arjuna dekat Halim 750 jt (nomor 8), dan beberapa rumah di Lubang Buaya 700 sampai 750 jt. Yang baru dari pembaruan ini dan layak dicek: Bambu Apus 580 jt dengan LT 53 / LB 41 dan garasi (nomor 41), Cililitan 700 jt dengan LT 60 / LB 90 (nomor 15), dan Makasar 670 jt (nomor 60). Di dalam komplek, nomor 1 sampai 6 belum berubah.
@@ -105,6 +107,104 @@ Tersembunyi secara default di peta dan tabel. Semua lolos harga, luas tanah, dan
 - Nomor 41: Bambu Apus 580 jt, 1 lantai, LT 53 / LB 41, garasi mobil dan kanopi, SHM dan PBG, 5 menit ke LRT Taman Mini. Dikirim 16 Desember.
 - Nomor 47 dan 48: proyek rumah baru di Cipayung dekat Mabes TNI, cukup ke selatan, mulai 550 jt, bisa cash bertahap.
 - Rumah di Cipayung, Depok (bukan Cipayung Jakarta Timur), rumah dekat Danau Munjul yang parkirnya sewa 100 m dari rumah, dan iklan ganda sudah dikeluarkan dari daftar.
+
+<!-- fasilitas:mulai -->
+
+## Sekolah Cambridge, transportasi umum, dan mal (rumah bernomor)
+
+Untuk 63 rumah bernomor di wilayah fokus: SD berkurikulum Cambridge terdekat (prioritas), stasiun dan halte terdekat, dan mal terdekat. Dihitung 19 Desember 2026 dengan `fasilitas_bernomor.py`; angka lengkap ada di `fasilitas_bernomor.csv` (folder output kalau dijalankan sendiri). Hampir semua titik rumah masih perkiraan, jadi jarak bisa meleset satu sampai dua kilometer.
+
+Jarak ke SD Cambridge yang terdaftar resmi, lewat jalan: 2 rumah sampai 3 km, 53 rumah 3 sampai 6 km, 8 rumah lebih dari 6 km. MRT tidak ada yang dekat: yang terdekat Cipete Raya TUKU, sekitar 6 km garis lurus dari rumah terdekatnya (lewat jalan lebih jauh), jadi MRT tidak dimasukkan ke tabel.
+
+### SD Cambridge di sekitar wilayah fokus
+
+"Resmi" artinya terdaftar di direktori Find a Cambridge school (cambridgeinternational.org). "Klaim" artinya sekolah atau artikel menyebut Cambridge, tetapi tidak ada di direktori. Biaya dari biayasekolah.id dan bisa sudah berubah.
+
+| Sekolah | Lokasi | Status | SD | Biaya |
+|---|---|---|---|---|
+| ACS Jakarta | Jl. Bantarjati, Setu, Cipayung | resmi | ada | SPP sekitar 21,9 jt/bln (sekolah internasional, biayasekolah.id 2027/28) |
+| Sekolah Harapan Prestasi | Jl. Dewi Sartika 293A, Cawang, Kramat Jati | resmi | ada | SPK, nasional plus Cambridge; biaya belum ada |
+| Sekolah Noah | Kalisari, Pasar Rebo | resmi | ada | SPP 3,0 jt/bln, pangkal 42 jt (biayasekolah.id 2025/26) |
+| Kids Republic School | Jl. Cipinang Bali I, Cipinang Muara, Jatinegara | resmi | ada | SPP 6,3 jt/bln, pangkal 176 jt (2025/26) |
+| Embun Pagi Islamic School | Jl. Raya Kalimalang, Pondok Kelapa, Duren Sawit | resmi | ada | SPP 3,8 jt/bln, pangkal 42 jt (2025/26) |
+| Kinderfield Highfield School | Jl. Raya Rawa Domba 88, Duren Sawit | resmi | ada | estimasi sekolah internasional |
+| Sampoerna Academy L'Avenue | Jl. Raya Pasar Minggu Kav. 16, Pancoran | resmi | ada | sekolah internasional |
+| QLC School | Jl. Kalibata Utara II 25-27, Pancoran | resmi | belum dicek | jenjang belum dicek |
+| Al Siddiq International School | Jatimakmur, Pondok Gede | resmi | ada | SPP 2,4 jt/bln, pangkal 31 jt (2027/28) |
+| Almacita School | Jl. Rawa Dolar 65b, Jatiraden, Jatisampurna | resmi | ada | SPP 4,7 jt/bln, pangkal 50 jt (2025/26) |
+| Nizamia Andalusia | Jl. Mabes Hankam, Bambu Apus, Cipayung | klaim | ada | artikel menyebut nasional plus Cambridge; tidak ada di direktori resmi |
+
+### Rumah bernomor, urut dari SD Cambridge resmi terdekat
+
+Sekolah dan mal: rute mobil OSRM, menit pagi dikali faktor macet 2,4. Stasiun dan halte: rute jalan kaki. Kolom "Halte bus" adalah halte TransJakarta non-busway atau Mikrotrans (JakLingko) yang tercatat di OpenStreetMap; Mikrotrans juga bisa disetop di sepanjang trayeknya.
+
+| No | Rumah | Harga | SD Cambridge resmi terdekat | Resmi dengan SPP sampai 5 jt | SD Cambridge lain dalam 5 km | LRT | Busway | Halte bus | KRL | Mal terdekat |
+|---|---|---|---|---|---|---|---|---|---|---|
+| 15 | Cililitan, 2 lantai, SHM (luar komplek) | 700 jt | Sekolah Harapan Prestasi 1,8 km, 6 mnt | Al Siddiq International School 10,3 km, 26 mnt, SPP 2,4 jt | QLC School 4,6 km, Kids Republic School 4,7 km | Ciliwung 3,2 km | PGC 696 m | Seberang PGC 430 m | Pasar Minggu Baru 7,0 km | Pusat Grosir Cililitan 0,7 km |
+| 40 | Kos 13 kamar di Cawang (surat girik) (luar komplek) | 700 jt | Sekolah Harapan Prestasi 3,0 km, 13 mnt | Al Siddiq International School 11,5 km, 33 mnt, SPP 2,4 jt | - | Taman Mini 3,5 km | PGC 1,8 km | Kel. Halim Perdana Kusuma 500 m | Pasar Minggu Baru 8,1 km | Pusat Grosir Cililitan 1,8 km |
+| 4 | Cluster 2 lantai, Makasar | 750 jt | Kids Republic School 3,4 km, 15 mnt, SPP 6,3 jt | Embun Pagi Islamic School 9,3 km, 28 mnt, SPP 3,8 jt | Sekolah Harapan Prestasi 4,5 km | Ciliwung 6,7 km | Simpang Cawang 1,3 km | Sbr. Graha Dirgantara 170 m | Pasar Minggu Baru 10,5 km | M.T. Haryono Square 3,7 km |
+| 5 | Pondok Gede House, Halim | 759 jt | Kids Republic School 3,4 km, 15 mnt, SPP 6,3 jt | Embun Pagi Islamic School 9,3 km, 28 mnt, SPP 3,8 jt | Sekolah Harapan Prestasi 4,5 km | Ciliwung 6,7 km | Simpang Cawang 1,3 km | Sbr. Graha Dirgantara 170 m | Pasar Minggu Baru 10,5 km | M.T. Haryono Square 3,7 km |
+| 60 | Makasar, 2 lantai (luar komplek) | 670 jt | Kids Republic School 3,4 km, 15 mnt, SPP 6,3 jt | Embun Pagi Islamic School 9,3 km, 28 mnt, SPP 3,8 jt | Sekolah Harapan Prestasi 4,5 km | Ciliwung 6,7 km | Simpang Cawang 1,3 km | Sbr. Graha Dirgantara 170 m | Pasar Minggu Baru 10,5 km | M.T. Haryono Square 3,7 km |
+| 38 | Proyek 12 unit dekat RSUD Kramat Jati (luar komplek) | 450 jt | Sekolah Harapan Prestasi 3,6 km, 14 mnt | Sekolah Noah 10,2 km, 37 mnt, SPP 3,0 jt | - | Ciliwung 4,9 km | Kramat Jati 1,2 km | Sbr. SMAN 51 479 m | Pasar Minggu 4,8 km | Lippo Plaza Kramatjati 2,2 km |
+| 23 | Cluster Kampung Dukuh, Kramat Jati (LT 28 sampai 30) (luar komplek) | 425 jt | Sekolah Harapan Prestasi 3,7 km, 15 mnt | Al Siddiq International School 9,2 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 4,8 km | Kramat Jati 1,1 km | Jln. H. Raijin 508 m | Pasar Minggu 4,9 km | Lippo Plaza Kramatjati 2,3 km |
+| 8 | Jl. Arjuna dekat Halim, 2 lantai, 4 kamar (luar komplek) | 750 jt | Sekolah Harapan Prestasi 3,7 km, 12 mnt | Al Siddiq International School 8,8 km, 26 mnt, SPP 2,4 jt | - | Taman Mini 2,8 km | PGC 2,4 km | Pusdikkes 513 m | Pasar Minggu 7,9 km | Lippo Plaza Kramatjati 1,8 km |
+| 24 | Kramat jati, Kalisari, jaktim (luar komplek) | 360 jt | Sekolah Harapan Prestasi 3,7 km, 16 mnt | Al Siddiq International School 9,2 km, 30 mnt, SPP 2,4 jt | - | Ciliwung 4,7 km | Kramat Jati 1,1 km | Jln. H. Raijin 499 m | Pasar Minggu 4,8 km | Lippo Plaza Kramatjati 2,3 km |
+| 2 | Cluster baru berkolam renang, Condet | 320 jt | Sekolah Harapan Prestasi 3,8 km, 16 mnt | Al Siddiq International School 9,1 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 4,8 km | Kramat Jati 1,0 km | Jln. H. Raijin 512 m | Pasar Minggu 4,9 km | Lippo Plaza Kramatjati 2,1 km |
+| 16 | Lubang Buaya (luar komplek) | 600 jt | ACS Jakarta 3,8 km, 18 mnt, SPP 21,9 jt | Al Siddiq International School 4,6 km, 15 mnt, SPP 2,4 jt | - | Taman Mini 4,4 km | Pinang Ranti 3,4 km | Jalan Kramat Lubang Buaya 647 m | Pasar Minggu 13,0 km | Plaza Pondok Gede 2 2,5 km |
+| 1 | Rumah studio dalam cluster, Kramat Jati | 490 jt | Sekolah Harapan Prestasi 3,8 km, 14 mnt | Al Siddiq International School 9,0 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 4,9 km | Kramat Jati 934 m | Jln. Deri Ayama 1 523 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 1,9 km |
+| 17 | Proyek 35 unit dekat PGC, Cililitan (luar komplek) | 700 jt | Sekolah Harapan Prestasi 3,8 km, 15 mnt | Al Siddiq International School 9,0 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 4,9 km | Kramat Jati 934 m | Jln. Deri Ayama 1 523 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 1,9 km |
+| 39 | Balekambang (Condet), rumah baru 2026 (luar komplek) | 750 jt | Sekolah Harapan Prestasi 3,9 km, 15 mnt | Sekolah Noah 9,7 km, 34 mnt, SPP 3,0 jt | - | Ciliwung 5,0 km | Kramat Jati 2,0 km | Jln. Duri Bulan Batu Ampar 418 m | Pasar Minggu 3,9 km | Lippo Plaza Kramatjati 2,4 km |
+| 18 | Dekat RSUD Kramat Jati (luar komplek) | 625 jt | Sekolah Harapan Prestasi 3,9 km, 14 mnt | Al Siddiq International School 9,0 km, 28 mnt, SPP 2,4 jt | - | Ciliwung 4,9 km | Kramat Jati 1,0 km | Jln. H. Raijin 574 m | Pasar Minggu 5,0 km | Lippo Plaza Kramatjati 2,0 km |
+| 21 | Condet, Balekambang, Kramat Jati, Jakarta Timur (luar komplek) | 550 jt | Sekolah Harapan Prestasi 3,9 km, 15 mnt | Al Siddiq International School 9,1 km, 30 mnt, SPP 2,4 jt | - | Ciliwung 5,0 km | Kramat Jati 1,0 km | Jln. Deri Ayama 1 630 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,0 km |
+| 22 | Kramat jati (luar komplek) | 595 jt | Sekolah Harapan Prestasi 3,9 km, 16 mnt | Al Siddiq International School 9,1 km, 30 mnt, SPP 2,4 jt | - | Ciliwung 4,9 km | Kramat Jati 1,0 km | Sbr. MI Al Ihsan Batu Ampar 515 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,0 km |
+| 9 | Lubang Buaya dekat SMA 113 (luar komplek) | 750 jt | Al Siddiq International School 4,4 km, 13 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,3 km | Pinang Ranti 3,3 km | Jalan Kramat Lubang Buaya 722 m | Pasar Minggu 12,9 km | Plaza Pondok Gede 2 2,3 km |
+| 7 | Lubang Buaya, 2 kamar, carport (luar komplek) | 500 jt | ACS Jakarta 4,4 km, 18 mnt, SPP 21,9 jt | Al Siddiq International School 5,3 km, 16 mnt, SPP 2,4 jt | - | Taman Mini 2,8 km | Pinang Ranti 1,8 km | Jalan Adil 644 m | Pasar Minggu 11,4 km | Tamini Square 2,7 km |
+| 14 | Jl. Rawabinong, Lubang Buaya (luar komplek) | 700 jt | Al Siddiq International School 4,4 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,0 km | Pinang Ranti 2,9 km | Jalan Kramat Lubang Buaya 369 m | Pasar Minggu 12,5 km | Plaza Pondok Gede 2 2,3 km |
+| 13 | Dekat SDIT Buah Hati, Lubang Buaya (luar komplek) | 650 jt | Al Siddiq International School 4,4 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,1 km | Pinang Ranti 3,1 km | Jalan Kramat Lubang Buaya 517 m | Pasar Minggu 12,7 km | Plaza Pondok Gede 2 2,3 km |
+| 10 | Lubang buaya (luar komplek) | 750 jt | Al Siddiq International School 4,5 km, 13 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,2 km | Pinang Ranti 3,2 km | Jalan Cengkeh Lubang Buaya 362 m | Pasar Minggu 12,7 km | Plaza Pondok Gede 2 2,4 km |
+| 11 | Lubang buaya (luar komplek) | 270 jt | Al Siddiq International School 4,5 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,1 km | Pinang Ranti 3,1 km | Jalan Cengkeh Lubang Buaya 387 m | Pasar Minggu 12,7 km | Plaza Pondok Gede 2 2,4 km |
+| 12 | Lubang Buaya seberang Halim Dirgantara, 2 lantai (luar komplek) | 700 jt | Al Siddiq International School 4,5 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,1 km | Pinang Ranti 3,1 km | Jalan Cengkeh Lubang Buaya 382 m | Pasar Minggu 12,7 km | Plaza Pondok Gede 2 2,4 km |
+| 30 | Condet, Jakarta Timur 🛵 Akses menuju rumah menggunakan motor (luar komplek) | 475 jt | Sekolah Harapan Prestasi 4,7 km, 16 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 838 m | Pasar Minggu 4,5 km | Lippo Plaza Kramatjati 3,3 km |
+| 29 | Condet, Jaktim (luar komplek) | 375 jt | Sekolah Harapan Prestasi 4,7 km, 17 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,1 km | Kel. Batu Ampar 802 m | Pasar Minggu 4,6 km | Lippo Plaza Kramatjati 3,3 km |
+| 36 | Condet, Jakarta Timur (luar komplek) | 395 jt | Sekolah Harapan Prestasi 4,7 km, 17 mnt | Sekolah Noah 8,3 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 1,4 km | Pasar Minggu 4,2 km | Lippo Plaza Kramatjati 3,3 km |
+| 31 | Condet (luar komplek) | 670 jt | Sekolah Harapan Prestasi 4,8 km, 17 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,4 km | Pasar Induk 2,2 km | Kel. Batu Ampar 885 m | Pasar Minggu 4,7 km | Lippo Plaza Kramatjati 3,3 km |
+| 32 | Condet Jakarta Timur (luar komplek) | 400 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 820 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
+| 34 | Condet, Jakarta Timur (luar komplek) | 600 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,0 km | Kel. Batu Ampar 834 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
+| 35 | Condet (luar komplek) | 700 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,0 km | Kel. Batu Ampar 961 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
+| 28 | Condet (luar komplek) | 700 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,0 km, 27 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,0 km | Pasar Induk 1,9 km | Kel. Batu Ampar 1,2 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
+| 26 | Condet, jagakarsa (luar komplek) | 300 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,0 km | Pasar Induk 1,9 km | Kel. Batu Ampar 1,2 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
+| 42 | Balekambang, rumah baru 1 lantai (luar komplek) | 525 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 9,8 km, 34 mnt, SPP 3,0 jt | - | Ciliwung 6,1 km | Trikora 3,1 km | Sbr. Masjid Jami Al Muttaqin Balekambang 420 m | Pasar Minggu 2,7 km | Lippo Plaza Kramatjati 3,8 km |
+| 27 | Condet, Balekambang, jakarta timur (luar komplek) | 325 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,1 km | Pasar Induk 2,0 km | Kel. Batu Ampar 1,3 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
+| 25 | Condet, jaktim (luar komplek) | 475 jt | Sekolah Harapan Prestasi 5,1 km, 19 mnt | Sekolah Noah 8,0 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,2 km | Kel. Batu Ampar 1,5 km | Pasar Minggu 4,1 km | Mall Graha Cijantung 3,2 km |
+| 33 | DSB 44 Bambu Apus, cicilan flat (luar komplek) | 475 jt | ACS Jakarta 5,2 km, 16 mnt, SPP 21,9 jt | Al Siddiq International School 5,6 km, 20 mnt, SPP 2,4 jt | - | Kampung Rambutan 4,2 km | Tanah Merdeka Arah Timur 4,7 km | Jalan Mandor Munding 675 m | Pasar Minggu 12,0 km | Plaza Pondok Gede 4,9 km |
+| 37 | Jl. Madrasah, Bambu Apus (luar komplek) | 578 jt | ACS Jakarta 5,3 km, 17 mnt, SPP 21,9 jt | Al Siddiq International School 5,7 km, 21 mnt, SPP 2,4 jt | - | Kampung Rambutan 4,3 km | Tanah Merdeka Arah Timur 4,8 km | Jalan Mandor Munding 720 m | Pasar Minggu 12,0 km | Plaza Pondok Gede 4,9 km |
+| 63 | Cipinang Melayu dekat Pinang Ranti (luar komplek) | 650 jt | Kids Republic School 5,3 km, 17 mnt, SPP 6,3 jt | Al Siddiq International School 5,8 km, 19 mnt, SPP 2,4 jt | - | Halim 3,2 km | Kebon Nanas 9,7 km | Perumahan TNI AU 2 352 m | Klender 6,1 km | Cipinang Indah Mall 2,8 km |
+| 41 | Bambu Apus, 5 menit ke LRT Taman Mini (luar komplek) | 580 jt | ACS Jakarta 5,5 km, 20 mnt, SPP 21,9 jt | Al Siddiq International School 5,9 km, 24 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Jalan Mandor Munding 958 m | Pasar Minggu 12,1 km | Plaza Pondok Gede 5,1 km |
+| 20 | Ceger, Cipayung (luar komplek) | 650 jt | ACS Jakarta 5,5 km, 17 mnt, SPP 21,9 jt | Sekolah Noah 7,7 km, 29 mnt, SPP 3,0 jt | Nizamia Andalusia (klaim) 4,3 km | Kampung Rambutan 1,5 km | Tanah Merdeka Arah Barat 2,8 km | Pertigaan Jln. Bambu Apus 52 m | Pasar Minggu 10,1 km | Mall Graha Cijantung 5,1 km |
+| 53 | Cipayung (luar komplek) | 650 jt | Almacita School 5,5 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,9 km | Tanah Merdeka Arah Barat 5,3 km | Royal Tasneem 688 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,8 km |
+| 62 | Cipayung, 3 kamar (luar komplek) | 610 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 770 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,8 km |
+| 51 | Cipayung, Jakarta Timur, Ciracas (luar komplek) | 475 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 728 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,7 km |
+| 54 | Kampung Artis Bina Marga dekat McD Cipayung (luar komplek) | 650 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 739 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,7 km |
+| 55 | Cipayung, rumah baru, LT 96 (luar komplek) | 725 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,2 km | Royal Tasneem 793 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,8 km |
+| 43 | Lubang Buaya, Cipayung, Jakarta Timur (luar komplek) | 255 jt | Almacita School 5,7 km, 27 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,1 km | Tanah Merdeka Arah Barat 4,5 km | Pertigaan Jln. TPU Cipayung 2 m | Universitas Pancasila 11,1 km | Mall Graha Cijantung 6,9 km |
+| 49 | Kavling DKI Cipayung (luar komplek) | 675 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 669 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
+| 46 | Cipayung (luar komplek) | 550 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 670 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
+| 47 | Proyek rumah baru dekat Mabes TNI, Cipayung (luar komplek) | 550 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 860 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
+| 48 | Proyek yang sama dekat Mabes TNI (tipe lebih besar) (luar komplek) | 550 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 860 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
+| 50 | Cipayung, Jakarta Timur (luar komplek) | 675 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 854 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
+| 52 | Kav DKI Cipayung, 2 lantai, 3 kamar, garasi (luar komplek) | 600 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 590 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,7 km |
+| 61 | Cipayung, jakarta timur (luar komplek) | 570 jt | Almacita School 5,9 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 659 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,8 km |
+| 44 | Tectona Garden (proyek baru) (luar komplek) | 240 jt | Almacita School 5,9 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,7 km | Masjid Al Barokah Cipayung 445 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,9 km |
+| 45 | Cipayung, jakarta timur (luar komplek) | 675 jt | Almacita School 6,1 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Masjid Al Barokah Cipayung 879 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,6 km |
+| 56 | Cipayung non cluster, 3 unit, 2 lantai (luar komplek) | 700 jt | ACS Jakarta 6,1 km, 24 mnt, SPP 21,9 jt | Almacita School 6,1 km, 27 mnt, SPP 4,7 jt | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 779 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 7,1 km |
+| 57 | Cipayung (luar komplek) | 750 jt | ACS Jakarta 6,1 km, 24 mnt, SPP 21,9 jt | Almacita School 6,1 km, 27 mnt, SPP 4,7 jt | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 787 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 7,1 km |
+| 19 | Batu Ampar, Kramat Jati (luar komplek) | 225 jt | Sekolah Harapan Prestasi 6,5 km, 20 mnt | Al Siddiq International School 9,4 km, 28 mnt, SPP 2,4 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,0 km | Kel. Batu Ampar 1,5 km | Pasar Minggu 4,8 km | Tamini Square 3,7 km |
+| 59 | Jakarta Timur, Cipayung (luar komplek) | 400 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 695 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,6 km |
+| 58 | Cipayung, Jakarta Timur (luar komplek) | 360 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 685 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
+| 3 | Rumah indent, Cipayung | 500 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 681 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
+| 6 | Cluster Cipayung dekat McD Cipayung | 650 jt | ACS Jakarta 6,9 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,5 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Masjid Al Barokah Cipayung 538 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
+
+<!-- fasilitas:akhir -->
 
 ## Rumah baru dari pembaruan 17 Desember
 
