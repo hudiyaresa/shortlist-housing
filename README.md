@@ -27,6 +27,7 @@ Pages (in Indonesian, because the listings, addresses and flood reports are Indo
 | `peta_shortlist.html` | Leaflet map, one file. Dashed markers mean the location is only an area centroid |
 | `kandidat.csv`, `kandidat.html` | Every listing with one column per rule |
 | `foto/` | Small photos from the Threads posts, up to three per house. rumah123 and Pinhome photos load from their CDNs |
+| `fasilitas_bernomor.csv` | For each numbered house: nearest primary school with a Cambridge curriculum, nearest LRT, commuter rail, busway and bus stop on foot, and nearest mall by car |
 | `corong.csv` | How many listings drop out at each rule |
 | `gerbang_tol.csv` | Toll gates that turned out to be entrances heading toward Senayan |
 | `pipeline/` | Scripts, SQL and hand-made reference data |
@@ -58,6 +59,8 @@ Pages (in Indonesian, because the listings, addresses and flood reports are Indo
 8. `09_hasil` and `10_halaman` write the CSV files, the map and the pages. They also pick up to three photos per
    house. Photos whose OCR text contains a phone number are skipped, and brochure-style images go last.
 
+`fasilitas_bernomor` runs after the pipeline. It takes primary schools near the focus area from the official Find a Cambridge school directory (plus one school that only claims Cambridge, marked as such) and walks or drives to them, to the nearest stations and stops, and to the nearest mall with OSRM. It writes `fasilitas_bernomor.csv` and one section of `shortlist_rumah.md`.
+
 Each rule has three values: yes, no, unclear. Only "no" removes a house. A house is listed as passing only when
 nothing is unclear and its location is at least the complex, not an area centroid.
 
@@ -84,7 +87,7 @@ This is a family discussion aid. It is not a property appraisal or financial adv
 
 ## Data sources
 
-OpenStreetMap (toll roads, rivers), OSRM public server (routing), BPBD DKI Jakarta (flood history per RT),
+OpenStreetMap (toll roads, rivers, stations, stops, malls), OSRM public server and routing.openstreetmap.de (routing), Cambridge International's Find a Cambridge school directory, biayasekolah.id (school fees), BPBD DKI Jakarta (flood history per RT),
 BNPB InaRISK (flood hazard index), Open-Meteo (elevation), public listings on rumah123, Pinhome (snapshots of 22 and 29 November and 6 December 2026) and Threads, and news
 reports quoting BPBD Kota Bekasi (listed in `data/banjir_sumber.csv`).
 
