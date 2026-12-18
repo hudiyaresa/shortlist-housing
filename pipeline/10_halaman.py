@@ -122,6 +122,9 @@ def md_ke_html(md: str) -> str:
         b = baris[i]
         polos = b.strip()
         menjorok = b.startswith("   ")
+        if polos.startswith("<!--") and polos.endswith("-->"):    # penanda bagian (mis. fasilitas_bernomor.py)
+            i += 1
+            continue
         if polos.startswith("```"):
             j = i + 1
             while j < len(baris) and not baris[j].strip().startswith("```"):
