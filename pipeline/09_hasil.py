@@ -83,7 +83,7 @@ def pilih_foto(c) -> dict[str, list[str]]:
     """id_rumah -> sampai MAKS_FOTO alamat foto, untuk rumah yang lolos kriteria harga.
 
     rumah123: alamat thumbnail di CDN rumah123 (tidak disalin). Threads: thumbnail galeri folder 23 dikecilkan ke
-    output/foto/. Foto Threads yang menurut OCR memuat nomor HP dibuang, foto yang penuh tulisan (brosur) ditaruh
+    output/foto/ (Facebook juga, tanpa syarat OCR karena iklan publik). Foto Threads yang menurut OCR memuat nomor HP dibuang, foto yang penuh tulisan (brosur) ditaruh
     paling belakang, dan foto yang belum di-OCR tidak dipakai. Foto dari catatan survei tidak pernah dipakai.
     """
     ocr: dict[tuple[str, ...], tuple[bool, int]] = {}
@@ -107,6 +107,9 @@ def pilih_foto(c) -> dict[str, list[str]]:
             continue
         calon = []
         for urut, f in enumerate(daftar):
+            if sumber == "Facebook":   # foto iklan publik seperti rumah123/Pinhome, thumbnail lokal tanpa OCR
+                calon.append((False, urut, f["t"]))
+                continue
             info = ocr.get(PureWindowsPath(f["f"] or "").parts[-2:])   # kunci: (kode post, nama file)
             if info is None:
                 belum_ocr += 1
