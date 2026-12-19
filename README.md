@@ -26,7 +26,7 @@ Pages (in Indonesian, because the listings, addresses and flood reports are Indo
 | `index.html`, `shortlist_rumah.md` | The shortlist write-up |
 | `peta_shortlist.html` | Leaflet map, one file. Dashed markers mean the location is only an area centroid |
 | `kandidat.csv`, `kandidat.html` | Every listing with one column per rule |
-| `foto/` | Small photos from the Threads posts, up to three per house. rumah123 and Pinhome photos load from their CDNs |
+| `foto/` | Small photos from the Threads posts and Facebook Marketplace listings, up to three per house. rumah123 and Pinhome photos load from their CDNs |
 | `fasilitas_bernomor.csv` | For each numbered house: nearest primary school with a Cambridge curriculum, nearest LRT, commuter rail, busway and bus stop on foot, and nearest mall by car |
 | `corong.csv` | How many listings drop out at each rule |
 | `gerbang_tol.csv` | Toll gates that turned out to be entrances heading toward Senayan |
@@ -88,7 +88,7 @@ This is a family discussion aid. It is not a property appraisal or financial adv
 ## Data sources
 
 OpenStreetMap (toll roads, rivers, stations, stops, malls), OSRM public server and routing.openstreetmap.de (routing), Cambridge International's Find a Cambridge school directory, biayasekolah.id (school fees), BPBD DKI Jakarta (flood history per RT),
-BNPB InaRISK (flood hazard index), Open-Meteo (elevation), public listings on rumah123, Pinhome (snapshots of 22 and 29 November and 6 December 2026) and Threads, and news
+BNPB InaRISK (flood hazard index), Open-Meteo (elevation), public listings on rumah123, Pinhome (snapshots from 22 November to 19 December 2026), Facebook Marketplace (19 and 20 December 2026) and Threads, and news
 reports quoting BPBD Kota Bekasi (listed in `data/banjir_sumber.csv`).
 
 Photos belong to the sellers and agents who posted the listings. They are shown here only so each house can be
