@@ -56,11 +56,12 @@ NOMINATIM = "https://nominatim.openstreetmap.org/search"
 TEKS_KECUALI = re.compile(r"(?i)\bjati\s*(asih|warna|makmur|sari|luhur|mekar|rasa|kramat)\b")
 # titik perkiraan di tengah kelurahan Cipayung sering berasal dari teks "Pondok Ranggon, Cipayung" atau "Cilangkap":
 # yang menyebut daerah selatan ini tidak dihitung fokus kalau titiknya hanya perkiraan
-TEKS_SELATAN = re.compile(r"(?i)\b(pondok\s*rang+on|rang+on\s*jaya|cilangkap|munjul|cibubur)\b")
+TEKS_SELATAN = re.compile(r"(?i)\b(pondok\s*rang+o+n|rang+o+n\s*jaya|cilangkap|munjul|cibubur)\b")
 # lokasi yang DIAWALI kelurahan/kecamatan di luar fokus (Ciracas, Pasar Rebo): pin perkiraan di tepi Cipayung tidak
 # membuatnya fokus. Hanya awal teks, karena "Cipayung, ..., Ciracas" berarti rumahnya di Cipayung.
-# lokasi yang menyebut Depok atau Cimanggis ("Cipayung, Depok"): Cipayung yang dimaksud Cipayung Depok, bukan Jakarta Timur
-TEKS_DEPOK = re.compile(r"(?i)\b(depok|cimanggis)\b")
+# lokasi yang menyebut Depok atau Cimanggis ("Cipayung, Depok"): Cipayung yang dimaksud Cipayung Depok, bukan Jakarta Timur.
+# Begitu juga Pamulang dan Tangerang: ada Bambu Apus di Pamulang, Tangerang Selatan (iklan Facebook 20 Des 2026).
+TEKS_DEPOK = re.compile(r"(?i)\b(depok|cimanggis|pamulang|tangerang|tangsel)\b")
 AWAL_LUAR = re.compile(r"(?i)^\s*(kelapa\s*dua\s*wetan|ciracas|kalisari|cijantung|pasar\s*rebo|gedong|cibubur)\b")
 TEKS_FOKUS = re.compile(r"(?i)\b(kramat\s*jati|makasar|pinang\s*ranti|halim|cililitan|cawang|batu\s*ampar|"
                         r"balekambang|bale\s*kambang|condet|kampung\s*tengah|lubang\s*buaya|bambu\s*apus|ceger)\b")
