@@ -18,6 +18,8 @@ Pages (in Indonesian, because the listings, addresses and flood reports are Indo
 - Shortlist and reasoning: https://hudiyaresa.github.io/shortlist-housing/
 - Map: https://hudiyaresa.github.io/shortlist-housing/peta_shortlist.html
 - Table of houses still in the running: https://hudiyaresa.github.io/shortlist-housing/kandidat.html
+- Houses up to Rp 760M by area, ranked for the morning drive to the office (added 22 December 2026):
+  https://hudiyaresa.github.io/shortlist-housing/grouping.html
 
 ## What is in here
 
@@ -26,6 +28,7 @@ Pages (in Indonesian, because the listings, addresses and flood reports are Indo
 | `index.html`, `shortlist_rumah.md` | The shortlist write-up |
 | `peta_shortlist.html` | Leaflet map, one file. Dashed markers mean the location is only an area centroid |
 | `kandidat.csv`, `kandidat.html` | Every listing with one column per rule |
+| `grouping.html`, `grouping.csv` | The same listings in four area groups (Pondok Kelapa, Duren Sawit and Pondok Bambu; Bekasi; around TMII and Tamini Square; Cibubur and Kranggan), ranked by rule class and then by morning drive time to Manggala Wanabakti. Also flags ads that mention paying the developer or owner directly, in instalments or cash |
 | `foto/` | Small photos from the Threads posts and Facebook Marketplace listings, up to three per house. rumah123 and Pinhome photos load from their CDNs |
 | `fasilitas_bernomor.csv` | For each numbered house: nearest primary school with a Cambridge curriculum, nearest LRT, commuter rail, busway and bus stop on foot, and nearest mall by car |
 | `corong.csv` | How many listings drop out at each rule |
@@ -58,6 +61,10 @@ Pages (in Indonesian, because the listings, addresses and flood reports are Indo
    nearest village centre from Nominatim instead. Only houses in the focus area get a number.
 8. `09_hasil` and `10_halaman` write the CSV files, the map and the pages. They also pick up to three photos per
    house. Photos whose OCR text contains a phone number are skipped, and brochure-style images go last.
+
+`kelompok_wilayah` also runs after the pipeline and writes `grouping.html` and `grouping.csv`. Area groups use
+district boundaries from OpenStreetMap where a house has a point, and the address text where it does not. Payment
+terms are read only from the ad title and text, and the matching phrase is shown next to the label so it can be checked.
 
 `fasilitas_bernomor` runs after the pipeline. It takes primary schools near the focus area from the official Find a Cambridge school directory (plus one school that only claims Cambridge, marked as such) and walks or drives to them, to the nearest stations and stops, and to the nearest mall with OSRM. It writes `fasilitas_bernomor.csv` and one section of `shortlist_rumah.md`.
 
