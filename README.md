@@ -28,7 +28,7 @@ Pages (in Indonesian, because the listings, addresses and flood reports are Indo
 | `index.html`, `shortlist_rumah.md` | The shortlist write-up |
 | `peta_shortlist.html` | Leaflet map, one file. Dashed markers mean the location is only an area centroid |
 | `kandidat.csv`, `kandidat.html` | Every listing with one column per rule |
-| `grouping.html`, `grouping.csv` | The same listings in four area groups (Pondok Kelapa, Duren Sawit and Pondok Bambu; Bekasi; around TMII and Tamini Square; Cibubur and Kranggan), ranked by rule class and then by morning drive time to Manggala Wanabakti. Also flags ads that mention paying the developer or owner directly, in instalments or cash |
+| `grouping.html`, `grouping.csv` | The same listings in four area groups (Pondok Kelapa, Duren Sawit and Pondok Bambu; Bekasi; around TMII and Tamini Square; Cibubur and Kranggan), ranked by rule class and then by morning drive time to Manggala Wanabakti. Houses in Jakarta always come first; houses outside Jakarta are marked and listed below a divider, also when the table is sorted by another column. Also flags ads that mention paying the developer or owner directly, in instalments or cash |
 | `foto/` | Small photos from the Threads posts and Facebook Marketplace listings, up to three per house. rumah123 and Pinhome photos load from their CDNs |
 | `fasilitas_bernomor.csv` | For each numbered house: nearest primary school with a Cambridge curriculum, nearest LRT, commuter rail, busway and bus stop on foot, and nearest mall by car |
 | `corong.csv` | How many listings drop out at each rule |
