@@ -39,6 +39,8 @@ halaman = importlib.import_module("10_halaman")
 hasil_mod = importlib.import_module("09_hasil")
 
 MAKS_JT = 760
+DIPERBARUI = "23 Desember 2026"   # tanggal di halaman dan md
+DATA_SAMPAI = "23 Desember"       # tanggal data shortlist (rumah123 dan DM terakhir)
 KOTAK_DS = "-6.27,106.87,-6.20,106.97"
 OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
 KEL_DS = {"pondokkelapa": "Pondok Kelapa", "durensawit": "Duren Sawit", "pondokbambu": "Pondok Bambu"}
@@ -46,11 +48,14 @@ TEKS_DS = re.compile(r"(?i)\b(pondok\s*kelapa|duren\s*sawit|pondok\s*bambu)\b")
 # komplek atau lokasi yang menyebut Bekasi atau Bintara (Bintara Jaya di Bekasi Barat, bersebelahan dengan Pondok Kelapa)
 TEKS_BEKASI = re.compile(r"(?i)\b(bekasi|bintara)\b")
 TEKS_BINTARA = re.compile(r"(?i)\bbintara\b")
+# permintaan 23 Des: di tiap kelompok rumah Jakarta dulu, rumah luar Jakarta di bawahnya (diberi tanda dan garis pemisah)
+TEKS_JKT = re.compile(r"(?i)\b(jakarta|jaktim|jkt|dki)\b")
+TEKS_LUAR = re.compile(r"(?i)\b(bekasi|depok|bogor|tangerang|tangsel|cileungsi|gunung\s*putri|cimanggis|bintara)\b")
 
 KELOMPOK = [
     ("ds", "Pondok Kelapa, Duren Sawit, Pondok Bambu",
      "Batas tiga kelurahan dari OpenStreetMap. Pondok Kopi, Malaka, dan Klender (masih Kecamatan Duren Sawit) tidak ikut. "
-     "Rumah di Bintara (Kota Bekasi, bersebelahan dengan Pondok Kelapa) ikut di sini tetapi ditaruh paling bawah, setelah "
+     "Rumah di Bintara (Kota Bekasi, bersebelahan dengan Pondok Kelapa) ikut di sini di bagian luar Jakarta, setelah "
      "semua rumah Jakarta. Rumah Bintara juga tetap ada di kelompok Bekasi."),
     ("bks", "Bekasi",
      "Kota dan Kabupaten Bekasi, termasuk Pondok Gede dan Jatiwaringin. Jatiasih, Jatiwarna, dan Jatimakmur ikut di sini "
@@ -62,7 +67,9 @@ KELOMPOK = [
      "Titik rumah paling jauh 3,5 km garis lurus dari Cibubur Junction atau Kranggan (Jatisampurna). Rumah yang titiknya "
      "masih perkiraan atau tidak ada ikut kalau lokasi iklannya menyebut Cibubur, Kranggan, Jatisampurna, Jatikarya, "
      "Jatiranggon, Jatiraden, Harjamukti, Pondok Ranggon, Kota Wisata, Legenda Wisata, atau Citra Grand. Ini lintas Jakarta "
-     "Timur, Kota Bekasi, Depok, dan Kabupaten Bogor, jadi rumah di Kranggan dan Jatisampurna juga muncul di kelompok Bekasi."),
+     "Timur, Kota Bekasi, Depok, dan Kabupaten Bogor: rumah Jakarta Timur (Cibubur, Ciracas, Pondok Ranggon) di atas, "
+     "rumah Kranggan, Jatisampurna, Harjamukti, dan Kota Wisata di bagian luar Jakarta. Rumah Kranggan dan Jatisampurna "
+     "juga muncul di kelompok Bekasi."),
 ]
 # pusat kelompok Cibubur (Nominatim, 22 Des 2026) dan radius garis lurus
 PUSAT_CBB = [(-6.36877, 106.89363), (-6.37004, 106.91948)]   # Cibubur Junction, Kranggan (Jatisampurna)
@@ -150,6 +157,27 @@ def batas_ds() -> dict:
     return poli
 
 
+def di_jakarta(r: dict) -> bool:
+    """Rumah di DKI Jakarta? Lokasi iklan yang jelas menyebut kota luar Jakarta menang, lalu titik pasti, lalu teks
+    wilayah iklan, lalu titik perkiraan, lalu teks judul. Yang tetap tidak jelas dihitung luar Jakarta (bagian bawah).
+    Titik "pasti" bisa meleset ke seberang batas (komplek dicari dari nama, RT DKI dihitung sampai 60 m), karena itu
+    teks lokasi didahulukan."""
+    lok = f"{r['lokasi'] or ''} {r['komplek'] or ''}"
+    if TEKS_LUAR.search(lok) and not TEKS_JKT.search(lok):
+        return False
+    if r["ketepatan"] in ("tepat", "komplek") and r["di_dki"] is not None:
+        return bool(r["di_dki"])
+    w = r["wilayah"] or ""
+    if "jakarta" in w.lower():
+        return True
+    if TEKS_LUAR.search(w):
+        return False
+    if r["di_dki"] is not None:
+        return bool(r["di_dki"])
+    t = f"{r['lokasi'] or ''} {r['komplek'] or ''} {r['judul'] or ''}"
+    return bool(TEKS_JKT.search(t)) and not TEKS_LUAR.search(t)
+
+
 def kelas(r: dict) -> tuple[int, str]:
     gugur = [n for k, n in (("k_lt", "luas tanah di bawah 36 m²"), ("k_mobil", "mobil tidak sampai depan rumah"),
                              ("k_carport", "tidak bisa ada carport"), ("k_banjir", "ada catatan banjir"))
@@ -174,7 +202,7 @@ def main() -> None:
     kol = ["id_rumah", "sumber", "judul", "rp", "lt", "lb", "kt", "lantai", "surat", "lokasi", "komplek", "wilayah",
            "ketepatan", "lat", "lon", "k_lt", "k_komplek", "k_mobil", "k_carport", "k_banjir", "banjir_dasar",
            "gerbang", "mnt_gerbang_lancar", "km_gerbang", "mnt_gerbang_google", "mnt_kantor_google", "rumah_baru",
-           "fokus", "dikecualikan", "area_kecuali", "mnt_tamini_pagi", "link", "teks", "catatan", "tanggal", "status", "kelompok_wilayah"]
+           "fokus", "dikecualikan", "area_kecuali", "mnt_tamini_pagi", "link", "teks", "catatan", "tanggal", "status", "kelompok_wilayah", "di_dki"]
     rows = [dict(zip(kol, r)) for r in c.execute(f"""
         select {', '.join(kol)} from kandidat
         where duplikat_dari is null and dicoret is null and coalesce(r123_status, '') <> 'hilang'
@@ -260,7 +288,10 @@ def main() -> None:
             "tm": round(r["mnt_tamini_pagi"]) if r["mnt_tamini_pagi"] is not None and r["grup"] == "tmii" else None,
             "no": nomor.get(r["id_rumah"]), "cb": cb, "bk": bukti, "baru": bool(r["rumah_baru"]),
             "kec": r["area_kecuali"] or "" if r["dikecualikan"] else "", "bj": r["k_banjir"],
-            "tgl": str(r["tanggal"] or "")[:10], "bt": bool(r.get("bt")), "cbp": cbp, "bkp": bkp,
+            "tgl": str(r["tanggal"] or "")[:10], "bt": bool(r.get("bt")),
+            # kelompok Bekasi seluruhnya luar Jakarta; di Pondok Kelapa semua kecuali salinan Bintara sudah Jakarta
+            "lj": r["grup"] == "bks" or bool(r.get("bt")) or (r["grup"] != "ds" and not di_jakarta(r)),
+            "cbp": cbp, "bkp": bkp,
         })
     # versi publik: tanpa catatan survei (W-), cara bayar hanya dari iklan; urutan dihitung ulang
     pub = [{**{k: v for k, v in d.items() if k not in ("cbp", "bkp")}, "cb": d["cbp"], "bk": d["bkp"]}
@@ -283,7 +314,7 @@ def main() -> None:
 
 
 def urutkan(data: list[dict]) -> None:
-    data.sort(key=lambda d: (d["bt"], d["k"], d["mm"] is None, d["mm"] or 0, d["rp"]))
+    data.sort(key=lambda d: (d["lj"], d["k"], d["mm"] is None, d["mm"] or 0, d["rp"]))
     for g, *_ in KELOMPOK:
         for i, d in enumerate([d for d in data if d["g"] == g], 1):
             d["r"] = i
@@ -295,12 +326,12 @@ def tulis_csv(data: list[dict], nama: str) -> None:
         w.writerow(["kelompok", "urut", "kelas", "keterangan_kelas", "harga_jt", "lt", "lb", "lokasi", "kelurahan",
                     "menit_ke_manggala_pagi", "sumber_menit", "km_ke_manggala", "gerbang_tol", "menit_ke_gerbang_pagi",
                     "menit_ke_tamini_square_pagi", "nomor_shortlist", "cara_bayar", "bukti_cara_bayar", "titik_perkiraan",
-                    "sumber", "link", "id_rumah"])
+                    "sumber", "link", "id_rumah", "di_jakarta"])
         nama_cb = {k: n for n, k, _ in CARA_BAYAR}
         for d in data:
             w.writerow([d["g"], d["r"], d["k"], d["al"], d["rp"], d["lt"], d["lb"], d["lok"], d["kel"], d["mm"],
                         d["mms"], d["km"], d["gt"], d["gm"], d["tm"], d["no"], ", ".join(nama_cb[k] for k in d["cb"]),
-                        d["bk"], "ya" if d["est"] else "", d["sb"], d["ln"], d["id"]])
+                        d["bk"], "ya" if d["est"] else "", d["sb"], d["ln"], d["id"], "tidak" if d["lj"] else "ya"])
 
 
 CSS_TAMBAH = """
@@ -319,6 +350,8 @@ main{max-width:1180px}
 .sar{display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-size:14px;margin:10px 0 4px}
 .sar label{white-space:nowrap}.sar input[type=search]{margin:0;min-width:220px}
 td{font-size:13.5px}td.n{text-align:right;white-space:nowrap}th.s:after{content:" \\2195";color:var(--mut)}
+.lj{background:#fff1e5;color:#953800;border:1px solid #f5c08a}
+tr.pisah td{background:var(--soft);font-weight:700;font-size:14px;border-top:3px solid #953800}
 .lagi{font-size:14px;margin:4px 0 0}.no{display:inline-block;font-size:11px;background:#7c3aed;color:#fff;border-radius:4px;padding:0 5px}
 """
 
@@ -329,6 +362,7 @@ const KL={1:'syarat terpenuhi',2:'perlu dicek',3:'di luar komplek',4:'gugur'};
 const e=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const bd=d=>d.cb.map(k=>'<span class="bd '+k+'">'+CB[k]+'</span>').join('');
 const est=d=>d.est?'~':'';
+const ljb=d=>d.lj&&d.g!=='bks'?' <span class="bd lj">luar Jakarta</span>':'';
 function mng(d){return d.mm==null?'<small>tanpa titik</small>':est(d)+d.mm+' mnt'+(d.km!=null?' <small>('+est(d)+d.km+' km'+(d.mms==='Google'?', Google':'')+')</small>':'')}
 function gtol(d){return d.gt?e(d.gt)+' <small>'+est(d)+(d.gm!=null?d.gm+' mnt':'')+(d.gk!=null?', '+d.gk+' km':'')+'</small>':'<small>belum dihitung</small>'}
 function luas(d){return (d.lt||'?')+' / '+(d.lb||'?')}
@@ -337,7 +371,7 @@ function foto(d,kelas){if(!d.ft.length)return'';const s=e(d.ft.join(' | '));retu
 function kartu(d){
   return '<div class="kt"><span class="urut">#'+d.r+'</span><div class="fs">'+foto(d)+'</div>'+
     '<div class="h">'+d.rp+' jt'+(d.no?' <span class="no">No '+d.no+' shortlist</span>':'')+'</div>'+
-    '<div>'+e(d.lok)+(d.kel?' <small>('+e(d.kel)+')</small>':'')+'</div>'+
+    '<div>'+e(d.lok)+(d.kel?' <small>('+e(d.kel)+')</small>':'')+ljb(d)+'</div>'+
     '<div>LT / LB '+luas(d)+(d.kt?', '+e(d.kt)+' kamar':'')+(d.baru?', rumah baru':'')+'</div>'+
     '<div>Ke Manggala pagi: <b>'+mng(d)+'</b></div>'+
     '<div>Gerbang tol: '+gtol(d)+'</div>'+
@@ -350,7 +384,7 @@ function kartu(d){
 const KOL=[['r','#',1],['ft','Foto',0],['rp','Harga',1],['lt','LT / LB',1],['lok','Lokasi',0],['mm','Ke Manggala pagi',1],['gm','Gerbang tol',1],['tm','Tamini Sq.',1],['k','Kelas',1],['cb','Cara bayar',0],['sb','Iklan',0]];
 function baris(d,g){
   return '<tr><td class="n">'+d.r+(d.no?'<br><span class="no">No '+d.no+'</span>':'')+'</td><td>'+foto(d,'tk')+'</td><td class="n">'+d.rp+' jt</td><td class="n">'+luas(d)+'</td>'+
-    '<td>'+e(d.lok)+(d.kel?' <small>('+e(d.kel)+')</small>':'')+(d.jd?'<br><small>'+e(d.jd)+'</small>':'')+'</td>'+
+    '<td>'+e(d.lok)+(d.kel?' <small>('+e(d.kel)+')</small>':'')+ljb(d)+(d.jd?'<br><small>'+e(d.jd)+'</small>':'')+'</td>'+
     '<td class="n">'+mng(d)+'</td><td>'+gtol(d)+'</td>'+(g==='tmii'?'<td class="n">'+(d.tm!=null?est(d)+d.tm+' mnt':'')+'</td>':'')+
     '<td><span class="k'+d.k+'">'+KL[d.k]+'</span><br><small>'+e(d.al)+(d.kec?'; '+e(d.kec)+', tanpa bis jemputan':'')+'</small></td>'+
     '<td>'+bd(d)+(d.bk?'<span class="bukti">'+e(d.bk)+'</span>':'')+'</td><td>'+iklan(d)+'</td></tr>';
@@ -361,11 +395,11 @@ function gambar(g){
   const q=s.q.toLowerCase();
   let dd=D.filter(d=>d.g===g&&(s.gugur||d.k<4)&&(!s.kom||d.k<3)&&(!s.cb||d.cb.length)&&(!q||(d.lok+' '+d.jd+' '+d.kel+' '+d.al).toLowerCase().includes(q)));
   const k=s.urut,a=s.arah;
-  dd.sort((x,y)=>{if(x.bt!==y.bt)return x.bt?1:-1;let u=x[k],v=y[k];if(k==='cb'){u=x.cb.length;v=y.cb.length}if(u==null&&v==null)return x.r-y.r;if(u==null)return 1;if(v==null)return -1;return (u<v?-1:u>v?1:x.r-y.r)*a});
+  dd.sort((x,y)=>{if(x.lj!==y.lj)return x.lj?1:-1;let u=x[k],v=y[k];if(k==='cb'){u=x.cb.length;v=y.cb.length}if(u==null&&v==null)return x.r-y.r;if(u==null)return 1;if(v==null)return -1;return (u<v?-1:u>v?1:x.r-y.r)*a});
   const kol=KOL.filter(c=>g==='tmii'||c[0]!=='tm');
   const n=s.n;
   box.innerHTML='<div class="tw"><table><thead><tr>'+kol.map(c=>'<th'+(c[2]?' class="s" data-k="'+c[0]+'"':'')+'>'+c[1]+'</th>').join('')+'</tr></thead><tbody>'+
-    dd.slice(0,n).map(d=>baris(d,g)).join('')+'</tbody></table></div>'+
+    dd.slice(0,n).map((d,i)=>(d.lj&&i>0&&!dd[i-1].lj?'<tr class="pisah"><td colspan="'+kol.length+'">Di luar Jakarta ('+dd.filter(x=>x.lj).length+' rumah), selalu di bawah rumah Jakarta</td></tr>':'')+baris(d,g)).join('')+'</tbody></table></div>'+
     '<p class="lagi">'+Math.min(n,dd.length)+' dari '+dd.length+' rumah ditampilkan'+(dd.length>n?' <button data-lagi="'+g+'">tampilkan 100 lagi</button> <button data-semua="'+g+'">tampilkan semua</button>':'')+'</p>';
 }
 document.querySelectorAll('.sar').forEach(f=>{
@@ -386,7 +420,7 @@ document.querySelectorAll('.kartu').forEach(k=>{const g=k.dataset.g;k.innerHTML=
 def tulis_html(data: list[dict], faktor: float, berkas: str, publik: bool = False) -> None:
     ribu = lambda n: f"{n:,}".replace(",", ".")
     isi = ['<h1>Rumah sampai 760 jt per wilayah, urut dari yang paling cocok ke Manggala</h1>',
-           f'<p>Diperbarui 22 Desember 2026 dari data shortlist 20 Desember (rumah123, Pinhome, Facebook Marketplace, '
+           f'<p>Diperbarui {DIPERBARUI} dari data shortlist {DATA_SAMPAI} (rumah123, Pinhome, Facebook Marketplace, '
            + ('dan post Threads). Iklan ganda, rumah yang sudah kami coret, ' if publik else
               'post Threads, dan catatan survei kami). Iklan ganda, rumah yang kalian coret, ')
            + 'iklan rumah123 yang sudah hilang, '
@@ -396,6 +430,10 @@ def tulis_html(data: list[dict], faktor: float, berkas: str, publik: bool = Fals
            'dan titiknya tepat. Kelas 2 sama, tetapi ada yang belum jelas (paling sering titik lokasi dan banjir). Kelas 3 '
            'lolos semuanya kecuali tidak menyebut cluster atau komplek. Kelas 4 gugur karena luas tanah, mobil, carport, '
            'atau banjir, dan disembunyikan kecuali dicentang. Klik judul kolom untuk mengurutkan menurut kolom itu saja.</p>',
+           '<p>Di tiap kelompok rumah Jakarta selalu di atas. Rumah di luar Jakarta (Bekasi, Depok, Bogor, atau yang '
+           'wilayahnya belum jelas) diberi tanda <span class="bd lj">luar Jakarta</span> dan ditaruh di bawah garis '
+           'pemisah, juga waktu tabel diurutkan menurut kolom lain. Jakarta atau bukan dibaca dari titik yang tepat, '
+           'lalu dari wilayah di iklan.</p>',
            f'<p>Waktu ke Manggala = rute mobil tercepat OSRM (boleh lewat tol) dikali {kom(faktor)} untuk jam berangkat '
            'pukul 06.30, atau angka Google Maps kalau sudah pernah dicek. Angka bertanda ~ memakai titik perkiraan, jadi '
            'bisa meleset beberapa kilometer. Gerbang tol adalah gerbang terdekat yang rutenya menerus ke arah Senayan.</p>',
@@ -414,10 +452,11 @@ def tulis_html(data: list[dict], faktor: float, berkas: str, publik: bool = Fals
         ncb = sum(1 for d in dd if d["cb"] and d["k"] < 4)
         ndev = sum(1 for d in dd if set(d["cb"]) & {"dev", "pem", "tb", "flat"} and d["k"] < 4)
         mm = sorted(d["mm"] for d in dd if d["mm"] is not None and d["k"] < 4)
-        nbt = sum(1 for d in dd if d["bt"])
+        nlj = sum(1 for d in dd if d["lj"])
         isi += [f'<h2 id="{g}">{html.escape(nama)}</h2>', f'<p>{html.escape(ket)}</p>',
                 f'<div class="ring"><span><b>{ribu(len(dd))}</b> rumah sampai 760 jt'
-                + (f' ({nbt} di Bintara, di bagian bawah)' if nbt else '') + '</span>'
+                + (f' ({ribu(len(dd) - nlj)} di Jakarta, ditaruh di atas)' if g == "bks" and nlj < len(dd) else
+                   f' ({ribu(nlj)} di luar Jakarta, ditaruh di bawah)' if g != "bks" and nlj else '') + '</span>'
                 f'<span class="k1">{n[0]} syarat terpenuhi</span><span class="k2">{ribu(n[1])} perlu dicek</span>'
                 f'<span class="k3">{ribu(n[2])} di luar komplek</span><span class="k4">{ribu(n[3])} gugur</span>'
                 f'<span>{ncb} rumah (tanpa yang gugur) menyebut cara bayar ke penjual atau developer, {ndev} di antaranya cicilan langsung '
@@ -454,9 +493,10 @@ def tulis_md(data: list[dict], faktor: float) -> None:
     gt = lambda d: f"{d['gt']}, {est(d)}{d['gm']} mnt" if d["gt"] and d["gm"] is not None else "belum dihitung"
     kl = {1: "syarat terpenuhi", 2: "perlu dicek", 3: "di luar komplek", 4: "gugur"}
     L = ["# Rumah sampai 760 jt per wilayah, urut dari yang paling cocok ke Manggala", "",
-         "Diperbarui 22 Desember 2026 dari data shortlist 20 Desember. Versi lengkap yang bisa disaring ada di "
+         f"Diperbarui {DIPERBARUI} dari data shortlist {DATA_SAMPAI}. Versi lengkap yang bisa disaring ada di "
          "`kelompok_wilayah.html` (folder yang sama), semua baris ada di `kelompok_wilayah.csv`.", "",
-         f"Urutan: kelas syarat dulu (1 syarat terpenuhi, 2 perlu dicek, 3 di luar komplek, 4 gugur), lalu menit pagi ke "
+         f"Urutan: rumah Jakarta dulu, rumah luar Jakarta selalu di bawahnya (ditandai **luar Jakarta**). Di dalam "
+         f"masing-masing: kelas syarat dulu (1 syarat terpenuhi, 2 perlu dicek, 3 di luar komplek, 4 gugur), lalu menit pagi ke "
          f"Manggala Wanabakti (rute mobil OSRM dikali {kom(faktor)}, atau Google Maps kalau sudah dicek). Tanda ~ berarti "
          f"titik perkiraan. Cara bayar hanya dibaca dari teks iklan; \"cash bertahap\" dan \"cash keras\" sering hanya daftar "
          f"pilihan developer, jadi tanyakan rinciannya.", ""]
@@ -469,7 +509,8 @@ def tulis_md(data: list[dict], faktor: float) -> None:
               "| # | Harga | LT / LB | Lokasi | Ke Manggala pagi | Gerbang tol | Kelas | Cara bayar | Iklan |",
               "|---|---|---|---|---|---|---|---|---|"]
         for d in [d for d in dd if d["k"] < 4][:15]:
-            lok = sel(d["lok"]) + (f" ({sel(d['kel'])})" if d["kel"] else "") + (f", no {d['no']} shortlist" if d["no"] else "")
+            lok = (sel(d["lok"]) + (f" ({sel(d['kel'])})" if d["kel"] else "") + (f", no {d['no']} shortlist" if d["no"] else "")
+                   + (", **luar Jakarta**" if d["lj"] and g != "bks" else ""))
             L.append(f"| {d['r']} | {d['rp']} jt | {sel(d['lt']) or '?'} / {sel(d['lb']) or '?'} | {lok} | {mng(d)} | "
                      f"{sel(gt(d))} | {kl[d['k']]} | {', '.join(nama_cb[k] for k in d['cb'])} | {iklan(d)} |")
         cb = [d for d in dd if d["k"] < 4 and d["cb"]]
