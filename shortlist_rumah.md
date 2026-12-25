@@ -1,18 +1,18 @@
 # Shortlist rumah untuk disurvei
 
-Diperbarui 23 Desember 2026 dari 9.536 rumah yang sudah terkumpul (rumah123, Pinhome, Facebook Marketplace, post Threads, dan catatan survei kami). Fokusnya Jakarta Timur di sekitar Tamini Square, dengan harga sampai 760 jt. Ini bahan diskusi keluarga, bukan nasihat keuangan dan bukan penilaian properti resmi.
+Diperbarui 25 Desember 2026 dari 9.706 rumah yang sudah terkumpul (rumah123, Pinhome, Facebook Marketplace, post Threads, dan catatan survei kami). Fokusnya Jakarta Timur di sekitar Tamini Square, dengan harga sampai 760 jt. Ini bahan diskusi keluarga, bukan nasihat keuangan dan bukan penilaian properti resmi.
 
 ## Intinya
 
-Fokus sejak 11 Desember: sekitar Lubang Buaya, Cipayung (tidak sampai Cilangkap ke selatan), Bambu Apus yang dekat ke Tamini Square dan gerbang tol di sana, atau area seperti Kramat Jati, dengan harga sampai 760 jt. Jatiasih, Jatiwarna, dan Jatimakmur disembunyikan secara default (486 rumah) karena tidak ada bis jemputan ke gerbang tol di sana.
+Fokus sejak 11 Desember: sekitar Lubang Buaya, Cipayung (tidak sampai Cilangkap ke selatan), Bambu Apus yang dekat ke Tamini Square dan gerbang tol di sana, atau area seperti Kramat Jati, dengan harga sampai 760 jt. Jatiasih, Jatiwarna, dan Jatimakmur disembunyikan secara default (500 rumah) karena tidak ada bis jemputan ke gerbang tol di sana.
 
 Mulai 17 Desember, rumah di wilayah fokus yang gugur hanya karena iklannya tidak menyebut cluster atau komplek ikut bernomor, setelah rumah yang di dalam komplek. Di peta dan tabel rumah itu tersembunyi selama kotak "Hanya cluster/komplek" dicentang (default). Matikan centangnya untuk melihat semuanya.
 
 Untuk sekolah (SD berkurikulum Cambridge), stasiun dan halte, serta mal terdekat dari tiap rumah bernomor, lihat bagian "Sekolah Cambridge, transportasi umum, dan mal" di bawah daftar bernomor.
 
-Di wilayah fokus ada 227 rumah, 161 di antaranya sampai 760 jt. Belum ada yang lolos semua kriteria. Nomor 1 sampai 9 di dalam cluster atau komplek dan masih perlu dicek; nomor 10 sampai 80 di luar komplek. Hampir semua titiknya masih perkiraan, jadi banjir dan waktu tempuhnya belum pasti.
+Di wilayah fokus ada 231 rumah, 164 di antaranya sampai 760 jt. Belum ada yang lolos semua kriteria. Nomor 1 sampai 9 di dalam cluster atau komplek dan masih perlu dicek; nomor 10 sampai 81 di luar komplek. Hampir semua titiknya masih perkiraan, jadi banjir dan waktu tempuhnya belum pasti.
 
-Yang baru dari pembaruan 23 Desember dan layak dicek: rumah 2 lantai di Kramat Jati 755 jt, LT 45 / LB 75, 3 kamar, carport (nomor 1), dan cluster tiga lantai di Kramat Jati 599 jt, LT 36 / LB 66, one gate, carport (nomor 3). Di luar komplek ada rumah bangunan baru di Condet 650 jt dengan carport dan balkon (nomor 46).
+Yang baru dari pembaruan 25 Desember: rumah 2 lantai di Jl. Munggang, Balekambang (Condet) 700 jt, LT 59 / LB 110, 3 kamar, garasi 1 mobil, dijual pemiliknya langsung (nomor 51). Rumahnya bukan di komplek. Rumah komplek yang paling layak dicek dulu tetap rumah 2 lantai Kramat Jati 755 jt (nomor 1) dan cluster tiga lantai Kramat Jati 599 jt (nomor 4).
 
 ## Rumah bernomor di dalam cluster atau komplek
 
@@ -21,9 +21,9 @@ Urut dari waktu tempuh pagi ke Tamini Square (rute mobil OSRM dikali faktor mace
 | No | Rumah | Harga | LT / LB | Ke Tamini Square | Gerbang tol (model) | Iklan |
 |---|---|---|---|---|---|---|
 | 1 | Rumah 2 lantai di Kramat Jati (diiklankan 12 kali) | 755 jt | 45 / 75 | 1,9 km, 9 menit | Taman Mini 2, 13 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-pinang-ranti/dijual-rumah-siap-huni-shm-dijakarta-timur-hos42973881/) |
-| 2 | Rumah studio dalam cluster, Kramat Jati | 490 jt nego | 36 / 20 | 3,3 km, 15 menit | Taman Mini 2, 14 menit | [Threads](https://www.threads.com/@firman.property.2026/post/DgnPSB1EVfo) |
-| 3 | Cluster tiga lantai, Kramat Jati (sisi Condet) | 599 jt nego tipis | 36 / 66 | 3,4 km, 15 menit | Taman Mini 2, 14 menit | [Threads](https://www.threads.com/@herya31/post/DhQK4fXky8V) |
-| 4 | HH 9 Regency, Kramat Jati (rumah baru) | 315 jt | 40 / 30 | 3,4 km, 16 menit | Taman Mini 2, 15 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-baru/hh-9-regency) |
+| 2 | Rumah studio dalam cluster, Kramat Jati | 490 jt nego | 36 / 20 | 5,5 km, 22 menit | Taman Mini 2, 14 menit | [Threads](https://www.threads.com/@firman.property.2026/post/DgnPSB1EVfo) |
+| 3 | HH 9 Regency, Kramat Jati (rumah baru) | 315 jt | 40 / 30 | 5,6 km, 23 menit | Taman Mini 2, 15 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-baru/hh-9-regency) |
+| 4 | Cluster tiga lantai, Kramat Jati (sisi Condet) | 599 jt nego tipis | 36 / 66 | 5,6 km, 23 menit | Taman Mini 2, 14 menit | [Threads](https://www.threads.com/@herya31/post/DhQK4fXky8V) |
 | 5 | Taman Aris Residence, Setu | 580 jt (promo mulai 500 jutaan) | ? / ? | 7,9 km, 23 menit | Setu, 8 menit | catatan survei, tanpa link |
 | 6 | Rumah indent, Cipayung | 500 jt (1 lantai), 675 jt (2 lantai) | 50 / 40 | 8,0 km, 25 menit | Setu, 10 menit | [Threads](https://www.threads.com/@allsyaf030/post/Dd5yHf-kSGe) |
 | 7 | Cluster 2 lantai, Makasar | 750 jt | 42 / 72 | 8,0 km, 25 menit | Kebon Nanas, 12 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-makasar/rumah-cluster-mutlrah-shm-dijakarta-timur-hos42234493/) |
@@ -34,8 +34,8 @@ Catatan:
 
 - Nomor 1: rumah 2 lantai siap huni 755 jt, LT 45 / LB 75, 3 kamar, 2 kamar mandi, carport, SHM. Deskripsinya menulis Kramat, Jakarta Timur, tetapi iklan yang sama dipasang 12 kali dengan lokasi Halim, Makasar, Cilangkap, dan Pinang Ranti, dan kata cluster hanya ada di salah satu iklan. Tanyakan alamat persisnya sebelum survei.
 - Nomor 2: luas tanah 36 m² (3 x 12 m), bangunan hanya 20 m² dengan 1 kamar. Ini rumah studio. One gate, security 24 jam, carport, SHM IMB, sekitar 1,5 km ke Pasar Induk Kramat Jati.
-- Nomor 3: cluster tiga lantai di Kramat Jati, 599 jt nego tipis, LT 36 (11 x 3 m) / LB 66, one gate, security dan CCTV 24 jam, 1 carport, SHM. Ditawarkan di balasan post orang yang mencari rumah di Jakarta Timur; tagar penjualnya #rumahcondet, jadi kemungkinan di sisi Condet. Lebar 3 m dan tiga lantai: cek tangga dan carportnya.
-- Nomor 4: HH 9 Regency, proyek rumah baru di Kramat Jati yang tayang di Pinhome 17 Desember. 315 jt, LT 40 / LB 30, 2 kamar, 1 kamar mandi, SHM, carport 1 mobil. Titiknya masih titik tengah Kramat Jati. Tanyakan alamat proyeknya dan minta bukti surat tanah induk developer.
+- Nomor 3: HH 9 Regency, proyek rumah baru di Kramat Jati yang tayang di Pinhome 17 Desember. 315 jt, LT 40 / LB 30, 2 kamar, 1 kamar mandi, SHM, carport 1 mobil. Titiknya masih titik tengah Kramat Jati. Tanyakan alamat proyeknya dan minta bukti surat tanah induk developer.
+- Nomor 4: cluster tiga lantai di Kramat Jati, 599 jt nego tipis, LT 36 (11 x 3 m) / LB 66, one gate, security dan CCTV 24 jam, 1 carport, SHM. Ditawarkan di balasan post orang yang mencari rumah di Jakarta Timur; tagar penjualnya #rumahcondet, jadi kemungkinan di sisi Condet. Lebar 3 m dan tiga lantai: cek tangga dan carportnya. Iklan dengan teks yang sama dipasang agen lain 23 Desember; sudah digabung.
 - Nomor 5: Taman Aris Residence di Setu, Cipayung, 580 jt, 2 lantai, 3 kamar, 2 kamar mandi. Diiklankan di Facebook 16 dan 19 Desember dengan promo mulai 500 jutaan dan gratis 1 AC. Iklan "Town House Setu" 575 jt yang sudah pecah SHM kemungkinan proyek yang sama. Luas tanah belum ditulis. Rumah ini dari catatan survei kami, jadi tidak tampil di peta dan tabel versi publik.
 - Nomor 6: rumah indent kiriman kalian, akses 2 mobil, SHM dan PBG, 5 menit ke tol Setu Cipayung. Tipe 1 lantai LT 50 / LB 40 500 jt, tipe 2 lantai 675 jt.
 - Nomor 7 dan 8: dua cluster di Makasar dekat Halim, 750 jt, luas tanah 42 m². Nomor 8 bisa cash bertahap dan one gate.
@@ -58,94 +58,96 @@ Tersembunyi secara default di peta dan tabel. Semua lolos harga, luas tanah, dan
 | 18 | Lubang Buaya, LT 90, 1 kamar | 450 jt | 90 / ? | 4,2 km, 13 menit | [Facebook](https://www.facebook.com/marketplace/item/2873112596422412/) |
 | 19 | Cililitan, 2 lantai, SHM | 700 jt | 60 / 90 | 4,7 km, 13 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-cililitan-13) |
 | 20 | Lubang Buaya | 600 jt | 38 / ? | 4,3 km, 14 menit | [Threads](https://www.threads.com/@properti__oke/post/DgKFUeyIIsG) |
-| 21 | Proyek 35 unit dekat PGC, Cililitan | 700 jt | ? / 60 | 3,3 km, 15 menit | [Threads](https://www.threads.com/@jual_beli_properti_sejabotabek/post/DgwaVpyk9Y8) |
-| 22 | Dekat RSUD Kramat Jati | 625 jt | ? / ? | 3,4 km, 15 menit | [Threads](https://www.threads.com/@hunianmillenials/post/DgSN-jZk3OP) |
-| 23 | Batu Ampar, Kramat Jati | 225 jt | 38 / 30 | 3,8 km, 15 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-batu-ampar-55935) |
-| 24 | Ceger, Cipayung | 650 jt | 40 / 60 | 5,3 km, 15 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-lokasi-strategis-di-cipayung-154) |
-| 25 | Dekat Jl. Raya Condet, carport | 700 jt | ? / ? | 6,2 km, 15 menit | [Facebook](https://www.facebook.com/marketplace/item/1959745812068926/) |
-| 26 | Condet, Balekambang, Kramat Jati, Jakarta Timur | 550 jt | ? / 50 | 3,4 km, 16 menit | [Threads](https://www.threads.com/@dapur_mak_odut/post/De_xE5uE1h0) |
-| 27 | Kramat jati | 595 jt | ? / ? | 3,4 km, 16 menit | [Threads](https://www.threads.com/@fathurbageur/post/Dgm1G-EE_V2) |
-| 28 | Cluster Kampung Dukuh, Kramat Jati (LT 28 sampai 30) | 425 sampai 595 jt | ? / ? | 3,5 km, 16 menit | [Threads](https://www.threads.com/@echa_share/post/DgxbSw4Ex0w) |
-| 29 | Kramat jati, Kalisari, jaktim | 360 jt | ? / ? | 3,6 km, 16 menit | [Threads](https://www.threads.com/@properti.sri/post/DgeXLOWkgDy) |
-| 30 | Condet, jaktim | 475 jt | ? / ? | 6,2 km, 16 menit | [Threads](https://www.threads.com/@putraproperti.co/post/DgF_lNHEzNV) |
-| 31 | Condet, jagakarsa | 300 jt | ? / ? | 6,3 km, 16 menit | [Threads](https://www.threads.com/@pitrisusanti89/post/Df7Lgzfo82Y) |
-| 32 | Condet, Balekambang, jakarta timur | 325 jt | 40 / 40 | 6,3 km, 16 menit | [Threads](https://www.threads.com/@dapur_mak_odut/post/Df6h73HE8wl) |
-| 33 | Condet, sedang dibangun, carport | 650 jt | ? / ? | 6,3 km, 16 menit | [Facebook](https://www.facebook.com/marketplace/item/1207695588390619/) |
-| 34 | Condet | 700 jt | ? / ? | 6,3 km, 16 menit | [Threads](https://www.threads.com/@baydennis_raditya/post/DgFt-stE7Sn) |
-| 35 | Condet, LT 36 | 350 jt | 36 / ? | 6,4 km, 16 menit | [Facebook](https://www.facebook.com/marketplace/item/1223664596899766/) |
-| 36 | Condet, Jaktim | 375 jt | ? / 30 | 6,4 km, 16 menit | [Threads](https://www.threads.com/@goldgrandisproperty/post/Df7K0Dbn5o1) |
-| 37 | Condet, Jakarta Timur 🛵 Akses menuju rumah menggunakan motor | 475 jt | ? / ? | 6,4 km, 16 menit | [Threads](https://www.threads.com/@dianiwidiyawati/post/Df5pwwtknpd) |
-| 38 | Condet | 670 jt | ? / ? | 6,4 km, 16 menit | [Threads](https://www.threads.com/@dindaunyu50/post/Df7DoiVlBQy) |
-| 39 | Condet, 3 kamar, balkon | 440 jt | 60 / ? | 6,5 km, 16 menit | [Facebook](https://www.facebook.com/marketplace/item/1207722625016860/) |
-| 40 | Condet Jakarta Timur | 400 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@putraproperti.co/post/Df7P073E8PD) |
-| 41 | DSB 44 Bambu Apus, cicilan flat | mulai 475 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@uul1898_/post/DgAQbvcmGp_) |
-| 42 | Condet, 1 lantai, bangunan baru | 500 jt | 52 / ? | 6,4 km, 17 menit | [Facebook](https://www.facebook.com/marketplace/item/1206483715279261/) |
-| 43 | Condet, Jakarta Timur | 600 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@oaseconnect.property/post/Df_8aEYEqro) |
-| 44 | Condet | 700 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@nabila_denis163/post/DfKYVruo_8K) |
-| 45 | Condet, Jakarta Timur | 395 jt | ? / ? | 6,5 km, 17 menit | [Threads](https://www.threads.com/@goldgrandisproperty/post/DgnOIO6H6Wm) |
-| 46 | Condet, bangunan baru, balkon, carport | 650 jt | ? / ? | 6,5 km, 17 menit | [Threads](https://www.threads.com/@dindaunyu50/post/DhKR93FER6z) |
-| 47 | Jl. Madrasah, Bambu Apus | 578 jt | 60 / 40 | 6,4 km, 18 menit | [Threads](https://www.threads.com/@ervinamrini/post/DTKdufFDzeR) |
-| 48 | Jl. Damai, Bambu Apus, 1,5 lantai | 550 jt | 45 / 60 | 6,6 km, 18 menit | catatan survei, tanpa link |
-| 49 | Proyek 12 unit dekat RSUD Kramat Jati | 450 jt | ? / ? | 5,2 km, 19 menit | [Threads](https://www.threads.com/@widya.nur123/post/Dgmz6IzmNNf) |
-| 50 | Balekambang (Condet), rumah baru 2026 | 750 jt | 40 / 80 | 5,5 km, 19 menit | [Threads](https://www.threads.com/@fathurbageur/post/Df1sS13k_3F) |
-| 51 | Kos 13 kamar di Cawang (surat girik) | 700 jt | 254 / 200 | 5,9 km, 19 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-jalan-dewi-sartika-di-jln-dewi-sartika-gang-langgar) |
-| 52 | Lubang Buaya dekat Taman Bambu, belum ada garasi | 350 jt | 40 / ? | 6,0 km, 19 menit | [Facebook](https://www.facebook.com/marketplace/item/1704253708006873/) |
-| 53 | Bambu Apus, 5 menit ke LRT Taman Mini | 580 jt | 53 / 41 | 6,7 km, 21 menit | [Threads](https://www.threads.com/@wahyu_property88/post/DhAOR1BmEeV) |
-| 54 | Balekambang, rumah baru 1 lantai | 525 jt | 50 / 50 | 8,0 km, 22 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-rumah-baru-murah-1-lantai-akses-motor-di-condet-di-jln-dermaga-balekambang) |
-| 55 | Cipayung, 2 lantai, 5 unit | 650 jt | 50 / 75 | 8,0 km, 23 menit | [Facebook](https://www.facebook.com/marketplace/item/1551394096869638/) |
-| 56 | Lubang Buaya, Cipayung, Jakarta Timur | 255 jt | 38 / 38 | 7,0 km, 24 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-dijual-rumah-nyaman-strategis-dan-siap-huni-di-jalan-manunggal-17-gang-sepakat) |
-| 57 | Tectona Garden (proyek baru) | mulai 239,5 jt | 81 / 129 | 7,1 km, 24 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-baru/tectona-garden-1) |
-| 58 | Cipayung, jakarta timur | 675 jt | ? / 50 | 7,9 km, 24 menit | [Threads](https://www.threads.com/@rizoramuhamad/post/Df6OLEfj02K) |
-| 59 | Proyek yang sama dekat Mabes TNI (tipe lebih besar) | 550 jt | 60 / 90 | 8,0 km, 24 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipayung/rumah-baru-di-jakarta-timur-dekat-mabes-tni-hos42832028/) |
+| 21 | Batu Ampar, Kramat Jati | 225 jt | 38 / 30 | 3,8 km, 15 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-batu-ampar-55935) |
+| 22 | Ceger, Cipayung | 650 jt | 40 / 60 | 5,3 km, 15 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-lokasi-strategis-di-cipayung-154) |
+| 23 | Dekat Jl. Raya Condet, carport | 700 jt | ? / ? | 6,2 km, 15 menit | [Facebook](https://www.facebook.com/marketplace/item/1959745812068926/) |
+| 24 | Condet, jaktim | 475 jt | ? / ? | 6,2 km, 16 menit | [Threads](https://www.threads.com/@putraproperti.co/post/DgF_lNHEzNV) |
+| 25 | Condet, jagakarsa | 300 jt | ? / ? | 6,3 km, 16 menit | [Threads](https://www.threads.com/@pitrisusanti89/post/Df7Lgzfo82Y) |
+| 26 | Condet, Balekambang, jakarta timur | 325 jt | 40 / 40 | 6,3 km, 16 menit | [Threads](https://www.threads.com/@dapur_mak_odut/post/Df6h73HE8wl) |
+| 27 | Condet, sedang dibangun, carport | 650 jt | ? / ? | 6,3 km, 16 menit | [Facebook](https://www.facebook.com/marketplace/item/1207695588390619/) |
+| 28 | Condet | 700 jt | ? / ? | 6,3 km, 16 menit | [Threads](https://www.threads.com/@baydennis_raditya/post/DgFt-stE7Sn) |
+| 29 | Condet, LT 36 | 350 jt | 36 / ? | 6,4 km, 16 menit | [Facebook](https://www.facebook.com/marketplace/item/1223664596899766/) |
+| 30 | Condet, Jaktim | 375 jt | ? / 30 | 6,4 km, 16 menit | [Threads](https://www.threads.com/@goldgrandisproperty/post/Df7K0Dbn5o1) |
+| 31 | Condet, Jakarta Timur 🛵 Akses menuju rumah menggunakan motor | 475 jt | ? / ? | 6,4 km, 16 menit | [Threads](https://www.threads.com/@dianiwidiyawati/post/Df5pwwtknpd) |
+| 32 | Condet | 670 jt | ? / ? | 6,4 km, 16 menit | [Threads](https://www.threads.com/@dindaunyu50/post/Df7DoiVlBQy) |
+| 33 | Condet, 3 kamar, balkon | 440 jt | 60 / ? | 6,5 km, 16 menit | [Facebook](https://www.facebook.com/marketplace/item/1207722625016860/) |
+| 34 | Condet Jakarta Timur | 400 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@putraproperti.co/post/Df7P073E8PD) |
+| 35 | DSB 44 Bambu Apus, cicilan flat | mulai 475 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@uul1898_/post/DgAQbvcmGp_) |
+| 36 | Condet, 1 lantai, bangunan baru | 500 jt | 52 / ? | 6,4 km, 17 menit | [Facebook](https://www.facebook.com/marketplace/item/1206483715279261/) |
+| 37 | Condet, Jakarta Timur | 600 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@oaseconnect.property/post/Df_8aEYEqro) |
+| 38 | Condet | 700 jt | ? / ? | 6,4 km, 17 menit | [Threads](https://www.threads.com/@nabila_denis163/post/DfKYVruo_8K) |
+| 39 | Condet, Jakarta Timur | 395 jt | ? / ? | 6,5 km, 17 menit | [Threads](https://www.threads.com/@goldgrandisproperty/post/DgnOIO6H6Wm) |
+| 40 | Condet, bangunan baru, balkon, carport | 650 jt | ? / ? | 6,5 km, 17 menit | [Threads](https://www.threads.com/@dindaunyu50/post/DhKR93FER6z) |
+| 41 | Jl. Madrasah, Bambu Apus | 578 jt | 60 / 40 | 6,4 km, 18 menit | [Threads](https://www.threads.com/@ervinamrini/post/DTKdufFDzeR) |
+| 42 | Jl. Damai, Bambu Apus, 1,5 lantai | 550 jt | 45 / 60 | 6,6 km, 18 menit | catatan survei, tanpa link |
+| 43 | Proyek 12 unit dekat RSUD Kramat Jati | 450 jt | ? / ? | 5,2 km, 19 menit | [Threads](https://www.threads.com/@widya.nur123/post/Dgmz6IzmNNf) |
+| 44 | Balekambang (Condet), rumah baru 2026 | 750 jt | 40 / 80 | 5,5 km, 19 menit | [Threads](https://www.threads.com/@fathurbageur/post/Df1sS13k_3F) |
+| 45 | Kos 13 kamar di Cawang (surat girik) | 700 jt | 254 / 200 | 5,9 km, 19 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-di-jalan-dewi-sartika-di-jln-dewi-sartika-gang-langgar) |
+| 46 | Lubang Buaya dekat Taman Bambu, belum ada garasi | 350 jt | 40 / ? | 6,0 km, 19 menit | [Facebook](https://www.facebook.com/marketplace/item/1704253708006873/) |
+| 47 | Kramat jati, Kalisari, jaktim | 360 jt | ? / ? | 5,3 km, 20 menit | [Threads](https://www.threads.com/@properti.sri/post/DgeXLOWkgDy) |
+| 48 | Cluster Kampung Dukuh, Kramat Jati (LT 28 sampai 30) | 425 sampai 595 jt | ? / ? | 5,3 km, 20 menit | [Threads](https://www.threads.com/@echa_share/post/DgxbSw4Ex0w) |
+| 49 | Dekat RSUD Kramat Jati | 625 jt | ? / ? | 5,4 km, 21 menit | [Threads](https://www.threads.com/@hunianmillenials/post/DgSN-jZk3OP) |
+| 50 | Bambu Apus, 5 menit ke LRT Taman Mini | 580 jt | 53 / 41 | 6,7 km, 21 menit | [Threads](https://www.threads.com/@wahyu_property88/post/DhAOR1BmEeV) |
+| 51 | Rumah 2 lantai Jl. Munggang, Balekambang (Condet) | 700 jt (turun dari 785 jt) | 59 / 110 | 5,5 km, 22 menit | catatan survei, tanpa link |
+| 52 | Proyek 35 unit dekat PGC, Cililitan | 700 jt | ? / 60 | 5,5 km, 22 menit | [Threads](https://www.threads.com/@jual_beli_properti_sejabotabek/post/DgwaVpyk9Y8) |
+| 53 | Balekambang, rumah baru 1 lantai | 525 jt | 50 / 50 | 8,0 km, 22 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-rumah-baru-murah-1-lantai-akses-motor-di-condet-di-jln-dermaga-balekambang) |
+| 54 | Condet, Balekambang, Kramat Jati, Jakarta Timur | 550 jt | ? / 50 | 5,6 km, 23 menit | [Threads](https://www.threads.com/@dapur_mak_odut/post/De_xE5uE1h0) |
+| 55 | Kramat jati | 595 jt | ? / ? | 5,6 km, 23 menit | [Threads](https://www.threads.com/@fathurbageur/post/Dgm1G-EE_V2) |
+| 56 | Cipayung, 2 lantai, 5 unit | 650 jt | 50 / 75 | 8,0 km, 23 menit | [Facebook](https://www.facebook.com/marketplace/item/1551394096869638/) |
+| 57 | Lubang Buaya, Cipayung, Jakarta Timur | 255 jt | 38 / 38 | 7,0 km, 24 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-sekunder/unit/dijual-rumah-dijual-rumah-nyaman-strategis-dan-siap-huni-di-jalan-manunggal-17-gang-sepakat) |
+| 58 | Tectona Garden (proyek baru) | mulai 239,5 jt | 81 / 129 | 7,1 km, 24 menit | [Pinhome](https://www.pinhome.id/dijual/rumah-baru/tectona-garden-1) |
+| 59 | Cipayung, jakarta timur | 675 jt | ? / 50 | 7,9 km, 24 menit | [Threads](https://www.threads.com/@rizoramuhamad/post/Df6OLEfj02K) |
 | 60 | Proyek rumah baru dekat Mabes TNI, Cipayung | mulai 550 jt | 50 / 80 | 8,0 km, 24 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipayung/rumah-baru-di-jakarta-500-jutaan-strategis-hos42831959/) |
-| 61 | Cipayung | 550 jt | ? / ? | 8,0 km, 24 menit | [Threads](https://www.threads.com/@ruby_dapoerate/post/DTWKufpE0kQ) |
-| 62 | Kavling DKI Cipayung | 675 jt | ? / ? | 8,0 km, 24 menit | [Threads](https://www.threads.com/@devproperty123/post/DgXjjoOk_lf) |
+| 61 | Proyek yang sama dekat Mabes TNI (tipe lebih besar) | 550 jt | 60 / 90 | 8,0 km, 24 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipayung/rumah-baru-di-jakarta-timur-dekat-mabes-tni-hos42832028/) |
+| 62 | Cipayung | 550 jt | ? / ? | 8,0 km, 24 menit | [Threads](https://www.threads.com/@ruby_dapoerate/post/DTWKufpE0kQ) |
 | 63 | Cipayung, Jakarta Timur | 675 jt | ? / ? | 8,0 km, 24 menit | [Threads](https://www.threads.com/@propertiniaga/post/Dg8ifcFk8Vw) |
-| 64 | Cipayung, Jakarta Timur, Ciracas | 475 jt | ? / ? | 8,1 km, 24 menit | [Threads](https://www.threads.com/@pejoeang_nafkah/post/Df5sVkqks6e) |
-| 65 | Ceger, 2 lantai, carport | 550 jt | 61 / ? | 8,1 km, 24 menit | [Facebook](https://www.facebook.com/marketplace/item/1553299287865804/) |
-| 66 | Kav DKI Cipayung, 2 lantai, 3 kamar, garasi | 600 sampai 675 jt | 40 / 70 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@kangmah.property/post/DgpOYHwkcHW) |
-| 67 | Cipayung | 650 jt | ? / ? | 8,1 km, 24 menit | [Threads](https://www.threads.com/@rumah.murahbanget/post/DgejBnyk2wM) |
-| 68 | Kampung Artis Bina Marga dekat McD Cipayung | 650 jt | 60 / 54 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@mulaimenatahidupp/post/DfuVa32E3xk) |
-| 69 | Cipayung, rumah baru, LT 96 | 725 jt | 96 / 70 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@muhamad_hansamu/post/DgtS6ORoGmB) |
-| 70 | Cipayung non cluster, 3 unit, 2 lantai | 700 jt | ? / ? | 7,3 km, 25 menit | [Threads](https://www.threads.com/@monosdanz/post/Dgt_cDWmkYC) |
-| 71 | Cipayung | 750 jt | ? / ? | 7,3 km, 25 menit | [Threads](https://www.threads.com/@handayanyeyen/post/Dbqk1QkkoiN) |
-| 72 | Cipayung, Jakarta Timur | 360 jt | ? / ? | 8,0 km, 25 menit | [Threads](https://www.threads.com/@giran_17/post/Df_1yk4Ei4A) |
-| 73 | Jakarta Timur, Cipayung | 400 jt | ? / ? | 8,0 km, 25 menit | [Threads](https://www.threads.com/@frameliyanaa/post/DZ7RDAPEnir) |
-| 74 | Cipayung, rumah baru, 2 kamar | 500 jt | 60 / ? | 8,0 km, 25 menit | [Facebook](https://www.facebook.com/marketplace/item/1676030230681580/) |
-| 75 | Makasar, 2 lantai | 670 jt | 40 / 60 | 8,0 km, 25 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-makasar/dijual-rumah-siap-huni-shm-dijakarta-timur-hos42996614/) |
-| 76 | Cipayung, rumah baru 2 lantai, 3 kamar | 550 jt | 52 / 80 | 8,1 km, 25 menit | [Facebook](https://www.facebook.com/marketplace/item/2161938631080235/) |
-| 77 | Cipayung, jakarta timur | 570 jt | ? / ? | 8,2 km, 25 menit | [Threads](https://www.threads.com/@echa_share/post/DfV6xz1E8cV) |
-| 78 | Cipayung, 3 kamar | 610 jt | 50 / 45 | 8,2 km, 25 menit | [Threads](https://www.threads.com/@jamiekakaegi/post/DftItRioKxN) |
-| 79 | 2 lantai dekat LRT TMII dan Paramadina | 650 jt | ? / ? | 8,2 km, 25 menit | [Facebook](https://www.facebook.com/marketplace/item/1069051709538644/) |
-| 80 | Radar Pangkalan Jati, Cipinang Melayu | 650 jt | 66 / 60 | 9,1 km, 26 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipinang-melayu/rumah-setrategis-dekat-pintu-tol-pangkalan-jati-jakarta-timur-hos43116075/) |
+| 64 | Kavling DKI Cipayung | 675 jt | ? / ? | 8,0 km, 24 menit | [Threads](https://www.threads.com/@devproperty123/post/DgXjjoOk_lf) |
+| 65 | Cipayung, Jakarta Timur, Ciracas | 475 jt | ? / ? | 8,1 km, 24 menit | [Threads](https://www.threads.com/@pejoeang_nafkah/post/Df5sVkqks6e) |
+| 66 | Ceger, 2 lantai, carport | 550 jt | 61 / ? | 8,1 km, 24 menit | [Facebook](https://www.facebook.com/marketplace/item/1553299287865804/) |
+| 67 | Kav DKI Cipayung, 2 lantai, 3 kamar, garasi | 600 sampai 675 jt | 40 / 70 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@kangmah.property/post/DgpOYHwkcHW) |
+| 68 | Cipayung | 650 jt | ? / ? | 8,1 km, 24 menit | [Threads](https://www.threads.com/@rumah.murahbanget/post/DgejBnyk2wM) |
+| 69 | Kampung Artis Bina Marga dekat McD Cipayung | 650 jt | 60 / 54 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@mulaimenatahidupp/post/DfuVa32E3xk) |
+| 70 | Cipayung, rumah baru, LT 96 | 725 jt | 96 / 70 | 8,1 km, 24 menit | [Threads](https://www.threads.com/@muhamad_hansamu/post/DgtS6ORoGmB) |
+| 71 | Cipayung non cluster, 3 unit, 2 lantai | 700 jt | ? / ? | 7,3 km, 25 menit | [Threads](https://www.threads.com/@monosdanz/post/Dgt_cDWmkYC) |
+| 72 | Cipayung | 750 jt | ? / ? | 7,3 km, 25 menit | [Threads](https://www.threads.com/@handayanyeyen/post/Dbqk1QkkoiN) |
+| 73 | Cipayung, Jakarta Timur | 360 jt | ? / ? | 8,0 km, 25 menit | [Threads](https://www.threads.com/@giran_17/post/Df_1yk4Ei4A) |
+| 74 | Jakarta Timur, Cipayung | 400 jt | ? / ? | 8,0 km, 25 menit | [Threads](https://www.threads.com/@frameliyanaa/post/DZ7RDAPEnir) |
+| 75 | Cipayung, rumah baru, 2 kamar | 500 jt | 60 / ? | 8,0 km, 25 menit | [Facebook](https://www.facebook.com/marketplace/item/1676030230681580/) |
+| 76 | Makasar, 2 lantai | 670 jt | 40 / 60 | 8,0 km, 25 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-makasar/dijual-rumah-siap-huni-shm-dijakarta-timur-hos42996614/) |
+| 77 | Cipayung, rumah baru 2 lantai, 3 kamar | 550 jt | 52 / 80 | 8,1 km, 25 menit | [Facebook](https://www.facebook.com/marketplace/item/2161938631080235/) |
+| 78 | Cipayung, jakarta timur | 570 jt | ? / ? | 8,2 km, 25 menit | [Threads](https://www.threads.com/@echa_share/post/DfV6xz1E8cV) |
+| 79 | Cipayung, 3 kamar | 610 jt | 50 / 45 | 8,2 km, 25 menit | [Threads](https://www.threads.com/@jamiekakaegi/post/DftItRioKxN) |
+| 80 | 2 lantai dekat LRT TMII dan Paramadina | 650 jt | ? / ? | 8,2 km, 25 menit | [Facebook](https://www.facebook.com/marketplace/item/1069051709538644/) |
+| 81 | Cipinang Melayu, Jakarta Timur | 650 jt | 66 / 60 | 9,1 km, 26 menit | [rumah123](https://www.rumah123.com/properti/jakarta-timur-cipinang-melayu/rumah-setrategis-dekat-pintu-tol-pangkalan-jati-jakarta-timur-hos43132768/) |
 
 - Nomor 10: dekat gerbang Taman Mini 2, 500 jt, luas tanah sekitar 60 m², SHM, jalan bisa masuk mobil besar. Rumahnya sedang disewakan. Iklan Facebook.
 - Nomor 11: Kampung Makasar 570 jt setelah turun harga, 2 lantai, LT 70 / LB 65, 4 kamar, 1 kamar mandi, garasi 1 mobil, full furnished. Penjual menulis bebas banjir. Iklan Facebook.
 - Nomor 15: Lubang Buaya seberang Halim Dirgantara, 2 lantai, SHM dan PBG, tidak banjir menurut penjual. Rumah yang sama juga ada di catatan survei kami; sudah digabung.
 - Nomor 18: Lubang Buaya 450 jt, LT 90 dengan lebar muka 5 m, 1 kamar, SHM, akses mobil, teras bisa diubah jadi carport. Iklan Facebook.
-- Nomor 21: proyek 35 unit dekat PGC Cililitan, sisa 2 unit, 2 lantai, 700 jt-an. Diiklankan dua akun dengan teks yang sama; sudah digabung.
-- Nomor 25, 33, 35, 39, dan 42: lima rumah di Condet dari satu agen Facebook, 350 sampai 700 jt. Luas tanahnya hanya ada di deskripsi. Empat iklan lain dari agen yang sama keluar karena luas tanahnya 25 sampai 35 m², dan satu iklan ganda sudah digabung.
-- Nomor 41: DSB 44 Bambu Apus (belakang Polsek Cipayung), mulai 475 jt, akses 2 mobil, cicilan flat sampai lunas tanpa denda. Luas tanah dan bangunan belum ditulis.
-- Nomor 46: Condet 650 jt nego, bangunan baru, akses mobil, 2 kamar, 2 kamar mandi, balkon, carport, kitchen set. Luas tanah belum ditulis. Ditawarkan di balasan post orang yang mencari rumah di Jakarta Selatan atau Timur.
-- Nomor 48: Jl. Damai, Bambu Apus, 550 jt, 1,5 lantai, LT 45 / LB 60, 2 kamar, carport mobil kecil, SHM, cash. Rumah ini dari catatan survei kami, jadi tidak tampil di peta dan tabel versi publik.
-- Nomor 51: kos 13 kamar di Cawang dengan surat girik, dijual sebagai tanah (LT 254). Bukan rumah tinggal biasa; tetap ditampilkan karena lolos kriteria lain.
-- Nomor 52: Lubang Buaya dekat Taman Bambu, 350 jt, luas tanah sekitar 40 m², SHM. Mobil bisa masuk, tetapi belum ada garasi (penjual menyarankan membongkar teras). Iklan Facebook.
-- Nomor 53: Bambu Apus 580 jt, 1 lantai, LT 53 / LB 41, garasi mobil dan kanopi, SHM dan PBG, 5 menit ke LRT Taman Mini. Dikirim 16 Desember.
-- Nomor 55: Cipayung 650 jt, 2 lantai, LT 50 / LB 75, 3 kamar, sisa 5 unit. Iklan Facebook yang dipasang dua kali; sudah digabung.
-- Nomor 60 dan 59: proyek rumah baru di Cipayung dekat Mabes TNI, cukup ke selatan, mulai 550 jt, bisa cash bertahap.
-- Nomor 65: Ceger 550 jt, 2 lantai, LT 61, 2 kamar, 2 kamar mandi, carport, SHM atas nama sendiri. Iklan Facebook.
-- Nomor 69: rumah baru di Cipayung 725 jt, LT 96 / LB 70. Penjual yang sama juga memasang iklan Facebook; sudah digabung.
-- Nomor 80: Radar Pangkalan Jati, Cipinang Melayu, 650 jt nego, LT 66 / LB 60, 2 kamar, masuk 1 mobil, SHM, dekat pintu tol. Rumah yang sama dengan iklan Cipinang Melayu sebelumnya, dipasang ulang dengan nomor iklan baru.
+- Nomor 23, 27, 29, 33, dan 36: lima rumah di Condet dari satu agen Facebook, 350 sampai 700 jt. Luas tanahnya hanya ada di deskripsi. Empat iklan lain dari agen yang sama keluar karena luas tanahnya 25 sampai 35 m², dan satu iklan ganda sudah digabung.
+- Nomor 35: DSB 44 Bambu Apus (belakang Polsek Cipayung), mulai 475 jt, akses 2 mobil, cicilan flat sampai lunas tanpa denda. Luas tanah dan bangunan belum ditulis.
+- Nomor 40: Condet 650 jt nego, bangunan baru, akses mobil, 2 kamar, 2 kamar mandi, balkon, carport, kitchen set. Luas tanah belum ditulis. Ditawarkan di balasan post orang yang mencari rumah di Jakarta Selatan atau Timur.
+- Nomor 42: Jl. Damai, Bambu Apus, 550 jt, 1,5 lantai, LT 45 / LB 60, 2 kamar, carport mobil kecil, SHM, cash. Rumah ini dari catatan survei kami, jadi tidak tampil di peta dan tabel versi publik.
+- Nomor 45: kos 13 kamar di Cawang dengan surat girik, dijual sebagai tanah (LT 254). Bukan rumah tinggal biasa; tetap ditampilkan karena lolos kriteria lain.
+- Nomor 46: Lubang Buaya dekat Taman Bambu, 350 jt, luas tanah sekitar 40 m², SHM. Mobil bisa masuk, tetapi belum ada garasi (penjual menyarankan membongkar teras). Iklan Facebook.
+- Nomor 50: Bambu Apus 580 jt, 1 lantai, LT 53 / LB 41, garasi mobil dan kanopi, SHM dan PBG, 5 menit ke LRT Taman Mini. Dikirim 16 Desember.
+- Nomor 51: Jl. Munggang, Balekambang (Condet), 700 jt setelah turun dari 785 jt, dijual pemiliknya langsung. 2 lantai, LT 59 (6 x 10 m) / LB 110, 3 kamar, 2 kamar mandi, garasi 1 mobil, lebar jalan 4 m, SHM tanpa IMB, dibangun 2010. Bukan komplek. Rumah ini dari catatan survei kami, jadi tidak tampil di peta dan tabel versi publik.
+- Nomor 52: proyek 35 unit dekat PGC Cililitan, sisa 2 unit, 2 lantai, 700 jt-an. Diiklankan dua akun dengan teks yang sama; sudah digabung.
+- Nomor 56: Cipayung 650 jt, 2 lantai, LT 50 / LB 75, 3 kamar, sisa 5 unit. Iklan Facebook yang dipasang dua kali; sudah digabung.
+- Nomor 60 dan 61: proyek rumah baru di Cipayung dekat Mabes TNI, cukup ke selatan, mulai 550 jt, bisa cash bertahap.
+- Nomor 66: Ceger 550 jt, 2 lantai, LT 61, 2 kamar, 2 kamar mandi, carport, SHM atas nama sendiri. Iklan Facebook.
+- Nomor 70: rumah baru di Cipayung 725 jt, LT 96 / LB 70. Penjual yang sama juga memasang iklan Facebook; sudah digabung.
+- Nomor 81: Radar Pangkalan Jati, Cipinang Melayu, 650 jt nego, LT 66 / LB 60, 2 kamar, masuk 1 mobil, SHM, dekat pintu tol. Rumah yang sama dengan iklan Cipinang Melayu sebelumnya, sudah dua kali dipasang ulang dengan nomor iklan baru.
 - Titik rumah Facebook dibulatkan oleh Facebook, dan beberapa iklan memakai titik yang sama. Jarak dan menit ke Tamini Square untuk rumah Facebook hanya gambaran kasar.
-- Rumah di Cipayung, Depok (bukan Cipayung Jakarta Timur), Bambu Apus di Pamulang, Tangerang Selatan, Pondok Ranggon, rumah dekat Danau Munjul yang parkirnya sewa 100 m dari rumah, iklan yang aksesnya motor saja, dan iklan ganda sudah dikeluarkan dari daftar.
+- Rumah di Cipayung, Depok (bukan Cipayung Jakarta Timur), Bambu Apus di Pamulang, Tangerang Selatan, Pondok Ranggon (termasuk proyek Bukit Mas yang iklannya menulis Cipayung), rumah dekat Danau Munjul yang parkirnya sewa 100 m dari rumah, iklan yang aksesnya motor saja, dan iklan ganda sudah dikeluarkan dari daftar.
 
 <!-- fasilitas:mulai -->
 
 ## Sekolah Cambridge, transportasi umum, dan mal (rumah bernomor)
 
-Untuk 80 rumah bernomor di wilayah fokus: SD berkurikulum Cambridge terdekat (prioritas), stasiun dan halte terdekat, dan mal terdekat. Dihitung 23 Desember 2026 dengan `fasilitas_bernomor.py`; angka lengkap ada di `fasilitas_bernomor.csv` (folder output kalau dijalankan sendiri). Hampir semua titik rumah masih perkiraan, jadi jarak bisa meleset satu sampai dua kilometer.
+Untuk 81 rumah bernomor di wilayah fokus: SD berkurikulum Cambridge terdekat (prioritas), stasiun dan halte terdekat, dan mal terdekat. Dihitung 25 Desember 2026 dengan `fasilitas_bernomor.py`; angka lengkap ada di `fasilitas_bernomor.csv` (folder output kalau dijalankan sendiri). Hampir semua titik rumah masih perkiraan, jadi jarak bisa meleset satu sampai dua kilometer.
 
-Jarak ke SD Cambridge yang terdaftar resmi, lewat jalan: 2 rumah sampai 3 km, 67 rumah 3 sampai 6 km, 11 rumah lebih dari 6 km. MRT tidak ada yang dekat: yang terdekat Cipete Raya TUKU, sekitar 6 km garis lurus dari rumah terdekatnya (lewat jalan lebih jauh), jadi MRT tidak dimasukkan ke tabel.
+Jarak ke SD Cambridge yang terdaftar resmi, lewat jalan: 2 rumah sampai 3 km, 68 rumah 3 sampai 6 km, 11 rumah lebih dari 6 km. MRT tidak ada yang dekat: yang terdekat Cipete Raya TUKU, sekitar 6 km garis lurus dari rumah terdekatnya (lewat jalan lebih jauh), jadi MRT tidak dimasukkan ke tabel.
 
 ### SD Cambridge di sekitar wilayah fokus
 
@@ -172,23 +174,24 @@ Sekolah dan mal: rute mobil OSRM, menit pagi dikali faktor macet 2,4. Stasiun da
 | No | Rumah | Harga | SD Cambridge resmi terdekat | Resmi dengan SPP sampai 5 jt | SD Cambridge lain dalam 5 km | LRT | Busway | Halte bus | KRL | Mal terdekat |
 |---|---|---|---|---|---|---|---|---|---|---|
 | 19 | Cililitan, 2 lantai, SHM (luar komplek) | 700 jt | Sekolah Harapan Prestasi 1,8 km, 6 mnt | Al Siddiq International School 10,3 km, 26 mnt, SPP 2,4 jt | QLC School 4,6 km, Kids Republic School 4,7 km | Ciliwung 3,2 km | PGC 696 m | Seberang PGC 430 m | Pasar Minggu Baru 7,0 km | Pusat Grosir Cililitan 0,7 km |
-| 51 | Kos 13 kamar di Cawang (surat girik) (luar komplek) | 700 jt | Sekolah Harapan Prestasi 3,0 km, 13 mnt | Al Siddiq International School 11,5 km, 33 mnt, SPP 2,4 jt | - | Taman Mini 3,4 km | PGC 1,8 km | Kel. Halim Perdana Kusuma 500 m | Pasar Minggu Baru 8,1 km | Pusat Grosir Cililitan 1,8 km |
-| 52 | Lubang Buaya dekat Taman Bambu, belum ada garasi (luar komplek) | 350 jt | Al Siddiq International School 3,1 km, 16 mnt, SPP 2,4 jt | sama | ACS Jakarta 4,0 km | Taman Mini 4,7 km | Pinang Ranti 3,7 km | Jalan Kramat V Rawabinong 267 m | Pasar Minggu 13,3 km | Plaza Pondok Gede 2,4 km |
+| 45 | Kos 13 kamar di Cawang (surat girik) (luar komplek) | 700 jt | Sekolah Harapan Prestasi 3,0 km, 13 mnt | Al Siddiq International School 11,5 km, 33 mnt, SPP 2,4 jt | - | Taman Mini 3,4 km | PGC 1,8 km | Kel. Halim Perdana Kusuma 500 m | Pasar Minggu Baru 8,1 km | Pusat Grosir Cililitan 1,8 km |
+| 46 | Lubang Buaya dekat Taman Bambu, belum ada garasi (luar komplek) | 350 jt | Al Siddiq International School 3,1 km, 16 mnt, SPP 2,4 jt | sama | ACS Jakarta 4,0 km | Taman Mini 4,7 km | Pinang Ranti 3,7 km | Jalan Kramat V Rawabinong 267 m | Pasar Minggu 13,3 km | Plaza Pondok Gede 2,4 km |
 | 7 | Cluster 2 lantai, Makasar | 750 jt | Kids Republic School 3,4 km, 15 mnt, SPP 6,3 jt | Embun Pagi Islamic School 9,3 km, 28 mnt, SPP 3,8 jt | Sekolah Harapan Prestasi 4,5 km | Ciliwung 6,7 km | Simpang Cawang 1,3 km | Sbr. Graha Dirgantara 170 m | Pasar Minggu Baru 10,5 km | M.T. Haryono Square 3,7 km |
 | 8 | Pondok Gede House, Halim | 759 jt | Kids Republic School 3,4 km, 15 mnt, SPP 6,3 jt | Embun Pagi Islamic School 9,3 km, 28 mnt, SPP 3,8 jt | Sekolah Harapan Prestasi 4,5 km | Ciliwung 6,7 km | Simpang Cawang 1,3 km | Sbr. Graha Dirgantara 170 m | Pasar Minggu Baru 10,5 km | M.T. Haryono Square 3,7 km |
-| 75 | Makasar, 2 lantai (luar komplek) | 670 jt | Kids Republic School 3,4 km, 15 mnt, SPP 6,3 jt | Embun Pagi Islamic School 9,3 km, 28 mnt, SPP 3,8 jt | Sekolah Harapan Prestasi 4,5 km | Ciliwung 6,7 km | Simpang Cawang 1,3 km | Sbr. Graha Dirgantara 170 m | Pasar Minggu Baru 10,5 km | M.T. Haryono Square 3,7 km |
-| 49 | Proyek 12 unit dekat RSUD Kramat Jati (luar komplek) | 450 jt | Sekolah Harapan Prestasi 3,6 km, 14 mnt | Sekolah Noah 10,2 km, 37 mnt, SPP 3,0 jt | - | Ciliwung 4,9 km | Kramat Jati 1,2 km | Sbr. SMAN 51 479 m | Pasar Minggu 4,8 km | Lippo Plaza Kramatjati 2,2 km |
-| 28 | Cluster Kampung Dukuh, Kramat Jati (LT 28 sampai 30) (luar komplek) | 425 jt | Sekolah Harapan Prestasi 3,7 km, 15 mnt | Al Siddiq International School 9,2 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 4,8 km | Kramat Jati 1,1 km | Jln. H. Raijin 508 m | Pasar Minggu 4,9 km | Lippo Plaza Kramatjati 2,3 km |
-| 29 | Kramat jati, Kalisari, jaktim (luar komplek) | 360 jt | Sekolah Harapan Prestasi 3,7 km, 16 mnt | Al Siddiq International School 9,2 km, 30 mnt, SPP 2,4 jt | - | Ciliwung 4,7 km | Kramat Jati 1,1 km | Jln. H. Raijin 499 m | Pasar Minggu 4,8 km | Lippo Plaza Kramatjati 2,3 km |
+| 76 | Makasar, 2 lantai (luar komplek) | 670 jt | Kids Republic School 3,4 km, 15 mnt, SPP 6,3 jt | Embun Pagi Islamic School 9,3 km, 28 mnt, SPP 3,8 jt | Sekolah Harapan Prestasi 4,5 km | Ciliwung 6,7 km | Simpang Cawang 1,3 km | Sbr. Graha Dirgantara 170 m | Pasar Minggu Baru 10,5 km | M.T. Haryono Square 3,7 km |
+| 43 | Proyek 12 unit dekat RSUD Kramat Jati (luar komplek) | 450 jt | Sekolah Harapan Prestasi 3,6 km, 14 mnt | Sekolah Noah 10,2 km, 37 mnt, SPP 3,0 jt | - | Ciliwung 4,9 km | Kramat Jati 1,2 km | Sbr. SMAN 51 479 m | Pasar Minggu 4,8 km | Lippo Plaza Kramatjati 2,2 km |
+| 48 | Cluster Kampung Dukuh, Kramat Jati (LT 28 sampai 30) (luar komplek) | 425 jt | Sekolah Harapan Prestasi 3,7 km, 15 mnt | Sekolah Noah 10,3 km, 39 mnt, SPP 3,0 jt | - | Ciliwung 4,8 km | Kramat Jati 1,1 km | Jln. H. Raijin 508 m | Pasar Minggu 4,9 km | Lippo Plaza Kramatjati 2,3 km |
+| 47 | Kramat jati, Kalisari, jaktim (luar komplek) | 360 jt | Sekolah Harapan Prestasi 3,7 km, 16 mnt | Sekolah Noah 10,3 km, 39 mnt, SPP 3,0 jt | - | Ciliwung 4,7 km | Kramat Jati 1,1 km | Jln. H. Raijin 499 m | Pasar Minggu 4,8 km | Lippo Plaza Kramatjati 2,3 km |
+| 49 | Dekat RSUD Kramat Jati (luar komplek) | 625 jt | Sekolah Harapan Prestasi 3,8 km, 16 mnt | Sekolah Noah 10,4 km, 40 mnt, SPP 3,0 jt | - | Ciliwung 4,9 km | Kramat Jati 994 m | Jln. H. Raijin 574 m | Pasar Minggu 5,0 km | Lippo Plaza Kramatjati 2,4 km |
 | 20 | Lubang Buaya (luar komplek) | 600 jt | ACS Jakarta 3,8 km, 18 mnt, SPP 21,9 jt | Al Siddiq International School 4,6 km, 15 mnt, SPP 2,4 jt | - | Taman Mini 4,4 km | Pinang Ranti 3,4 km | Jalan Kramat Lubang Buaya 647 m | Pasar Minggu 13,0 km | Plaza Pondok Gede 2 2,5 km |
-| 2 | Rumah studio dalam cluster, Kramat Jati | 490 jt | Sekolah Harapan Prestasi 3,8 km, 14 mnt | Al Siddiq International School 9,0 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 4,9 km | Kramat Jati 926 m | Jln. Deri Ayama 1 515 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 1,9 km |
-| 21 | Proyek 35 unit dekat PGC, Cililitan (luar komplek) | 700 jt | Sekolah Harapan Prestasi 3,8 km, 15 mnt | Al Siddiq International School 9,0 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 4,9 km | Kramat Jati 926 m | Jln. Deri Ayama 1 515 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 1,9 km |
-| 3 | Cluster tiga lantai, Kramat Jati (sisi Condet) | 599 jt | Sekolah Harapan Prestasi 3,9 km, 15 mnt | Al Siddiq International School 9,0 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 4,8 km | Kramat Jati 975 m | Sbr. MI Al Ihsan Batu Ampar 472 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,0 km |
-| 50 | Balekambang (Condet), rumah baru 2026 (luar komplek) | 750 jt | Sekolah Harapan Prestasi 3,9 km, 15 mnt | Sekolah Noah 9,7 km, 34 mnt, SPP 3,0 jt | - | Ciliwung 5,0 km | Kramat Jati 2,0 km | Jln. Duri Bulan Batu Ampar 418 m | Pasar Minggu 3,9 km | Lippo Plaza Kramatjati 2,4 km |
-| 22 | Dekat RSUD Kramat Jati (luar komplek) | 625 jt | Sekolah Harapan Prestasi 3,9 km, 14 mnt | Al Siddiq International School 9,0 km, 28 mnt, SPP 2,4 jt | - | Ciliwung 4,9 km | Kramat Jati 994 m | Jln. H. Raijin 574 m | Pasar Minggu 5,0 km | Lippo Plaza Kramatjati 2,0 km |
-| 4 | HH 9 Regency, Kramat Jati (rumah baru) | 315 jt | Sekolah Harapan Prestasi 3,9 km, 15 mnt | Al Siddiq International School 9,0 km, 29 mnt, SPP 2,4 jt | - | Ciliwung 5,0 km | Kramat Jati 1,1 km | Jln. Deri Ayama 1 655 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,0 km |
-| 26 | Condet, Balekambang, Kramat Jati, Jakarta Timur (luar komplek) | 550 jt | Sekolah Harapan Prestasi 3,9 km, 15 mnt | Al Siddiq International School 9,1 km, 30 mnt, SPP 2,4 jt | - | Ciliwung 5,0 km | Kramat Jati 1,0 km | Jln. Deri Ayama 1 621 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,0 km |
-| 27 | Kramat jati (luar komplek) | 595 jt | Sekolah Harapan Prestasi 3,9 km, 16 mnt | Al Siddiq International School 9,1 km, 30 mnt, SPP 2,4 jt | - | Ciliwung 4,9 km | Kramat Jati 1,0 km | Sbr. MI Al Ihsan Batu Ampar 515 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,0 km |
+| 51 | Rumah 2 lantai Jl. Munggang, Balekambang (Condet) (luar komplek) | 700 jt | Sekolah Harapan Prestasi 3,9 km, 17 mnt | Sekolah Noah 10,5 km, 40 mnt, SPP 3,0 jt | - | Ciliwung 5,0 km | Kramat Jati 1,1 km | Jln. Deri Ayama 1 641 m | Pasar Minggu 5,0 km | Lippo Plaza Kramatjati 2,5 km |
+| 44 | Balekambang (Condet), rumah baru 2026 (luar komplek) | 750 jt | Sekolah Harapan Prestasi 3,9 km, 15 mnt | Sekolah Noah 9,7 km, 34 mnt, SPP 3,0 jt | - | Ciliwung 5,0 km | Kramat Jati 2,0 km | Jln. Duri Bulan Batu Ampar 418 m | Pasar Minggu 3,9 km | Lippo Plaza Kramatjati 2,4 km |
+| 2 | Rumah studio dalam cluster, Kramat Jati | 490 jt | Sekolah Harapan Prestasi 3,9 km, 17 mnt | Sekolah Noah 10,5 km, 40 mnt, SPP 3,0 jt | - | Ciliwung 4,9 km | Kramat Jati 926 m | Jln. Deri Ayama 1 515 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,5 km |
+| 52 | Proyek 35 unit dekat PGC, Cililitan (luar komplek) | 700 jt | Sekolah Harapan Prestasi 3,9 km, 17 mnt | Sekolah Noah 10,5 km, 40 mnt, SPP 3,0 jt | - | Ciliwung 4,9 km | Kramat Jati 926 m | Jln. Deri Ayama 1 515 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,5 km |
+| 3 | HH 9 Regency, Kramat Jati (rumah baru) | 315 jt | Sekolah Harapan Prestasi 3,9 km, 18 mnt | Sekolah Noah 10,5 km, 41 mnt, SPP 3,0 jt | - | Ciliwung 5,0 km | Kramat Jati 1,1 km | Jln. Deri Ayama 1 655 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,5 km |
+| 54 | Condet, Balekambang, Kramat Jati, Jakarta Timur (luar komplek) | 550 jt | Sekolah Harapan Prestasi 3,9 km, 18 mnt | Sekolah Noah 10,5 km, 41 mnt, SPP 3,0 jt | - | Ciliwung 5,0 km | Kramat Jati 1,0 km | Jln. Deri Ayama 1 621 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,5 km |
+| 4 | Cluster tiga lantai, Kramat Jati (sisi Condet) | 599 jt | Sekolah Harapan Prestasi 3,9 km, 18 mnt | Sekolah Noah 10,5 km, 41 mnt, SPP 3,0 jt | - | Ciliwung 4,8 km | Kramat Jati 975 m | Sbr. MI Al Ihsan Batu Ampar 472 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,5 km |
+| 55 | Kramat jati (luar komplek) | 595 jt | Sekolah Harapan Prestasi 4,0 km, 19 mnt | Sekolah Noah 10,6 km, 42 mnt, SPP 3,0 jt | - | Ciliwung 4,9 km | Kramat Jati 1,0 km | Sbr. MI Al Ihsan Batu Ampar 515 m | Pasar Minggu 5,1 km | Lippo Plaza Kramatjati 2,6 km |
 | 12 | Lubang Buaya dekat SMA 113 (luar komplek) | 750 jt | Al Siddiq International School 4,4 km, 13 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,2 km | Pinang Ranti 3,3 km | Jalan Kramat Lubang Buaya 722 m | Pasar Minggu 12,9 km | Plaza Pondok Gede 2 2,3 km |
 | 17 | Jl. Rawabinong, Lubang Buaya (luar komplek) | 700 jt | Al Siddiq International School 4,4 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 3,9 km | Pinang Ranti 2,9 km | Jalan Kramat Lubang Buaya 369 m | Pasar Minggu 12,5 km | Plaza Pondok Gede 2 2,3 km |
 | 16 | Dekat SDIT Buah Hati, Lubang Buaya (luar komplek) | 650 jt | Al Siddiq International School 4,4 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,0 km | Pinang Ranti 3,1 km | Jalan Kramat Lubang Buaya 517 m | Pasar Minggu 12,7 km | Plaza Pondok Gede 2 2,3 km |
@@ -196,84 +199,93 @@ Sekolah dan mal: rute mobil OSRM, menit pagi dikali faktor macet 2,4. Stasiun da
 | 14 | Lubang buaya (luar komplek) | 270 jt | Al Siddiq International School 4,5 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,1 km | Pinang Ranti 3,1 km | Jalan Cengkeh Lubang Buaya 387 m | Pasar Minggu 12,7 km | Plaza Pondok Gede 2 2,4 km |
 | 15 | Lubang Buaya seberang Halim Dirgantara, 2 lantai (luar komplek) | 700 jt | Al Siddiq International School 4,5 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,1 km | Pinang Ranti 3,1 km | Jalan Cengkeh Lubang Buaya 382 m | Pasar Minggu 12,7 km | Plaza Pondok Gede 2 2,4 km |
 | 18 | Lubang Buaya, LT 90, 1 kamar (luar komplek) | 450 jt | Al Siddiq International School 4,5 km, 14 mnt, SPP 2,4 jt | sama | - | Taman Mini 4,4 km | Pinang Ranti 3,4 km | Jalan Kramat Lubang Buaya 556 m | Pasar Minggu 13,0 km | Plaza Pondok Gede 2 2,4 km |
-| 46 | Condet, bangunan baru, balkon, carport (luar komplek) | 650 jt | Sekolah Harapan Prestasi 4,7 km, 17 mnt | Sekolah Noah 8,3 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,2 km | Kel. Batu Ampar 1,4 km | Pasar Minggu 4,3 km | Lippo Plaza Kramatjati 3,3 km |
-| 39 | Condet, 3 kamar, balkon (luar komplek) | 440 jt | Sekolah Harapan Prestasi 4,7 km, 16 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 824 m | Pasar Minggu 4,5 km | Lippo Plaza Kramatjati 3,3 km |
-| 37 | Condet, Jakarta Timur 🛵 Akses menuju rumah menggunakan motor (luar komplek) | 475 jt | Sekolah Harapan Prestasi 4,7 km, 16 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 838 m | Pasar Minggu 4,5 km | Lippo Plaza Kramatjati 3,3 km |
-| 36 | Condet, Jaktim (luar komplek) | 375 jt | Sekolah Harapan Prestasi 4,7 km, 17 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,1 km | Kel. Batu Ampar 802 m | Pasar Minggu 4,6 km | Lippo Plaza Kramatjati 3,3 km |
-| 45 | Condet, Jakarta Timur (luar komplek) | 395 jt | Sekolah Harapan Prestasi 4,7 km, 17 mnt | Sekolah Noah 8,3 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 1,4 km | Pasar Minggu 4,2 km | Lippo Plaza Kramatjati 3,3 km |
-| 38 | Condet (luar komplek) | 670 jt | Sekolah Harapan Prestasi 4,8 km, 17 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,4 km | Pasar Induk 2,2 km | Kel. Batu Ampar 885 m | Pasar Minggu 4,7 km | Lippo Plaza Kramatjati 3,3 km |
-| 40 | Condet Jakarta Timur (luar komplek) | 400 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 820 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
-| 42 | Condet, 1 lantai, bangunan baru (luar komplek) | 500 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,0 km | Kel. Batu Ampar 956 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
-| 43 | Condet, Jakarta Timur (luar komplek) | 600 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,0 km | Kel. Batu Ampar 834 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
-| 44 | Condet (luar komplek) | 700 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,0 km | Kel. Batu Ampar 961 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
-| 25 | Dekat Jl. Raya Condet, carport (luar komplek) | 700 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,0 km, 27 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,0 km | Pasar Induk 1,9 km | Kel. Batu Ampar 1,1 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,2 km |
-| 34 | Condet (luar komplek) | 700 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,0 km, 27 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,0 km | Pasar Induk 1,9 km | Kel. Batu Ampar 1,2 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
-| 31 | Condet, jagakarsa (luar komplek) | 300 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,0 km | Pasar Induk 1,9 km | Kel. Batu Ampar 1,2 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
-| 54 | Balekambang, rumah baru 1 lantai (luar komplek) | 525 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 9,8 km, 34 mnt, SPP 3,0 jt | - | Ciliwung 6,1 km | Trikora 3,1 km | Sbr. Masjid Jami Al Muttaqin Balekambang 420 m | Pasar Minggu 2,7 km | Lippo Plaza Kramatjati 3,8 km |
+| 40 | Condet, bangunan baru, balkon, carport (luar komplek) | 650 jt | Sekolah Harapan Prestasi 4,7 km, 17 mnt | Sekolah Noah 8,3 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,2 km | Kel. Batu Ampar 1,4 km | Pasar Minggu 4,3 km | Lippo Plaza Kramatjati 3,3 km |
+| 33 | Condet, 3 kamar, balkon (luar komplek) | 440 jt | Sekolah Harapan Prestasi 4,7 km, 16 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 824 m | Pasar Minggu 4,5 km | Lippo Plaza Kramatjati 3,3 km |
+| 31 | Condet, Jakarta Timur 🛵 Akses menuju rumah menggunakan motor (luar komplek) | 475 jt | Sekolah Harapan Prestasi 4,7 km, 16 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 838 m | Pasar Minggu 4,5 km | Lippo Plaza Kramatjati 3,3 km |
+| 30 | Condet, Jaktim (luar komplek) | 375 jt | Sekolah Harapan Prestasi 4,7 km, 17 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,1 km | Kel. Batu Ampar 802 m | Pasar Minggu 4,6 km | Lippo Plaza Kramatjati 3,3 km |
+| 39 | Condet, Jakarta Timur (luar komplek) | 395 jt | Sekolah Harapan Prestasi 4,7 km, 17 mnt | Sekolah Noah 8,3 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 1,4 km | Pasar Minggu 4,2 km | Lippo Plaza Kramatjati 3,3 km |
+| 32 | Condet (luar komplek) | 670 jt | Sekolah Harapan Prestasi 4,8 km, 17 mnt | Sekolah Noah 8,2 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,4 km | Pasar Induk 2,2 km | Kel. Batu Ampar 885 m | Pasar Minggu 4,7 km | Lippo Plaza Kramatjati 3,3 km |
+| 34 | Condet Jakarta Timur (luar komplek) | 400 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,1 km | Kel. Batu Ampar 820 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
+| 36 | Condet, 1 lantai, bangunan baru (luar komplek) | 500 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,0 km | Kel. Batu Ampar 956 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
+| 37 | Condet, Jakarta Timur (luar komplek) | 600 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,0 km | Kel. Batu Ampar 834 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
+| 38 | Condet (luar komplek) | 700 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,2 km, 29 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,0 km | Kel. Batu Ampar 961 m | Pasar Minggu 4,6 km | Mall Graha Cijantung 3,4 km |
+| 23 | Dekat Jl. Raya Condet, carport (luar komplek) | 700 jt | Sekolah Harapan Prestasi 4,9 km, 18 mnt | Sekolah Noah 8,0 km, 27 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,0 km | Pasar Induk 1,9 km | Kel. Batu Ampar 1,1 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,2 km |
+| 28 | Condet (luar komplek) | 700 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,0 km, 27 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,0 km | Pasar Induk 1,9 km | Kel. Batu Ampar 1,2 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
+| 25 | Condet, jagakarsa (luar komplek) | 300 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,0 km | Pasar Induk 1,9 km | Kel. Batu Ampar 1,2 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
+| 53 | Balekambang, rumah baru 1 lantai (luar komplek) | 525 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 9,8 km, 34 mnt, SPP 3,0 jt | - | Ciliwung 6,1 km | Trikora 3,1 km | Sbr. Masjid Jami Al Muttaqin Balekambang 420 m | Pasar Minggu 2,7 km | Lippo Plaza Kramatjati 3,8 km |
 | 1 | Rumah 2 lantai di Kramat Jati (diiklankan 12 kali) | 755 jt | Al Siddiq International School 5,0 km, 16 mnt, SPP 2,4 jt | sama | - | Taman Mini 2,2 km | Pinang Ranti 1,3 km | Seberang Jalan Gorda 681 m | Pasar Minggu 10,8 km | Tamini Square 2,2 km |
-| 33 | Condet, sedang dibangun, carport (luar komplek) | 650 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,1 km | Pasar Induk 2,0 km | Kel. Batu Ampar 1,2 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
-| 32 | Condet, Balekambang, jakarta timur (luar komplek) | 325 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,1 km | Pasar Induk 2,0 km | Kel. Batu Ampar 1,3 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
+| 27 | Condet, sedang dibangun, carport (luar komplek) | 650 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,1 km | Pasar Induk 2,0 km | Kel. Batu Ampar 1,2 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
+| 26 | Condet, Balekambang, jakarta timur (luar komplek) | 325 jt | Sekolah Harapan Prestasi 5,0 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,1 km | Pasar Induk 2,0 km | Kel. Batu Ampar 1,3 km | Pasar Minggu 4,2 km | Mall Graha Cijantung 3,3 km |
 | 11 | Kampung Makasar, 2 lantai, 4 kamar, garasi (luar komplek) | 570 jt | Al Siddiq International School 5,1 km, 17 mnt, SPP 2,4 jt | sama | - | Taman Mini 2,2 km | Pinang Ranti 1,3 km | Seberang Jalan Gorda 628 m | Pasar Minggu 10,9 km | Tamini Square 2,3 km |
-| 30 | Condet, jaktim (luar komplek) | 475 jt | Sekolah Harapan Prestasi 5,1 km, 19 mnt | Sekolah Noah 8,0 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,2 km | Kel. Batu Ampar 1,5 km | Pasar Minggu 4,1 km | Mall Graha Cijantung 3,2 km |
-| 35 | Condet, LT 36 (luar komplek) | 350 jt | Sekolah Harapan Prestasi 5,1 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,2 km | Puskesmas Batu Ampar 1,5 km | Pasar Minggu 4,1 km | Mall Graha Cijantung 3,4 km |
-| 48 | Jl. Damai, Bambu Apus, 1,5 lantai (luar komplek) | 550 jt | Almacita School 5,2 km, 21 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Jalan Mandor Munding 1,1 km | Pasar Minggu 12,1 km | Plaza Pondok Gede 5,2 km |
-| 41 | DSB 44 Bambu Apus, cicilan flat (luar komplek) | 475 jt | ACS Jakarta 5,2 km, 16 mnt, SPP 21,9 jt | Al Siddiq International School 5,6 km, 20 mnt, SPP 2,4 jt | - | Kampung Rambutan 4,2 km | Tanah Merdeka Arah Timur 4,7 km | Jalan Mandor Munding 675 m | Pasar Minggu 12,0 km | Plaza Pondok Gede 4,9 km |
-| 47 | Jl. Madrasah, Bambu Apus (luar komplek) | 578 jt | ACS Jakarta 5,3 km, 17 mnt, SPP 21,9 jt | Al Siddiq International School 5,7 km, 21 mnt, SPP 2,4 jt | - | Kampung Rambutan 4,3 km | Tanah Merdeka Arah Timur 4,8 km | Jalan Mandor Munding 720 m | Pasar Minggu 12,0 km | Plaza Pondok Gede 4,9 km |
-| 80 | Radar Pangkalan Jati, Cipinang Melayu (luar komplek) | 650 jt | Kids Republic School 5,3 km, 17 mnt, SPP 6,3 jt | Al Siddiq International School 5,8 km, 19 mnt, SPP 2,4 jt | - | Halim 3,2 km | Kebon Nanas 9,7 km | Perumahan TNI AU 2 352 m | Klender 6,1 km | Cipinang Indah Mall 2,8 km |
-| 53 | Bambu Apus, 5 menit ke LRT Taman Mini (luar komplek) | 580 jt | ACS Jakarta 5,5 km, 20 mnt, SPP 21,9 jt | Al Siddiq International School 5,9 km, 24 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Jalan Mandor Munding 958 m | Pasar Minggu 12,1 km | Plaza Pondok Gede 5,1 km |
-| 24 | Ceger, Cipayung (luar komplek) | 650 jt | ACS Jakarta 5,5 km, 17 mnt, SPP 21,9 jt | Sekolah Noah 7,7 km, 29 mnt, SPP 3,0 jt | Nizamia Andalusia (klaim) 4,3 km | Kampung Rambutan 1,5 km | Tanah Merdeka Arah Barat 2,8 km | Pertigaan Jln. Bambu Apus 52 m | Pasar Minggu 10,1 km | Mall Graha Cijantung 5,1 km |
-| 67 | Cipayung (luar komplek) | 650 jt | Almacita School 5,5 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,9 km | Tanah Merdeka Arah Barat 5,3 km | Royal Tasneem 688 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,8 km |
-| 78 | Cipayung, 3 kamar (luar komplek) | 610 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 770 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,8 km |
-| 64 | Cipayung, Jakarta Timur, Ciracas (luar komplek) | 475 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 728 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,7 km |
-| 68 | Kampung Artis Bina Marga dekat McD Cipayung (luar komplek) | 650 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 739 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,7 km |
-| 55 | Cipayung, 2 lantai, 5 unit (luar komplek) | 650 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,7 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 774 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,7 km |
-| 69 | Cipayung, rumah baru, LT 96 (luar komplek) | 725 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,2 km | Royal Tasneem 793 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,8 km |
-| 56 | Lubang Buaya, Cipayung, Jakarta Timur (luar komplek) | 255 jt | Almacita School 5,7 km, 27 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,1 km | Tanah Merdeka Arah Barat 4,5 km | Pertigaan Jln. TPU Cipayung 2 m | Universitas Pancasila 11,1 km | Mall Graha Cijantung 6,9 km |
-| 62 | Kavling DKI Cipayung (luar komplek) | 675 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 669 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
-| 61 | Cipayung (luar komplek) | 550 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 670 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
-| 59 | Proyek yang sama dekat Mabes TNI (tipe lebih besar) (luar komplek) | 550 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 860 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
+| 24 | Condet, jaktim (luar komplek) | 475 jt | Sekolah Harapan Prestasi 5,1 km, 19 mnt | Sekolah Noah 8,0 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,2 km | Kel. Batu Ampar 1,5 km | Pasar Minggu 4,1 km | Mall Graha Cijantung 3,2 km |
+| 29 | Condet, LT 36 (luar komplek) | 350 jt | Sekolah Harapan Prestasi 5,1 km, 18 mnt | Sekolah Noah 8,1 km, 28 mnt, SPP 3,0 jt | - | Kampung Rambutan 5,3 km | Pasar Induk 2,2 km | Puskesmas Batu Ampar 1,5 km | Pasar Minggu 4,1 km | Mall Graha Cijantung 3,4 km |
+| 42 | Jl. Damai, Bambu Apus, 1,5 lantai (luar komplek) | 550 jt | Almacita School 5,2 km, 21 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Jalan Mandor Munding 1,1 km | Pasar Minggu 12,1 km | Plaza Pondok Gede 5,2 km |
+| 35 | DSB 44 Bambu Apus, cicilan flat (luar komplek) | 475 jt | ACS Jakarta 5,2 km, 16 mnt, SPP 21,9 jt | Al Siddiq International School 5,6 km, 20 mnt, SPP 2,4 jt | - | Kampung Rambutan 4,2 km | Tanah Merdeka Arah Timur 4,7 km | Jalan Mandor Munding 675 m | Pasar Minggu 12,0 km | Plaza Pondok Gede 4,9 km |
+| 41 | Jl. Madrasah, Bambu Apus (luar komplek) | 578 jt | ACS Jakarta 5,3 km, 17 mnt, SPP 21,9 jt | Al Siddiq International School 5,7 km, 21 mnt, SPP 2,4 jt | - | Kampung Rambutan 4,3 km | Tanah Merdeka Arah Timur 4,8 km | Jalan Mandor Munding 720 m | Pasar Minggu 12,0 km | Plaza Pondok Gede 4,9 km |
+| 81 | Cipinang Melayu, Jakarta Timur (luar komplek) | 650 jt | Kids Republic School 5,3 km, 17 mnt, SPP 6,3 jt | Al Siddiq International School 5,8 km, 19 mnt, SPP 2,4 jt | - | Halim 3,2 km | Kebon Nanas 9,7 km | Perumahan TNI AU 2 352 m | Klender 6,1 km | Cipinang Indah Mall 2,8 km |
+| 50 | Bambu Apus, 5 menit ke LRT Taman Mini (luar komplek) | 580 jt | ACS Jakarta 5,5 km, 20 mnt, SPP 21,9 jt | Al Siddiq International School 5,9 km, 24 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Jalan Mandor Munding 958 m | Pasar Minggu 12,1 km | Plaza Pondok Gede 5,1 km |
+| 22 | Ceger, Cipayung (luar komplek) | 650 jt | ACS Jakarta 5,5 km, 17 mnt, SPP 21,9 jt | Sekolah Noah 7,7 km, 29 mnt, SPP 3,0 jt | Nizamia Andalusia (klaim) 4,3 km | Kampung Rambutan 1,5 km | Tanah Merdeka Arah Barat 2,8 km | Pertigaan Jln. Bambu Apus 52 m | Pasar Minggu 10,1 km | Mall Graha Cijantung 5,1 km |
+| 68 | Cipayung (luar komplek) | 650 jt | Almacita School 5,5 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,9 km | Tanah Merdeka Arah Barat 5,3 km | Royal Tasneem 688 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,8 km |
+| 79 | Cipayung, 3 kamar (luar komplek) | 610 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 770 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,8 km |
+| 65 | Cipayung, Jakarta Timur, Ciracas (luar komplek) | 475 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 728 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,7 km |
+| 69 | Kampung Artis Bina Marga dekat McD Cipayung (luar komplek) | 650 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 739 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,7 km |
+| 56 | Cipayung, 2 lantai, 5 unit (luar komplek) | 650 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,7 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 774 m | Universitas Pancasila 11,8 km | Plaza Pondok Gede 6,7 km |
+| 70 | Cipayung, rumah baru, LT 96 (luar komplek) | 725 jt | Almacita School 5,6 km, 24 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,2 km | Royal Tasneem 793 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,8 km |
+| 57 | Lubang Buaya, Cipayung, Jakarta Timur (luar komplek) | 255 jt | Almacita School 5,7 km, 27 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,1 km | Tanah Merdeka Arah Barat 4,5 km | Pertigaan Jln. TPU Cipayung 2 m | Universitas Pancasila 11,1 km | Mall Graha Cijantung 6,9 km |
+| 64 | Kavling DKI Cipayung (luar komplek) | 675 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 669 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
+| 62 | Cipayung (luar komplek) | 550 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 670 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
 | 60 | Proyek rumah baru dekat Mabes TNI, Cipayung (luar komplek) | 550 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 860 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
+| 61 | Proyek yang sama dekat Mabes TNI (tipe lebih besar) (luar komplek) | 550 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 860 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
 | 63 | Cipayung, Jakarta Timur (luar komplek) | 675 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Royal Tasneem 854 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
 | 5 | Taman Aris Residence, Setu | 580 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,7 km | Tanah Merdeka Arah Barat 5,1 km | Masjid Al Barokah Cipayung 788 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,6 km |
-| 66 | Kav DKI Cipayung, 2 lantai, 3 kamar, garasi (luar komplek) | 600 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 590 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,7 km |
-| 65 | Ceger, 2 lantai, carport (luar komplek) | 550 jt | Almacita School 5,9 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 601 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,8 km |
-| 79 | 2 lantai dekat LRT TMII dan Paramadina (luar komplek) | 650 jt | Almacita School 5,9 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Masjid Al Barokah Cipayung 496 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,8 km |
-| 77 | Cipayung, jakarta timur (luar komplek) | 570 jt | Almacita School 5,9 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 659 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,8 km |
-| 57 | Tectona Garden (proyek baru) (luar komplek) | 240 jt | Almacita School 5,9 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,7 km | Masjid Al Barokah Cipayung 445 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,9 km |
-| 58 | Cipayung, jakarta timur (luar komplek) | 675 jt | Almacita School 6,1 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Masjid Al Barokah Cipayung 879 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,6 km |
-| 70 | Cipayung non cluster, 3 unit, 2 lantai (luar komplek) | 700 jt | ACS Jakarta 6,1 km, 24 mnt, SPP 21,9 jt | Almacita School 6,1 km, 27 mnt, SPP 4,7 jt | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 779 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 7,1 km |
-| 71 | Cipayung (luar komplek) | 750 jt | ACS Jakarta 6,1 km, 24 mnt, SPP 21,9 jt | Almacita School 6,1 km, 27 mnt, SPP 4,7 jt | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 787 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 7,1 km |
+| 67 | Kav DKI Cipayung, 2 lantai, 3 kamar, garasi (luar komplek) | 600 jt | Almacita School 5,8 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 590 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,7 km |
+| 66 | Ceger, 2 lantai, carport (luar komplek) | 550 jt | Almacita School 5,9 km, 25 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 601 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,8 km |
+| 80 | 2 lantai dekat LRT TMII dan Paramadina (luar komplek) | 650 jt | Almacita School 5,9 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Masjid Al Barokah Cipayung 496 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,8 km |
+| 78 | Cipayung, jakarta timur (luar komplek) | 570 jt | Almacita School 5,9 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,6 km | Tanah Merdeka Arah Barat 4,9 km | Masjid Al Barokah Cipayung 659 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,8 km |
+| 58 | Tectona Garden (proyek baru) (luar komplek) | 240 jt | Almacita School 5,9 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,7 km | Masjid Al Barokah Cipayung 445 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,9 km |
+| 59 | Cipayung, jakarta timur (luar komplek) | 675 jt | Almacita School 6,1 km, 26 mnt, SPP 4,7 jt | sama | - | Kampung Rambutan 3,8 km | Tanah Merdeka Arah Barat 5,1 km | Masjid Al Barokah Cipayung 879 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,6 km |
+| 71 | Cipayung non cluster, 3 unit, 2 lantai (luar komplek) | 700 jt | ACS Jakarta 6,1 km, 24 mnt, SPP 21,9 jt | Almacita School 6,1 km, 27 mnt, SPP 4,7 jt | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 779 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 7,1 km |
+| 72 | Cipayung (luar komplek) | 750 jt | ACS Jakarta 6,1 km, 24 mnt, SPP 21,9 jt | Almacita School 6,1 km, 27 mnt, SPP 4,7 jt | - | Kampung Rambutan 4,0 km | Tanah Merdeka Arah Barat 5,4 km | Royal Tasneem 787 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 7,1 km |
 | 10 | Dekat gerbang Taman Mini 2 (luar komplek) | 500 jt | Al Siddiq International School 6,4 km, 18 mnt, SPP 2,4 jt | sama | Nizamia Andalusia (klaim) 4,0 km | Taman Mini 765 m | Makasar 452 m | Pondok Gede Raya 491 m | Pasar Minggu 9,3 km | Tamini Square 1,1 km |
-| 23 | Batu Ampar, Kramat Jati (luar komplek) | 225 jt | Sekolah Harapan Prestasi 6,5 km, 20 mnt | Al Siddiq International School 9,4 km, 28 mnt, SPP 2,4 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,0 km | Kel. Batu Ampar 1,5 km | Pasar Minggu 4,8 km | Tamini Square 3,7 km |
-| 73 | Jakarta Timur, Cipayung (luar komplek) | 400 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 695 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,6 km |
-| 72 | Cipayung, Jakarta Timur (luar komplek) | 360 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 685 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
+| 21 | Batu Ampar, Kramat Jati (luar komplek) | 225 jt | Sekolah Harapan Prestasi 6,5 km, 20 mnt | Al Siddiq International School 9,4 km, 28 mnt, SPP 2,4 jt | - | Kampung Rambutan 5,2 km | Pasar Induk 2,0 km | Kel. Batu Ampar 1,5 km | Pasar Minggu 4,8 km | Tamini Square 3,7 km |
+| 74 | Jakarta Timur, Cipayung (luar komplek) | 400 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 695 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,6 km |
+| 73 | Cipayung, Jakarta Timur (luar komplek) | 360 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 685 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
 | 6 | Rumah indent, Cipayung | 500 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,5 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 681 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
-| 74 | Cipayung, rumah baru, 2 kamar (luar komplek) | 500 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 658 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
-| 76 | Cipayung, rumah baru 2 lantai, 3 kamar (luar komplek) | 550 jt | ACS Jakarta 6,9 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,5 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Masjid Al Barokah Cipayung 558 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,7 km |
+| 75 | Cipayung, rumah baru, 2 kamar (luar komplek) | 500 jt | ACS Jakarta 6,8 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,4 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Sbr. Masjid Jami Nurul Ikhlas 658 m | Universitas Pancasila 12,1 km | Plaza Pondok Gede 6,7 km |
+| 77 | Cipayung, rumah baru 2 lantai, 3 kamar (luar komplek) | 550 jt | ACS Jakarta 6,9 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,5 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Masjid Al Barokah Cipayung 558 m | Universitas Pancasila 12,0 km | Plaza Pondok Gede 6,7 km |
 | 9 | Cluster Cipayung dekat McD Cipayung | 650 jt | ACS Jakarta 6,9 km, 24 mnt, SPP 21,9 jt | Al Siddiq International School 7,5 km, 27 mnt, SPP 2,4 jt | - | Kampung Rambutan 3,4 km | Tanah Merdeka Arah Barat 4,8 km | Masjid Al Barokah Cipayung 538 m | Universitas Pancasila 11,9 km | Plaza Pondok Gede 6,7 km |
 
 <!-- fasilitas:akhir -->
 
+## Rumah baru dari pembaruan 25 Desember
+
+Pembaruan ini menambah iklan rumah123 sejak 23 Desember (1.141 iklan baru atau tampil ulang, 20 turun harga), 21 pesan DM baru (23 sampai 24 Desember), dan 49 pesan baru di catatan survei kami (20 sampai 24 Desember). Pinhome dan Facebook Marketplace tidak diambil ulang.
+
+- Dari 21 pesan DM baru (23 sampai 24 Desember), tidak ada rumah baru yang masuk nomor. Cluster tiga lantai Kramat Jati 599 jt dikirim lagi dari agen lain dan digabung dengan nomor 4. Rumah 500 jt kiriman 22 Desember ternyata di belakang Kelurahan Pondok Ranggon (penjualnya menulis di thread lain), jadi di luar wilayah fokus. Sisanya kebanyakan balasan di tiga thread cari rumah di Bekasi dan Bintara, dan semuanya ada di halaman per wilayah.
+- Dari catatan survei kami (49 pesan, 20 sampai 24 Desember), satu rumah masuk nomor: Jl. Munggang, Balekambang 700 jt (nomor 51). Pinang Ranti 415 jt tidak diberi nomor karena aksesnya motor. Dua rumah Kalisari (550 jt di cluster mini dan 585 jt) dan Petukangan Utara 550 jt ada di luar wilayah fokus.
+- Iklan "Pondok Kelapa 675 jt", "Cluster Bintara 675 jt", dan post Threads "Bintara 14" ternyata satu proyek rumah kembar di Bintara 14, Kota Bekasi. Di halaman per wilayah proyek ini tinggal satu baris, di bagian Bintara kelompok Pondok Kelapa dan di kelompok Bekasi.
+- Dari rumah123 tidak ada rumah baru yang masuk nomor. Rumah Cipinang Melayu dekat Pangkalan Jati dipasang ulang lagi dengan nomor iklan baru (nomor 81). "Cluster murah Cipayung" 600 jt ternyata proyek Bukit Mas di dekat Pondok Ranggon dengan unit 650 sampai 834 jt, jadi tidak diberi nomor.
+
 ## Rumah baru dari pembaruan 23 Desember
 
-Pembaruan ini hanya menambah iklan rumah123 sejak 19 Desember (3.746 iklan baru atau tampil ulang, 63 turun harga) dan 135 pesan DM baru (19 sampai 23 Desember). Pinhome, Facebook Marketplace, dan catatan survei kami tidak diambil ulang.
+Pembaruan ini hanya menambah iklan rumah123 sejak 19 Desember (3.746 iklan baru atau tampil ulang, 63 turun harga) dan 135 pesan DM baru (19 sampai 23 Desember). Nomor di bawah sudah disesuaikan dengan penomoran 25 Desember.
 
-- Dari 135 pesan DM baru (19 sampai 23 Desember), dua rumah masuk nomor: cluster tiga lantai di Kramat Jati 599 jt (nomor 3) dan Condet 650 jt (nomor 46). Sisanya kebanyakan di Bekasi, Cibubur, dan Depok, dan semuanya ada di halaman per wilayah.
-- Dari rumah123: rumah 2 lantai di Kramat Jati 755 jt (nomor 1). Rumah Cipinang Melayu dekat Pangkalan Jati dipasang ulang dengan nomor iklan baru (nomor 80). Rumah baru di Condet 525 jt tidak diberi nomor karena aksesnya motor saja.
+- Dari 135 pesan DM baru (19 sampai 23 Desember), dua rumah masuk nomor: cluster tiga lantai di Kramat Jati 599 jt (nomor 4) dan Condet 650 jt (nomor 40). Sisanya kebanyakan di Bekasi, Cibubur, dan Depok, dan semuanya ada di halaman per wilayah.
+- Dari rumah123: rumah 2 lantai di Kramat Jati 755 jt (nomor 1). Rumah Cipinang Melayu dekat Pangkalan Jati dipasang ulang dengan nomor iklan baru (nomor 81). Rumah baru di Condet 525 jt tidak diberi nomor karena aksesnya motor saja.
 - Koreksi baca DM: rumah "nempel Cipayung" 627 jt kemungkinan The Address Cibubur di Harjamukti, Depok (luas dan kamar sama persis); D'Pratama Betawi Permai ada di Kranggan; town house 600 jutaan ada di dekat Radar AURI, Cimanggis. Ketiganya tidak masuk wilayah fokus.
 - Halaman per wilayah (Pondok Kelapa, Bekasi, sekitar TMII, Cibubur) sekarang menaruh rumah Jakarta di atas. Rumah luar Jakarta diberi tanda dan dipisah garis, juga waktu tabel diurutkan menurut kolom lain.
 
 ## Rumah baru dari pembaruan 19 dan 20 Desember
 
-Pembaruan ini menambah iklan rumah123 sejak 17 Desember (1.686 iklan baru atau tampil ulang, 21 turun harga), 19 pesan DM baru (17 sampai 19 Desember), iklan Pinhome tiga hari terakhir (352 iklan, 194 di antaranya benar-benar baru tayang), sumber baru Facebook Marketplace, dan catatan survei kami yang diambil ulang. Nomor di bawah sudah disesuaikan dengan penomoran 23 Desember.
+Pembaruan ini menambah iklan rumah123 sejak 17 Desember (1.686 iklan baru atau tampil ulang, 21 turun harga), 19 pesan DM baru (17 sampai 19 Desember), iklan Pinhome tiga hari terakhir (352 iklan, 194 di antaranya benar-benar baru tayang), sumber baru Facebook Marketplace, dan catatan survei kami yang diambil ulang. Nomor di bawah sudah disesuaikan dengan penomoran 25 Desember.
 
 - Tiga rumah dicoret atas permintaan kalian: cluster berkolam renang di Condet mulai 320 jt (terlalu rapat), Pinhome Lubang Buaya 500 jt, dan Pinhome Jl. Arjuna dekat Halim 750 jt (keduanya rumah lama). Iklan Facebook untuk cluster Condet yang sama ikut keluar sebagai iklan ganda. Ketiganya hilang dari nomor, peta, dan tabel shortlist, tetapi masih ada di galeri rumah.
 - Sumber baru, Facebook Marketplace: pencarian "rumah tmii", "rumah tamini", "rumah bambu apus", "rumah lubang buaya", "rumah cipayung", "rumah condet", dan 12 kata kunci sejenis. 465 rumah masuk, 49 di wilayah fokus, 14 bernomor.
 - Iklan Facebook yang sama dipasang beberapa agen sudah digabung (545 jadi 470), dan harga pengisi seperti "Rp123" tidak lagi dibaca sebagai 123 jt.
 - Banyak iklan Facebook menulis luas tanah dan akses jalan hanya di deskripsi. Untuk rumah bernomor saya baca satu per satu: sembilan iklan keluar karena luas tanahnya di bawah 36 m² atau aksesnya motor saja, dua karena di Pondok Ranggon, dan satu karena "Bambu Apus" yang dimaksud ada di Pamulang. Rumah Facebook di luar daftar bernomor belum dibaca satu per satu.
-- Catatan survei kami diambil ulang: 130 pesan yang belum terambil (11 November sampai 19 Desember), 19 rumah tercatat. Empat di wilayah fokus, dua bernomor (nomor 5 dan 48). Rumah dari catatan survei tidak tampil di peta dan tabel versi publik.
+- Catatan survei kami diambil ulang: 130 pesan yang belum terambil (11 November sampai 19 Desember), 19 rumah tercatat. Empat di wilayah fokus, dua bernomor (nomor 5 dan 42). Rumah dari catatan survei tidak tampil di peta dan tabel versi publik.
 - Dari 19 pesan DM baru tidak ada rumah baru di wilayah fokus.
-- Rumah baru yang layak dicek: HH 9 Regency (nomor 4), Taman Aris Residence (nomor 5), Kampung Makasar 570 jt (nomor 11), Ceger 550 jt (nomor 65), dan Lubang Buaya 450 jt dengan LT 90 (nomor 18).
+- Rumah baru yang layak dicek: HH 9 Regency (nomor 3), Taman Aris Residence (nomor 5), Kampung Makasar 570 jt (nomor 11), Ceger 550 jt (nomor 66), dan Lubang Buaya 450 jt dengan LT 90 (nomor 18).
 
 ## Rumah baru dari pembaruan 17 Desember
 
@@ -327,29 +339,29 @@ Kolom "sisa" dihitung berurutan dari atas. Kolom "gugur" adalah jumlah rumah yan
 
 | Kriteria | Sisa | Gugur di kriteria ini |
 |---|---|---|
-| Semua rumah yang terkumpul (iklan ganda sudah digabung) | 9.536 |  |
-| Harga sampai 760 jt, harga ditulis, bukan over kredit | 7.188 | 2.348 |
-| Luas tanah minimal 36 m² | 6.821 | 367 |
-| Di dalam cluster, one gate, atau komplek | 3.747 | 3.295 |
-| Mobil sampai depan rumah | 3.741 | 136 |
-| Carport ada atau mungkin dibuat | 3.729 | 22 |
-| Paling lama 25 menit ke gerbang tol arah Senayan pada pagi hari | 2.637 | 1.065 |
-| Tidak ada catatan banjir | 2.504 | 193 |
+| Semua rumah yang terkumpul (iklan ganda sudah digabung) | 9.706 |  |
+| Harga sampai 760 jt, harga ditulis, bukan over kredit | 7.318 | 2.388 |
+| Luas tanah minimal 36 m² | 6.944 | 374 |
+| Di dalam cluster, one gate, atau komplek | 3.822 | 3.347 |
+| Mobil sampai depan rumah | 3.816 | 139 |
+| Carport ada atau mungkin dibuat | 3.804 | 22 |
+| Paling lama 25 menit ke gerbang tol arah Senayan pada pagi hari | 2.693 | 1.084 |
+| Tidak ada catatan banjir | 2.557 | 198 |
 | Lolos semua, tidak ada yang belum jelas, lokasi sudah tepat | 86 |  |
 
-Dari 2529 rumah yang belum gugur, 2443 masih perlu dicek. Penyebab terbanyak: lokasi masih perkiraan (2275 rumah), banjir belum jelas (1029), dan rumah baru yang reputasi developernya belum terbukti (553).
+Dari 2582 rumah yang belum gugur, 2496 masih perlu dicek. Penyebab terbanyak: lokasi masih perkiraan (2328 rumah), banjir belum jelas (1058), dan rumah baru yang reputasi developernya belum terbukti (562).
 
-Di wilayah fokus ada 227 rumah, 161 di antaranya sampai 760 jt. Belum ada yang lolos semua, 9 masih perlu dicek, dan 71 gugur hanya karena iklannya tidak menyebut cluster atau komplek (keduanya bernomor). 486 rumah di Jatiasih, Jatiwarna, dan Jatimakmur disembunyikan secara default.
+Di wilayah fokus ada 231 rumah, 164 di antaranya sampai 760 jt. Belum ada yang lolos semua, 9 masih perlu dicek, dan 72 gugur hanya karena iklannya tidak menyebut cluster atau komplek (keduanya bernomor). 500 rumah di Jatiasih, Jatiwarna, dan Jatimakmur disembunyikan secara default.
 
 Sebaran semua rumah yang lolos semua dan yang perlu dicek, per wilayah lama:
 
 | Wilayah | Lolos semua | Perlu dicek |
 |---|---|---|
-| Jakarta | 2 | 114 |
-| Pondok Gede, Jatiasih, Kota Bekasi | 6 | 461 |
-| Bekasi lain (kabupaten, atau kota dan kabupaten belum jelas) | 17 | 320 |
-| Depok | 19 | 667 |
-| Bogor, Tangerang, dan lainnya | 42 | 881 |
+| Jakarta | 2 | 117 |
+| Pondok Gede, Jatiasih, Kota Bekasi | 6 | 477 |
+| Bekasi lain (kabupaten, atau kota dan kabupaten belum jelas) | 17 | 336 |
+| Depok | 19 | 672 |
+| Bogor, Tangerang, dan lainnya | 42 | 894 |
 
 ## Perumahan dan penjual yang sebaiknya dihindari
 
@@ -381,15 +393,15 @@ Developer: saya tidak menemukan developer dengan keluhan tertulis di antara kand
 
 ## Keterbatasan data
 
-- **Lokasi.** Hanya 227 dari 2529 rumah yang belum gugur punya titik tepat atau titik komplek. Untuk rumah bernomor, titik komplek saya cari dari nama komplek, alamat, atau patokan di iklan lewat Google Maps dan OpenStreetMap. Itu tetap titik komplek, bukan titik rumah. Lokasi di bawah judul iklan rumah123 dan Pinhome juga bisa palsu (rumah Depok diiklankan di Jakarta Selatan). Deskripsi yang menulis lokasi lain dipakai, dan koreksinya ada di `koreksi_manual.py` folder galeri.
+- **Lokasi.** Hanya 227 dari 2582 rumah yang belum gugur punya titik tepat atau titik komplek. Untuk rumah bernomor, titik komplek saya cari dari nama komplek, alamat, atau patokan di iklan lewat Google Maps dan OpenStreetMap. Itu tetap titik komplek, bukan titik rumah. Lokasi di bawah judul iklan rumah123 dan Pinhome juga bisa palsu (rumah Depok diiklankan di Jakarta Selatan). Deskripsi yang menulis lokasi lain dipakai, dan koreksinya ada di `koreksi_manual.py` folder galeri.
 - **Facebook Marketplace.** Titik iklan Facebook dibulatkan oleh Facebook, jadi semuanya perkiraan dan beberapa iklan berbagi titik yang sama. Luas tanah dan akses jalan sering hanya ditulis di deskripsi; untuk rumah bernomor sudah saya baca satu per satu (koreksinya di `data/koreksi_manual.csv`), sisanya belum.
 - **Banjir di DKI.** Data BPBD per RT hanya 2021 sampai 2024. Banjir 2025 dan 2026 belum masuk, padahal Maret 2026 ada banjir di Cilangkap, Cibubur, Ciracas, dan Cipinang Melayu.
 - **Banjir di luar DKI.** Tidak ada data per RT. Saya memakai tiga hal: indeks bahaya banjir InaRISK BNPB (peta model dengan kotak 100 m, bukan catatan kejadian), jarak dan beda tinggi ke sungai terdekat (data ketinggian kasar, bisa meleset beberapa meter), dan daftar perumahan yang pernah diberitakan banjir. Daftar itu lengkap untuk Kota Bekasi (2021, 2025, 2026) tetapi tipis untuk Kabupaten Bekasi, Depok, Bogor, dan Tangerang. Rumah yang tidak ada di daftar belum tentu bebas banjir.
 - **Waktu tempuh.** Server rute publik OSRM tidak tahu kemacetan. Saya mengalikan hasilnya dengan 2,4. Angka itu dari 12 rute yang saya bandingkan dengan Google Maps untuk Senin pukul 06.30 (`data/kalibrasi_macet.csv`). Selisih per rute bisa 5 menit. Untuk sepuluh rumah di atas saya tulis juga angka Google.
 - **Gerbang tol.** Dari 401 gardu di OpenStreetMap, 173 gerbang terbukti pintu masuk dengan rute tol menerus ke arah Senayan. Aturannya ada di `sql/03_gerbang.sql`. Gerbang yang rutenya ke Senayan memutar jauh tetap dihitung selama tidak perlu keluar tol.
-- **Akses mobil dan carport.** Dibaca dari kata-kata di iklan. 502 rumah yang belum gugur tidak menyebut akses mobil sama sekali. Untuk rumah bernomor saya membaca teks iklannya.
+- **Akses mobil dan carport.** Dibaca dari kata-kata di iklan. 514 rumah yang belum gugur tidak menyebut akses mobil sama sekali. Untuk rumah bernomor saya membaca teks iklannya.
 - **Komplek.** Mengikuti penanda dari `komplek.py` di folder galeri (folder 23). Iklan yang tidak menulis kata cluster, komplek, atau perumahan dianggap bukan komplek, walaupun bisa saja sebenarnya di dalam komplek.
-- **Iklan aktif.** Iklan rumah123 dicek ulang 23 Desember 2026 (69 sudah hilang dan tidak ditampilkan). Iklan Pinhome diambil 22 November, 29 November, 6 Desember, 17 Desember, dan 19 Desember. Iklan Facebook Marketplace diambil 19 dan 20 Desember. Iklan lama yang tidak muncul lagi tetap disimpan dan tidak dicek ulang. Post Threads dan iklan Facebook tidak bisa dicek tanpa login, jadi hanya tanggal postnya yang saya tulis.
+- **Iklan aktif.** Iklan rumah123 dicek ulang 25 Desember 2026 (69 sudah hilang dan tidak ditampilkan). Iklan Pinhome diambil 22 November, 29 November, 6 Desember, 17 Desember, dan 19 Desember. Iklan Facebook Marketplace diambil 19 dan 20 Desember. Iklan lama yang tidak muncul lagi tetap disimpan dan tidak dicek ulang. Post Threads dan iklan Facebook tidak bisa dicek tanpa login, jadi hanya tanggal postnya yang saya tulis.
 - **Developer.** Reputasi tidak bisa dibuktikan dari data yang ada. Semua rumah baru saya tandai "belum jelas", tidak ada yang saya loloskan.
 - **Sekolah.** Peringkat hanya ada untuk SMA (UTBK 2022, SNPMB tidak lagi merilis peringkat) dan sebagian SMP (TKA 2026 DKI, daftar media). SD tidak punya peringkat resmi. Peringkat sekolah di Jakarta Selatan, Jakarta Barat, Depok, Bogor, dan Tangerang belum dikumpulkan. Jarak jalan ke sekolah dihitung OSRM tanpa macet, dan bisa jauh lebih panjang dari jarak garis lurus kalau ada tol atau sungai di antaranya (contoh: Kansa Residence 1,2 km garis lurus ke SMPN 49, tetapi 5,3 km lewat jalan).
 - **Cicil tanpa bunga.** Hanya dibaca dari kata-kata iklan. Sejak 11 Desember batas harga 760 jt untuk semua rumah, jadi cicilan tanpa bunga hanya dicatat dan tidak lagi menentukan lolos atau gugur.
