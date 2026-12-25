@@ -39,8 +39,8 @@ halaman = importlib.import_module("10_halaman")
 hasil_mod = importlib.import_module("09_hasil")
 
 MAKS_JT = 760
-DIPERBARUI = "23 Desember 2026"   # tanggal di halaman dan md
-DATA_SAMPAI = "23 Desember"       # tanggal data shortlist (rumah123 dan DM terakhir)
+DIPERBARUI = "25 Desember 2026"   # tanggal di halaman dan md
+DATA_SAMPAI = "25 Desember"       # tanggal data shortlist (rumah123 dan DM terakhir)
 KOTAK_DS = "-6.27,106.87,-6.20,106.97"
 OVERPASS = ["https://overpass-api.de/api/interpreter", "https://overpass.private.coffee/api/interpreter"]
 KEL_DS = {"pondokkelapa": "Pondok Kelapa", "durensawit": "Duren Sawit", "pondokbambu": "Pondok Bambu"}
